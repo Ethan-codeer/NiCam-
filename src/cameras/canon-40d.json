@@ -1,0 +1,587 @@
+{
+  "id": "canon-40d",
+  "name": "Canon EOS 40D",
+  "brand": "canon",
+  "year": 2007,
+  "format": "APS-C",
+  "type": "单反相机",
+  "megapixels": 10.1,
+  "width": 145.5,
+  "height": 107.8,
+  "depth": 73.5,
+  "description": "Canon EOS 40D，APS-C可换镜头数码相机。",
+  "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html",
+  "verification": "verified",
+  "digital": true,
+  "specGroups": [
+    {
+      "id": "museum-1",
+      "title": "类型",
+      "rows": [
+        {
+          "label": "类型",
+          "value": "带有内置闪光灯的自动对焦/自动曝光单镜头反光式数码相机",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        },
+        {
+          "label": "记录媒体",
+          "value": "1型或2型CF卡 * 兼容Microdrive及2GB容量或以上的CF卡； * 安装无线文件传输器WFT-E3/E3A时，可记录到USB外部媒体",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        },
+        {
+          "label": "图像感应器大小",
+          "value": "约22.2×14.8mm",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        },
+        {
+          "label": "兼容镜头",
+          "value": "佳能EF镜头(包括EF-S镜头)(35mm等效焦距约为镜头焦距的1.6倍)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        },
+        {
+          "label": "镜头卡口",
+          "value": "佳能EF卡口",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-2",
+      "title": "成像元件",
+      "rows": [
+        {
+          "label": "类型",
+          "value": "高灵敏度、高分辨率,大尺寸单片CMOS图像感应器",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        },
+        {
+          "label": "像素",
+          "value": "有效像素：约1010万像素； 总像素：约1050万像素",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        },
+        {
+          "label": "长宽比",
+          "value": "3:2",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        },
+        {
+          "label": "色彩滤镜系统",
+          "value": "RGB原色滤镜",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        },
+        {
+          "label": "低通滤镜",
+          "value": "位于图像感应器的前面，不可取下",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        },
+        {
+          "label": "除尘功能",
+          "value": "(1) 自动感应器清洁； (2) 手动感应器清洁； (3) 除尘数据添加到拍摄的图像",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-3",
+      "title": "记录系统",
+      "rows": [
+        {
+          "label": "记录格式",
+          "value": "相机文件系统设计规则2.0",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        },
+        {
+          "label": "图像类型",
+          "value": "JPEG，RAW(14位，佳能原创)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        },
+        {
+          "label": "RAW+JPEG 同步记录",
+          "value": "提供(sRAW+JPEG亦可)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        },
+        {
+          "label": "文件大小／(1) 大/精细：",
+          "value": "约3.5 MB (3888×2592像素)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        },
+        {
+          "label": "(2) 大/普通：",
+          "value": "约1.8 MB (3888×2592像素)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        },
+        {
+          "label": "(3) 中/精细：",
+          "value": "约2.1 MB (2816×1880像素)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        },
+        {
+          "label": "(4) 中/普通：",
+          "value": "约1.1 MB (2816×1880像素)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        },
+        {
+          "label": "(5) 小/精细：",
+          "value": "约1.2 MB (1936×1288像素)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        },
+        {
+          "label": "(6) 小/普通：",
+          "value": "约0.7 MB (1936×1288像素)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        },
+        {
+          "label": "图像文件／(7) RAW：",
+          "value": "约12.4 MB (3888×2592像素)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        },
+        {
+          "label": "(8) sRAW (小RAW)：",
+          "value": "约7.1 MB (1936×1288像素)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html",
+          "condition": "* 文件准确大小取决于被摄体、ISO感光度和“照片风格”等"
+        },
+        {
+          "label": "文件编号",
+          "value": "连续编号，自动重设，手动重设",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        },
+        {
+          "label": "色彩空间",
+          "value": "sRGB, Adobe RGB",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        },
+        {
+          "label": "照片风格",
+          "value": "标准、人像、风光、中性、可靠设置、单色、用户定义1－3",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        },
+        {
+          "label": "记录功能",
+          "value": "安装WFT-E3/E3A时，将图像记录到CF卡和与WFT-E3/E3A连接的USB外部媒体的方式如下：； (1) 标准； (2) 自动切换记录媒体； (3) 根据图像记录画质分别记录； (4) 记录具有相同尺寸的图像",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        },
+        {
+          "label": "备份记录",
+          "value": "安装WFT-E3/E3A时可用",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-4",
+      "title": "白平衡",
+      "rows": [
+        {
+          "label": "类型",
+          "value": "自动、日光、阴影、阴天、钨丝灯、白色荧光灯、闪光灯、自定义、色温设置",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        },
+        {
+          "label": "自动白平衡",
+          "value": "使用图像感应器的自动白平衡",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        },
+        {
+          "label": "色温补偿",
+          "value": "白平衡校正： ±9级，以整级为增量",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html",
+          "condition": "白平衡包围曝光： ±3级，以整级为增量* 可选择蓝/琥珀色或洋红/绿色偏移"
+        },
+        {
+          "label": "色温信息传输",
+          "value": "提供",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-5",
+      "title": "取景器",
+      "rows": [
+        {
+          "label": "类型",
+          "value": "眼平五棱镜",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        },
+        {
+          "label": "视野率",
+          "value": "垂直/水平视野率均约为95%",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        },
+        {
+          "label": "放大倍率",
+          "value": "约0.95倍(50mm镜头无限远处屈光度为－1m-1)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        },
+        {
+          "label": "眼点",
+          "value": "约22 mm(距目镜镜片中心)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        },
+        {
+          "label": "内置屈光度调整",
+          "value": "约－3.0到+1.0 m-1 (dpt)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        },
+        {
+          "label": "对焦屏",
+          "value": "可更换(2种选购)，提供Ef-A标准对焦屏幕",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        },
+        {
+          "label": "反光镜",
+          "value": "快回式半透明反光镜(透光率:反光率为40:60，使用EF 600mm f/4L IS USM或更短镜头时，无取景器变黑情况)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        },
+        {
+          "label": "取景器信息",
+          "value": "自动对焦信息(自动对焦点、合焦确认指示灯)、曝光信息(快门速度、光圈、自动曝光锁、曝光量、ISO感光度、曝光警告)、闪光信息(闪光灯准备就绪、高速同步、闪光曝光锁定、闪光曝光补偿)、单色拍摄、白平衡校正、最大连拍数量、CF卡信息",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        },
+        {
+          "label": "景深预视",
+          "value": "使用景深预视按钮启用",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-6",
+      "title": "自动对焦",
+      "rows": [
+        {
+          "label": "类型",
+          "value": "TTL辅助影像重合、相位检测",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        },
+        {
+          "label": "自动对焦点",
+          "value": "9点(十字型)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        },
+        {
+          "label": "测光范围",
+          "value": "EV－0.5－18 (温度23℃/73℉，ISO 100)。",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        },
+        {
+          "label": "对焦模式",
+          "value": "单次自动对焦、人工智能伺服自动对焦、人工智能自动对焦、手动对焦(MF)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        },
+        {
+          "label": "自动对焦点选择",
+          "value": "自动选择、手动选择",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        },
+        {
+          "label": "选定自动对焦点显示",
+          "value": "在取景器中叠加显示并在液晶面板上进行提示。",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        },
+        {
+          "label": "自动对焦辅助光",
+          "value": "内置闪光灯发出短促连续闪光； 有效范围：在中央约4.0m/13.1英尺，周围约3.5m/11.5英尺",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-7",
+      "title": "曝光控制",
+      "rows": [
+        {
+          "label": "测光模式",
+          "value": "35区TTL全开光圈测光； · 评价测光(可与任意自动对焦点联动)； · 局部测光(在中央约占取景器面积9%)； · 点测光(在中央约占取景器面积3.8%)； · 中央重点平均测光",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        },
+        {
+          "label": "测光范围",
+          "value": "EV 1－20 (温度23℃/73℉，EF 50mm f/1.4 USM镜头，ISO 100)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        },
+        {
+          "label": "曝光控制",
+          "value": "程序自动曝光(全自动、人像、风光、近摄、运动、夜景人像、闪光灯关闭、程序)，快门优先自动曝光，光圈优先自动曝光，景深优先自动曝光，手动曝光，E-TTL II自动闪光",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        },
+        {
+          "label": "ISO感光度／基本拍摄区模式：",
+          "value": "ISO 100－800，自动设置",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        },
+        {
+          "label": "创意拍摄区模式：",
+          "value": "ISO 100－1600(以1/3级为增量)，自动，或ISO感光度可扩展到ISO 3200",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        },
+        {
+          "label": "曝光补偿／手动",
+          "value": "±2级，以1/3或1/2级为增量(可与自动包围曝光组合)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        },
+        {
+          "label": "自动包围曝光",
+          "value": "±2级，以1/3或1/2级为增量",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        },
+        {
+          "label": "自动曝光锁定／自动：",
+          "value": "合焦后，使用评价测光在“单次自动对焦”模式中应用",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        },
+        {
+          "label": "手动：",
+          "value": "按自动曝光锁定按钮",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-8",
+      "title": "快门",
+      "rows": [
+        {
+          "label": "类型",
+          "value": "电子控制焦平面快门",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        },
+        {
+          "label": "快门速度",
+          "value": "1/8000到1/60秒，闪光同步速度1/250秒； 1/8000到30秒，B门(全快门速度范围。可用范围根据拍摄模式而有所不同。)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        },
+        {
+          "label": "快门释放",
+          "value": "轻触式电磁释放",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        },
+        {
+          "label": "自拍器",
+          "value": "约10秒或2秒延迟",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        },
+        {
+          "label": "遥控：",
+          "value": "使用N3型端子遥控",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-9",
+      "title": "内置闪光灯",
+      "rows": [
+        {
+          "label": "类型",
+          "value": "可收回自动弹出式闪光灯",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        },
+        {
+          "label": "闪光测光",
+          "value": "E-TTL II自动闪光",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        },
+        {
+          "label": "闪光指数",
+          "value": "约13/43 (ISO 100 以米/英尺为单位)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        },
+        {
+          "label": "回电时间",
+          "value": "约3秒",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        },
+        {
+          "label": "闪光灯准备就绪指示",
+          "value": "取景器中闪光灯准备就绪图标亮起",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        },
+        {
+          "label": "闪光灯覆盖率",
+          "value": "约17mm镜头视角",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        },
+        {
+          "label": "闪光曝光补偿",
+          "value": "±2级，以1/3或1/2级为增量",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        },
+        {
+          "label": "闪光曝光锁定",
+          "value": "提供",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-10",
+      "title": "驱动系统",
+      "rows": [
+        {
+          "label": "驱动模式",
+          "value": "单张、高速连拍、低速连拍和自拍器(约10秒或2秒延迟)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        },
+        {
+          "label": "连拍速度(大概值)",
+          "value": "高速：最多6.5张/秒，低速：最多约3张/秒",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        },
+        {
+          "label": "最大连拍数量／JPEG(大/精细)：",
+          "value": "约75张",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        },
+        {
+          "label": "图像文件／RAW:",
+          "value": "约17张",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        },
+        {
+          "label": "RAW+JPEG(大/精细)：／约14张",
+          "value": "* 基于以1GB CF卡、ISO 100和“标准照片风格”进行高速连拍的佳能测试标准。； * 根据被摄体、CF卡品牌、图像记录画质、ISO感光度、驱动模式、“照片风格”等而有所不同。",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-11",
+      "title": "液晶监视器",
+      "rows": [
+        {
+          "label": "类型",
+          "value": "TFT彩色液晶监视器",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        },
+        {
+          "label": "监视器的屏幕尺寸",
+          "value": "约3.0英寸",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        },
+        {
+          "label": "点数",
+          "value": "约230,000",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        },
+        {
+          "label": "视野率",
+          "value": "约100%",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        },
+        {
+          "label": "亮度调整",
+          "value": "提供7个等级",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        },
+        {
+          "label": "界面语言",
+          "value": "18种",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-12",
+      "title": "图像回放",
+      "rows": [
+        {
+          "label": "显示格式",
+          "value": "单张图像、单张图像+图像记录质量、拍摄信息、柱状图、四张图像索引或九张图像索引、放大显示(约1.5倍－10倍)、图像旋转、图像跳转(按照1/10/100张图像、1屏或拍摄日期跳转)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        },
+        {
+          "label": "高光警告",
+          "value": "提供(曝光过度的高光区域会闪烁)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-15",
+      "title": "电源",
+      "rows": [
+        {
+          "label": "电池",
+          "value": "一块BP-511A、BP-514、BP-511或BP-512电池 * 可通过交流电适配器套装ACK-E2使用交流电源； * 电池盒兼手柄BG-E2N或BG-E2可以使用AA(5号)电池供电。",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        },
+        {
+          "label": "电池可拍摄张数／",
+          "value": "[大约拍摄数量]",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        },
+        {
+          "label": "温度",
+          "value": "拍摄条件",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html",
+          "condition": "不使用闪光灯 / 50%使用闪光灯"
+        },
+        {
+          "label": "电池续航温度／23℃ / 73℉",
+          "value": "约1100张 / 800张",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        },
+        {
+          "label": "电池续航温度／0℃ / 32℉",
+          "value": "约950张 / 700张",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html",
+          "condition": "* 上述数值是在使用充满电的BP-511A电池的情况下获得的； * 上述数值基于CIPA(相机影像器材工业协会)测试标准"
+        },
+        {
+          "label": "电量检查",
+          "value": "自动",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        },
+        {
+          "label": "节电",
+          "value": "提供。在1、2、4、8、15或30分钟后关闭电源",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        },
+        {
+          "label": "后备电池",
+          "value": "一块CR2016锂电池",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        },
+        {
+          "label": "启动时间",
+          "value": "约0.15秒",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-16",
+      "title": "尺寸及重量",
+      "rows": [
+        {
+          "label": "尺寸(宽×高×厚)",
+          "value": "约145.5×107.8×73.5 mm/5.7×4.2×2.9英寸",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        },
+        {
+          "label": "重量",
+          "value": "约740 g/26.1 oz.(仅机身)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-17",
+      "title": "操作环境",
+      "rows": [
+        {
+          "label": "工作温度范围",
+          "value": "0℃－40℃/ 32℉－104℉",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        },
+        {
+          "label": "工作湿度",
+          "value": "85%或更低",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+        }
+      ]
+    }
+  ]
+}

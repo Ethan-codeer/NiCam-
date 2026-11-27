@@ -1,0 +1,243 @@
+{
+  "id": "sony-a99",
+  "name": "Sony α99",
+  "brand": "sony",
+  "year": null,
+  "format": "全画幅",
+  "type": "半透镜相机",
+  "megapixels": 24.3,
+  "width": null,
+  "height": null,
+  "depth": null,
+  "description": "索尼全画幅可换镜头数码相机。技术参数整理自索尼官方规格页。",
+  "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-slt-a90-series/slt-a99v/specifications",
+  "verification": "verified",
+  "digital": true,
+  "specGroups": [
+    {
+      "id": "lens",
+      "title": "镜头与卡口",
+      "rows": [
+        {
+          "label": "Sony A 卡口",
+          "value": "支持",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-slt-a90-series/slt-a99v/specifications"
+        }
+      ]
+    },
+    {
+      "id": "sensor",
+      "title": "传感器",
+      "rows": [
+        {
+          "label": "传感器类型",
+          "value": "CMOS 传感器",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-slt-a90-series/slt-a99v/specifications"
+        },
+        {
+          "label": "彩色滤镜",
+          "value": "R, G, B, Primary color",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-slt-a90-series/slt-a99v/specifications"
+        },
+        {
+          "label": "传感器尺寸",
+          "value": "35.8 x 23.9 mm",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-slt-a90-series/slt-a99v/specifications"
+        },
+        {
+          "label": "防尘涂层",
+          "value": "支持",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-slt-a90-series/slt-a99v/specifications"
+        }
+      ]
+    },
+    {
+      "id": "camera",
+      "title": "拍摄功能",
+      "rows": [
+        {
+          "label": "有效像素",
+          "value": "约 24.3",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-slt-a90-series/slt-a99v/specifications"
+        },
+        {
+          "label": "白平衡包围",
+          "value": "3 张, 高／低可选",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-slt-a90-series/slt-a99v/specifications"
+        },
+        {
+          "label": "总像素",
+          "value": "约 24.7",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-slt-a90-series/slt-a99v/specifications"
+        },
+        {
+          "label": "ISO 感光度",
+          "value": "ISO100 - 25600 等效",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-slt-a90-series/slt-a99v/specifications"
+        },
+        {
+          "label": "白平衡色温范围",
+          "value": "2500–9900 k (G7 至 M7,15 档) (A7 至 B7, 15 档)",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-slt-a90-series/slt-a99v/specifications"
+        },
+        {
+          "label": "白平衡模式",
+          "value": "自动、日光、阴影、阴天、白炽灯、荧光灯、闪光灯、色温及滤镜、自定义",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-slt-a90-series/slt-a99v/specifications"
+        }
+      ]
+    },
+    {
+      "id": "stabilization",
+      "title": "防抖",
+      "rows": [
+        {
+          "label": "机身防抖效果",
+          "value": "约 2.5–4.5 档；效果随拍摄条件及镜头变化",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-slt-a90-series/slt-a99v/specifications"
+        },
+        {
+          "label": "传感器位移防抖",
+          "value": "支持",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-slt-a90-series/slt-a99v/specifications"
+        }
+      ]
+    },
+    {
+      "id": "focus",
+      "title": "自动对焦",
+      "rows": [
+        {
+          "label": "对焦检测器",
+          "value": "19 点 (11 点为十字型)",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-slt-a90-series/slt-a99v/specifications"
+        },
+        {
+          "label": "自动对焦模式",
+          "value": "单次 AF, 自动 AF, 连续 AF, Depth Map Assist 连续 AF",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-slt-a90-series/slt-a99v/specifications"
+        },
+        {
+          "label": "对焦辅助灯",
+          "value": "支持 (内置 LED)",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-slt-a90-series/slt-a99v/specifications"
+        },
+        {
+          "label": "自动对焦范围（ISO 100）",
+          "value": "-1 至 17",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-slt-a90-series/slt-a99v/specifications"
+        }
+      ]
+    },
+    {
+      "id": "exposure",
+      "title": "曝光与测光",
+      "rows": [
+        {
+          "label": "自动曝光包围",
+          "value": "3 或 5 张；步长 1/3、1/2、2/3、2、3EV，其中 2／3EV 仅可拍 3 张",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-slt-a90-series/slt-a99v/specifications"
+        },
+        {
+          "label": "自动曝光锁定",
+          "value": "支持半按快门或 AEL 按钮锁定",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-slt-a90-series/slt-a99v/specifications"
+        },
+        {
+          "label": "测光系统",
+          "value": "1200-zone evaluative metering",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-slt-a90-series/slt-a99v/specifications"
+        },
+        {
+          "label": "曝光补偿",
+          "value": "支持 (+/-5.0 EV, 1/3, 1/2 EV 步长可选)",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-slt-a90-series/slt-a99v/specifications"
+        }
+      ]
+    },
+    {
+      "id": "shutter",
+      "title": "快门",
+      "rows": [
+        {
+          "label": "快门速度",
+          "value": "1/8000–30 及 B 门",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-slt-a90-series/slt-a99v/specifications"
+        },
+        {
+          "label": "闪光同步速度",
+          "value": "1/250",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-slt-a90-series/slt-a99v/specifications"
+        },
+        {
+          "label": "快门结构",
+          "value": "电子控制纵走式焦平面快门",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-slt-a90-series/slt-a99v/specifications"
+        }
+      ]
+    },
+    {
+      "id": "flash",
+      "title": "闪光",
+      "rows": [
+        {
+          "label": "闪光测光方式",
+          "value": "ADI/Pre-flash TTL",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-slt-a90-series/slt-a99v/specifications"
+        },
+        {
+          "label": "闪光模式",
+          "value": "自动闪光, 强制闪光, 慢速同步, 后帘同步 Slow Speed sync.",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-slt-a90-series/slt-a99v/specifications"
+        },
+        {
+          "label": "闪光补偿",
+          "value": "+/-3.0 EV (可选 1/3 或 1/2 EV 步长)",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-slt-a90-series/slt-a99v/specifications"
+        }
+      ]
+    },
+    {
+      "id": "finder",
+      "title": "电子取景器",
+      "rows": [
+        {
+          "label": "取景视野率",
+          "value": "100",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-slt-a90-series/slt-a99v/specifications"
+        },
+        {
+          "label": "屈光度调节",
+          "value": "-4.0 至 +3.0 屈光度",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-slt-a90-series/slt-a99v/specifications"
+        },
+        {
+          "label": "取景器类型",
+          "value": "电子",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-slt-a90-series/slt-a99v/specifications"
+        }
+      ]
+    },
+    {
+      "id": "screen",
+      "title": "显示屏",
+      "rows": [
+        {
+          "label": "显示屏点数",
+          "value": "1,228,800",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-slt-a90-series/slt-a99v/specifications"
+        },
+        {
+          "label": "显示屏尺寸",
+          "value": "3 in/7.5 cm 广域",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-slt-a90-series/slt-a99v/specifications"
+        },
+        {
+          "label": "显示屏类型",
+          "value": "TFT drive",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-slt-a90-series/slt-a99v/specifications"
+        }
+      ]
+    }
+  ]
+}

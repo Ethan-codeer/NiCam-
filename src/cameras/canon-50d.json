@@ -1,0 +1,511 @@
+{
+  "id": "canon-50d",
+  "name": "Canon EOS 50D",
+  "brand": "canon",
+  "year": 2008,
+  "format": "APS-C",
+  "type": "单反相机",
+  "megapixels": 15.1,
+  "width": 145.5,
+  "height": 107.8,
+  "depth": 73.5,
+  "description": "Canon EOS 50D，APS-C可换镜头数码相机。",
+  "sourceUrl": "https://global.canon/zh/c-museum/product/dslr799.html",
+  "verification": "verified",
+  "digital": true,
+  "specGroups": [
+    {
+      "id": "museum-1",
+      "title": "类型",
+      "rows": [
+        {
+          "label": "类型",
+          "value": "带有内置闪光灯的自动对焦/自动曝光单镜头反光式数码相机",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr799.html"
+        },
+        {
+          "label": "记录媒体",
+          "value": "1代或2代CF卡，兼容UDMA",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr799.html"
+        },
+        {
+          "label": "图像感应器尺寸",
+          "value": "约22.3 x 14.9 mm",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr799.html"
+        },
+        {
+          "label": "兼容镜头",
+          "value": "佳能EF镜头(包括EF-S镜头)； (35毫米换算焦距约为镜头焦距的1.6倍)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr799.html"
+        },
+        {
+          "label": "镜头卡口",
+          "value": "佳能EF卡口",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr799.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-2",
+      "title": "图像感应器",
+      "rows": [
+        {
+          "label": "类型",
+          "value": "CMOS图像感应器",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr799.html"
+        },
+        {
+          "label": "有效像素",
+          "value": "约1510万像素",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr799.html"
+        },
+        {
+          "label": "长宽比",
+          "value": "3:2",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr799.html"
+        },
+        {
+          "label": "除尘功能",
+          "value": "自动、手动、添加除尘数据",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr799.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-3",
+      "title": "记录系统",
+      "rows": [
+        {
+          "label": "记录格式",
+          "value": "相机文件系统设计规则2.0",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr799.html"
+        },
+        {
+          "label": "图像类型",
+          "value": "JPEG、RAW(14位，佳能原创)； 可以同时记录RAW+JPEG",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr799.html"
+        },
+        {
+          "label": "记录像素／大",
+          "value": "约1510万像素(4752 x 3168)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr799.html"
+        },
+        {
+          "label": "中",
+          "value": "约800万像素(3456 x 2304)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr799.html"
+        },
+        {
+          "label": "小",
+          "value": "约370万像素(2352 x 1568)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr799.html"
+        },
+        {
+          "label": "图像文件／RAW",
+          "value": "约1510万像素(4752 x 3168)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr799.html"
+        },
+        {
+          "label": "图像文件／sRAW1",
+          "value": "约710万像素(3267 x 2178)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr799.html"
+        },
+        {
+          "label": "图像文件／sRAW2",
+          "value": "约380万像素(2376 x 1584)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr799.html"
+        },
+        {
+          "label": "创建/选择文件夹",
+          "value": "可以",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr799.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-4",
+      "title": "图像处理",
+      "rows": [
+        {
+          "label": "照片风格",
+          "value": "标准、人像、风光、中性、可靠设置、单色、用户定义1-3",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr799.html"
+        },
+        {
+          "label": "白平衡",
+          "value": "自动、预设(日光、阴影、阴天、钨丝灯、白色荧光灯、闪光灯)、用户自定义、色温设置(约2500-10000K)； 具备白平衡校正和； 白平衡包围曝光功能 * 支持色温信息传输",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr799.html"
+        },
+        {
+          "label": "降噪",
+          "value": "可应用于长时间曝光和高ISO感光度拍摄",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr799.html"
+        },
+        {
+          "label": "自动图像亮度校正",
+          "value": "自动亮度优化",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr799.html"
+        },
+        {
+          "label": "高光色调优先",
+          "value": "提供",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr799.html"
+        },
+        {
+          "label": "镜头周边光量校正",
+          "value": "提供",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr799.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-5",
+      "title": "取景器",
+      "rows": [
+        {
+          "label": "类型",
+          "value": "眼平五棱镜",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr799.html"
+        },
+        {
+          "label": "视野率",
+          "value": "垂直/水平方向约为95%",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr799.html"
+        },
+        {
+          "label": "放大倍率",
+          "value": "约0.95倍(－1m-1，使用50mm镜头对无限远处对焦)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr799.html"
+        },
+        {
+          "label": "眼点",
+          "value": "约22 mm(自目镜透镜中央起-1m-1)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr799.html"
+        },
+        {
+          "label": "内置屈光度调节",
+          "value": "约-3.0 – +1.0 m-1 (dpt)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr799.html"
+        },
+        {
+          "label": "对焦屏",
+          "value": "具备可更换(2种选购)、Ef-A标准对焦屏",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr799.html"
+        },
+        {
+          "label": "反光镜",
+          "value": "快回型",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr799.html"
+        },
+        {
+          "label": "景深预视",
+          "value": "提供",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr799.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-6",
+      "title": "自动对焦",
+      "rows": [
+        {
+          "label": "类型",
+          "value": "TTL辅助影像重合，相位检测",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr799.html"
+        },
+        {
+          "label": "自动对焦点",
+          "value": "9点(全部为十字型)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr799.html"
+        },
+        {
+          "label": "测光范围",
+          "value": "EV -0.5 – 18 (at 23°C/73°F, ISO 100)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr799.html"
+        },
+        {
+          "label": "对焦模式",
+          "value": "单次自动对焦、人工智能伺服自动对焦、人工智能自动对焦、手动对焦(MF)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr799.html"
+        },
+        {
+          "label": "自动对焦辅助光",
+          "value": "由内置闪光灯发出的短促连续闪光",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr799.html"
+        },
+        {
+          "label": "自动对焦微调",
+          "value": "可进行自动对焦微调",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr799.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-7",
+      "title": "曝光控制",
+      "rows": [
+        {
+          "label": "测光模式",
+          "value": "35区TTL全开光圈测光； • 评价测光(可与所有自动对焦点联动)； • 局部测光(取景器中央约9%的面积)； • 点测光(取景器中央约3.8%的面积)； • 中央重点平均测光",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr799.html"
+        },
+        {
+          "label": "测光范围",
+          "value": "EV 1 – 20 (23℃/73℉、使用EF50mm f/1.4 USM镜头、ISO 100)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr799.html"
+        },
+        {
+          "label": "曝光控制",
+          "value": "程序自动曝光(全自动、人像、风光、近摄、运动、夜景人像、闪光灯关闭、创意自动、程序)、快门优先自动曝光、光圈优先自动曝光、景深自动曝光、手动曝光",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr799.html"
+        },
+        {
+          "label": "ISO感光度 (推荐曝光指数)",
+          "value": "基本拍摄区模式： 在ISO 100-1600之间自动设置； 创意拍摄区模式： ISO 100－3200(以1/3级为增量)、自动或ISO感光度可扩展为ISO 6400或ISO 12800",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr799.html"
+        },
+        {
+          "label": "曝光补偿",
+          "value": "手动和自动包围曝光(可与手动曝光补偿组合使用)； 可设置数值： ±2级间以1/3或1/2级为单位调节",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr799.html"
+        },
+        {
+          "label": "自动曝光锁",
+          "value": "自动： 在使用评价测光的单次自动对焦模式下合焦时应用； 手动： 按自动曝光锁按钮",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr799.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-8",
+      "title": "快门",
+      "rows": [
+        {
+          "label": "类型",
+          "value": "电子控制焦平面快门",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr799.html"
+        },
+        {
+          "label": "快门速度",
+          "value": "1/8000秒至1/60秒(全自动模式)、闪光同步速度1/250秒； 1/8000秒至30秒、B门(全快门速度范围。可用范围根据拍摄模式而有所不同。)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr799.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-9",
+      "title": "闪光灯",
+      "rows": [
+        {
+          "label": "内置闪光灯",
+          "value": "可收回、自动弹起式闪光灯； 闪光指数： 约13/43 (ISO 100，以米/英尺为单位)； 闪光灯覆盖范围： 约17mm镜头视角； 回电时间约3秒",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr799.html"
+        },
+        {
+          "label": "外接闪光灯",
+          "value": "EX系列闪光灯(能用相机设置功能)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr799.html"
+        },
+        {
+          "label": "闪光测光",
+          "value": "E-TTL II自动闪光",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr799.html"
+        },
+        {
+          "label": "闪光曝光补偿",
+          "value": "±2级间以1/3或1/2级为单位调节",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr799.html"
+        },
+        {
+          "label": "闪光曝光锁",
+          "value": "提供",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr799.html"
+        },
+        {
+          "label": "PC端子",
+          "value": "提供",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr799.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-10",
+      "title": "驱动系统",
+      "rows": [
+        {
+          "label": "驱动模式",
+          "value": "单拍、高速连拍、低速连拍、以及自拍(约10秒或2秒延时)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr799.html"
+        },
+        {
+          "label": "连拍速度",
+          "value": "高速： 最大约6.3张/秒，； 低速： 最大约3张/秒",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr799.html",
+          "condition": "数据基于佳能测试标准((ISO100和标准照片风格)，使用2GB存储卡。； 括号中的数字应用于使用Ultra DMA (UDMA)2GB存储卡时的佳能测试标准"
+        },
+        {
+          "label": "最大连拍数量 (高速连拍)",
+          "value": "JPEG 大/精细： 约60张(约90张)，； RAW： 约16张(约16张)； RAW+JPEG 大/精细： 约10张(约10张) * 数据基于佳能测试标准((ISO100和标准照片风格)，使用2GB存储卡。； * 括号中的数字应用于使用Ultra DMA (UDMA)2GB存储卡时的佳能测试标准",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr799.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-11",
+      "title": "实时显示拍摄",
+      "rows": [
+        {
+          "label": "对焦",
+          "value": "快速模式(相差检测)； 实时模式、实时面部优先模式(反差检测)； 手动对焦(可放大约5倍/10倍)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr799.html"
+        },
+        {
+          "label": "测光模式",
+          "value": "使用图像感应器进行评价测光",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr799.html"
+        },
+        {
+          "label": "测光范围",
+          "value": "EV 0－20 (23℃/73℉、使用EF50mm f/1.4 USM镜头、ISO 100)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr799.html"
+        },
+        {
+          "label": "静音拍摄",
+          "value": "提供",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr799.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-12",
+      "title": "液晶监视器",
+      "rows": [
+        {
+          "label": "类型",
+          "value": "TFT彩色液晶监视器(可进行7级亮度调节)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr799.html"
+        },
+        {
+          "label": "监视器尺寸及点数",
+          "value": "约3英寸，约920,000点(VGA)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr799.html"
+        },
+        {
+          "label": "视野率",
+          "value": "约100%",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr799.html"
+        },
+        {
+          "label": "界面语言",
+          "value": "25",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr799.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-13",
+      "title": "图像回放",
+      "rows": [
+        {
+          "label": "图像显示格式",
+          "value": "单张、单张+信息(图像记录画质、拍摄信息、柱状图)、四张图像索引、九张图像索引、可旋转图像",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr799.html"
+        },
+        {
+          "label": "变焦放大",
+          "value": "约1.5倍-10倍",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr799.html"
+        },
+        {
+          "label": "图像浏览方法",
+          "value": "单张图像、10张或100张图像跳转、按屏幕、拍摄日期、文件夹跳转",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr799.html"
+        },
+        {
+          "label": "高光警告",
+          "value": "曝光过度的高光区域会闪烁",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr799.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-16",
+      "title": "接口",
+      "rows": [
+        {
+          "label": "数字端子",
+          "value": "用于计算机通讯和直接打印(Hi-Speed USB)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr799.html"
+        },
+        {
+          "label": "视频输出端子",
+          "value": "φ3.5mm微型插孔(可选择NTSC/PAL)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr799.html"
+        },
+        {
+          "label": "HDMI mini OUT端子",
+          "value": "C型",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr799.html"
+        },
+        {
+          "label": "遥控端子",
+          "value": "与经由N3型的遥控器兼容",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr799.html"
+        },
+        {
+          "label": "扩展系统端子",
+          "value": "用于连接无线文件传输器WFT-E3/E3A",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr799.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-17",
+      "title": "电源",
+      "rows": [
+        {
+          "label": "电池",
+          "value": "电池BP-511A ( 1节) * 可通过交流电适配器套装ACK-E2使用交流电源； * 安装电池盒兼手柄BG-E2N或BG-E2时，可以使用5号（AA/LR6）电池",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr799.html"
+        },
+        {
+          "label": "电池可拍摄张数 (基于CIPA测试标准)",
+          "value": "50%使用闪光灯的通常拍摄； 23℃/73℉时约640张。 0℃/32℉时约540张。； 50%使用闪光灯的实时显示拍摄； 23℃/73℉时约170张。 0℃/32℉时约130张。",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr799.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-18",
+      "title": "尺寸及重量",
+      "rows": [
+        {
+          "label": "尺寸(宽×高×厚)",
+          "value": "约145.5×107.8×73.5 mm/5.7×4.2×2.9英寸",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr799.html"
+        },
+        {
+          "label": "重量",
+          "value": "约730 g/25.7 oz.(仅机身)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr799.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-19",
+      "title": "操作环境",
+      "rows": [
+        {
+          "label": "工作温度范围",
+          "value": "0°C – 40°C / 32°F – 104°F",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr799.html"
+        },
+        {
+          "label": "工作湿度",
+          "value": "85%或更低",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr799.html"
+        }
+      ]
+    }
+  ]
+}

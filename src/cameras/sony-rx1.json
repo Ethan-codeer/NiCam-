@@ -1,0 +1,248 @@
+{
+  "id": "sony-rx1",
+  "name": "Sony RX1",
+  "brand": "sony",
+  "year": null,
+  "format": "全画幅",
+  "type": "固定镜头相机",
+  "megapixels": 24.3,
+  "width": 113.3,
+  "height": 65.4,
+  "depth": 69.6,
+  "description": "索尼全画幅固定镜头数码相机。技术参数整理自索尼官方规格页。",
+  "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx1/specifications",
+  "verification": "verified",
+  "digital": true,
+  "specGroups": [
+    {
+      "id": "sensor",
+      "title": "传感器",
+      "rows": [
+        {
+          "label": "有效像素",
+          "value": "24.3MP",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx1/specifications"
+        },
+        {
+          "label": "传感器类型",
+          "value": "35mm Full Frame Exmor™ CMOS 传感器",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx1/specifications"
+        }
+      ]
+    },
+    {
+      "id": "lens",
+      "title": "镜头与卡口",
+      "rows": [
+        {
+          "label": "镜头类型",
+          "value": "ZEISS Sonnar T",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx1/specifications"
+        },
+        {
+          "label": "等效焦距及视角",
+          "value": "63deg.(35mm)",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx1/specifications"
+        },
+        {
+          "label": "实际焦距",
+          "value": "f=35 mm",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx1/specifications"
+        },
+        {
+          "label": "对焦距离（自镜头前端）",
+          "value": "24 cm - 无限远 (14 cm - 29 cm in Macro 模式)",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx1/specifications"
+        },
+        {
+          "label": "滤镜口径",
+          "value": "49mm",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx1/specifications"
+        },
+        {
+          "label": "最大光圈",
+          "value": "F2",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx1/specifications"
+        }
+      ]
+    },
+    {
+      "id": "screen",
+      "title": "显示屏",
+      "rows": [
+        {
+          "label": "显示屏规格",
+          "value": "3.0'' (7.5 cm) (4:3) / 1,228,800 点 / Xtra Fine / TFT LCD",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx1/specifications"
+        }
+      ]
+    },
+    {
+      "id": "finder",
+      "title": "电子取景器",
+      "rows": [
+        {
+          "label": "取景器",
+          "value": "Optional (sold separately)",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx1/specifications"
+        }
+      ]
+    },
+    {
+      "id": "camera",
+      "title": "拍摄功能",
+      "rows": [
+        {
+          "label": "最高连拍速度（最大像素）",
+          "value": "5 张／秒 (在速度优先连拍模式下)",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx1/specifications"
+        },
+        {
+          "label": "照片防抖",
+          "value": "视频支持电子抖动减轻",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx1/specifications"
+        },
+        {
+          "label": "对焦模式",
+          "value": "自动对焦 (AF), 直接手动对焦 (DMF), 手动对焦 (MF)",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx1/specifications"
+        },
+        {
+          "label": "视频 ISO 感光度",
+          "value": "ISO 100 级-ISO6400 级 (1/3 EV 步长), 自动 (ISO100级-3200级, 可设上下限)",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx1/specifications"
+        },
+        {
+          "label": "快门速度",
+          "value": "程序／光圈优先／快门优先／手动为 30–1/4000 秒，手动另有 B 门；智能自动为 4–1/4000 秒。F5.6 及以上光圈值可达 1/4000 秒，F2 最快 1/2000 秒",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx1/specifications"
+        },
+        {
+          "label": "测光模式",
+          "value": "多区, 中央重点, 点",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx1/specifications"
+        },
+        {
+          "label": "自拍定时",
+          "value": "关闭 / 10秒 / 2秒",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx1/specifications"
+        },
+        {
+          "label": "白平衡",
+          "value": "自动、日光、阴影、阴天、白炽灯、荧光灯、闪光灯、色温及滤镜、自定义",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx1/specifications"
+        },
+        {
+          "label": "照片 ISO 感光度",
+          "value": "ISO 100-102400",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx1/specifications"
+        },
+        {
+          "label": "图像处理器",
+          "value": "BIONZ™",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx1/specifications"
+        },
+        {
+          "label": "曝光补偿",
+          "value": "+/- 3.0EV, 1/3 EV 步长",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx1/specifications"
+        }
+      ]
+    },
+    {
+      "id": "flash",
+      "title": "闪光",
+      "rows": [
+        {
+          "label": "闪光灯类型",
+          "value": "内置，手动弹起",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx1/specifications"
+        },
+        {
+          "label": "对焦辅助灯",
+          "value": "自动 / 关闭",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx1/specifications"
+        },
+        {
+          "label": "闪光模式",
+          "value": "关闭闪光 / 自动闪光 / 强制闪光 / 慢速同步 / 后帘同步 / 无线闪光 （需兼容的选购闪光灯）",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx1/specifications"
+        }
+      ]
+    },
+    {
+      "id": "recording",
+      "title": "影像记录",
+      "rows": [
+        {
+          "label": "记录格式",
+          "value": "照片: JPEG ( DCF, Exif, MPF Baseline ) 兼容, DPOF 兼容",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx1/specifications"
+        },
+        {
+          "label": "视频尺寸",
+          "value": "PAL/NTSC Selector: PAL 模式 AVCHD: 28M PS (1920x1080/50p) / 24M FX (1920x1080/50i) / 17M FH(1920x1080/50i) / 24M FX (1920x1080/25p) / 17M FH (1920x1080/25p) MP4: 12M (1440x1080/25p) / 3M (VGA 640x480/25p) PAL/NTSC Selector: [NTSC] 模式 AVCHD: 28M PS (1920x1080/60p) / 24M FX (1920x1080/60i) / 17M FH (1920x1080/60i) / 24M FX (1920x1080/24p) / 17M FH (1920x1080/24p) MP4: 12M (1440x1080/30p) / 3M (VGA 640x480/30p)",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx1/specifications"
+        },
+        {
+          "label": "照片尺寸",
+          "value": "[3:2] L: 24M (6000x4000) / M: 10M (3936x2624) / S: 4.6M (2640x1760); [16:9] L: 20M (6000x3376) / M: 8.7M (3936x2216) / S: 3.9M (2640x1488)",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx1/specifications"
+        },
+        {
+          "label": "存储介质",
+          "value": "Memory Stick Duo, Memory Stick PRO Duo, Memory Stick PRO Duo (High Speed), Memory Stick PROHG Duo, Memory Stick Micro, Memory Stick Micro (Mark2), SD 存储卡, SDHC 存储卡, SDXC 存储卡, microSD 存储卡, microSDHC 存储卡",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx1/specifications"
+        },
+        {
+          "label": "视频记录模式（规格页所列）",
+          "value": "AVCHD：1920×1080／50p、28Mbps；MP4：1440×1080／25p、12Mbps（官方此项虽标 NTSC，所列为 PAL 帧率）",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx1/specifications"
+        }
+      ]
+    },
+    {
+      "id": "interface",
+      "title": "接口",
+      "rows": [
+        {
+          "label": "输入输出接口",
+          "value": "Micro USB, Hi-Speed USB (USB 2.0), Micro HDMI, Multi Interface Shoe",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx1/specifications"
+        }
+      ]
+    },
+    {
+      "id": "power",
+      "title": "电源",
+      "rows": [
+        {
+          "label": "照片续航（CIPA）",
+          "value": "最多 220 张 / 110 分钟",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx1/specifications"
+        },
+        {
+          "label": "电池型号",
+          "value": "可充电电池 NP-BX1",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx1/specifications"
+        }
+      ]
+    },
+    {
+      "id": "body",
+      "title": "机身",
+      "rows": [
+        {
+          "label": "尺寸（宽×高×深）",
+          "value": "113.3 x 65.4 x 69.6 mm",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx1/specifications"
+        },
+        {
+          "label": "重量（CIPA）",
+          "value": "453 g (仅机身), 482 g (含电池及存储卡)",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx1/specifications"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,265 @@
+{
+  "id": "nikon-d70s",
+  "name": "Nikon D70S",
+  "brand": "nikon",
+  "year": null,
+  "format": "APS-C",
+  "type": "单反相机",
+  "megapixels": 6.1,
+  "width": 140.0,
+  "height": 111.0,
+  "depth": 78.0,
+  "description": "Nikon D70S，尼康DX画幅F卡口数码单反相机。",
+  "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d70s/spec.html",
+  "verification": "verified",
+  "digital": true,
+  "specGroups": [
+    {
+      "id": "g1",
+      "title": "基本与传感器",
+      "rows": [
+        {
+          "label": "相机类型",
+          "value": "可换镜头数码单反相机",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d70s/spec.html"
+        },
+        {
+          "label": "镜头卡口",
+          "value": "尼康F卡口；带AF触点与机身对焦耦合",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d70s/spec.html"
+        },
+        {
+          "label": "画幅",
+          "value": "DX画幅，35mm等效视角约为镜头焦距的1.5倍",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d70s/spec.html"
+        },
+        {
+          "label": "有效像素",
+          "value": "610万像素",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d70s/spec.html"
+        },
+        {
+          "label": "图像传感器",
+          "value": "23.7×15.6mm CCD",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d70s/spec.html"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "title": "照片与存储",
+      "rows": [
+        {
+          "label": "大尺寸照片",
+          "value": "3008×2000像素",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d70s/spec.html"
+        },
+        {
+          "label": "中尺寸照片",
+          "value": "2240×1488像素",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d70s/spec.html"
+        },
+        {
+          "label": "小尺寸照片",
+          "value": "1504×1000像素",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d70s/spec.html"
+        },
+        {
+          "label": "存储介质",
+          "value": "CompactFlash、Microdrive",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d70s/spec.html"
+        },
+        {
+          "label": "RAW记录",
+          "value": "12位RAW；压缩记录",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d70s/spec.html"
+        },
+        {
+          "label": "JPEG画质",
+          "value": "JPEG Baseline；FINE、NORMAL、BASIC，压缩率约1/4、1/8、1/16",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d70s/spec.html"
+        },
+        {
+          "label": "同时记录",
+          "value": "RAW + JPEG",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d70s/spec.html"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "title": "取景与显示",
+      "rows": [
+        {
+          "label": "光学取景器",
+          "value": "眼平五面镜光学取景器",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d70s/spec.html"
+        },
+        {
+          "label": "取景器视野率",
+          "value": "上下左右约95%",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d70s/spec.html"
+        },
+        {
+          "label": "取景器放大倍率",
+          "value": "约0.75倍（50mm f/1.4镜头、无限远、屈光度−1.0m⁻¹）",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d70s/spec.html"
+        },
+        {
+          "label": "眼点距离",
+          "value": "18mm（屈光度−1.0m⁻¹）",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d70s/spec.html"
+        },
+        {
+          "label": "屈光度调节",
+          "value": "-1.6～+0.5m⁻¹",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d70s/spec.html"
+        },
+        {
+          "label": "显示屏",
+          "value": "2.0英寸TFT液晶，约13万点",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d70s/spec.html"
+        },
+        {
+          "label": "反光镜",
+          "value": "快速回位式",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d70s/spec.html"
+        },
+        {
+          "label": "屏幕亮度",
+          "value": "可调节",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d70s/spec.html"
+        }
+      ]
+    },
+    {
+      "id": "g4",
+      "title": "快门与驱动",
+      "rows": [
+        {
+          "label": "快门类型",
+          "value": "CCD电子快门与机械快门配合",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d70s/spec.html"
+        },
+        {
+          "label": "快门速度",
+          "value": "1/8000～30秒；B门；T门（需ML-L3遥控器）",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d70s/spec.html"
+        },
+        {
+          "label": "闪光同步速度",
+          "value": "1/500秒及更慢快门",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d70s/spec.html"
+        },
+        {
+          "label": "自拍延时",
+          "value": "2、5、10、20秒",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d70s/spec.html"
+        },
+        {
+          "label": "连拍速度",
+          "value": "约3张/秒",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d70s/spec.html"
+        }
+      ]
+    },
+    {
+      "id": "g5",
+      "title": "曝光与感光度",
+      "rows": [
+        {
+          "label": "曝光模式",
+          "value": "P程序自动、S快门优先、A光圈优先、M手动；另有自动与场景模式",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d70s/spec.html"
+        },
+        {
+          "label": "曝光补偿",
+          "value": "±5EV；支持1/3、1/2EV步长",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d70s/spec.html"
+        },
+        {
+          "label": "感光度",
+          "value": "ISO 200～1600",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d70s/spec.html"
+        },
+        {
+          "label": "取景器测光",
+          "value": "TTL全开光圈测光；1005像素RGB传感器",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d70s/spec.html"
+        },
+        {
+          "label": "测光模式",
+          "value": "矩阵、中央重点、点测光",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d70s/spec.html"
+        },
+        {
+          "label": "白平衡",
+          "value": "自动、预设手动白平衡；6种手动选项可微调",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d70s/spec.html"
+        },
+        {
+          "label": "曝光锁定",
+          "value": "使用AE/AF锁定按钮锁定测得的曝光值",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d70s/spec.html"
+        }
+      ]
+    },
+    {
+      "id": "g6",
+      "title": "自动对焦",
+      "rows": [
+        {
+          "label": "取景器自动对焦",
+          "value": "TTL相位检测；Multi-CAM 900",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d70s/spec.html"
+        },
+        {
+          "label": "对焦点",
+          "value": "5点",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d70s/spec.html"
+        },
+        {
+          "label": "对焦锁定",
+          "value": "AF-S下半按快门，或使用AE/AF锁定按钮",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d70s/spec.html"
+        },
+        {
+          "label": "取景器AF检测范围",
+          "value": "-1～+19EV（ISO 100、20℃）",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d70s/spec.html"
+        }
+      ]
+    },
+    {
+      "id": "g7",
+      "title": "机身与连接",
+      "rows": [
+        {
+          "label": "尺寸（宽×高×深）",
+          "value": "约140×111×78mm",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d70s/spec.html"
+        },
+        {
+          "label": "重量",
+          "value": "约600g（不含电池、存储卡等附件）",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d70s/spec.html"
+        },
+        {
+          "label": "电池",
+          "value": "EN-EL3a / EN-EL3锂离子充电电池，使用1块",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d70s/spec.html"
+        },
+        {
+          "label": "USB接口",
+          "value": "USB",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d70s/spec.html"
+        },
+        {
+          "label": "三脚架接口",
+          "value": "1/4英寸（ISO 1222）",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d70s/spec.html"
+        }
+      ]
+    }
+  ]
+}

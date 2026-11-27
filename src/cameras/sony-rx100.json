@@ -1,0 +1,232 @@
+{
+  "id": "sony-rx100",
+  "name": "Sony RX100",
+  "brand": "sony",
+  "year": null,
+  "format": "1 英寸",
+  "type": "固定镜头相机",
+  "megapixels": 20.2,
+  "width": 101.6,
+  "height": 58.1,
+  "depth": 35.9,
+  "description": "索尼1 英寸固定镜头数码相机。技术参数整理自索尼官方规格页。",
+  "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100/specifications",
+  "verification": "verified",
+  "digital": true,
+  "specGroups": [
+    {
+      "id": "sensor",
+      "title": "传感器",
+      "rows": [
+        {
+          "label": "有效像素",
+          "value": "20.2MP",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100/specifications"
+        },
+        {
+          "label": "传感器类型",
+          "value": "1 英寸（13.2×8.8mm）Exmor CMOS 传感器",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100/specifications"
+        },
+        {
+          "label": "总像素",
+          "value": "约 2090 万",
+          "sourceUrl": "https://www.sony.com/electronics/support/res/manuals/D032/bdba58eb5ea23b91c96377dc0a79c187/D0321004M.pdf"
+        }
+      ]
+    },
+    {
+      "id": "lens",
+      "title": "镜头与卡口",
+      "rows": [
+        {
+          "label": "镜头类型",
+          "value": "ZEISS Vario-Sonnar T* Lens, ZEISS® Vario-Sonnar® T* Lens",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100/specifications"
+        },
+        {
+          "label": "光学变焦",
+          "value": "3.6x",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100/specifications"
+        },
+        {
+          "label": "等效焦距及视角",
+          "value": "75 deg–24 deg (28-100 mm)",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100/specifications"
+        },
+        {
+          "label": "实际焦距",
+          "value": "f=10.4-37.1 mm",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100/specifications"
+        },
+        {
+          "label": "对焦距离（自镜头前端）",
+          "value": "1.97 in – 无限远 (W), 1.80 ft – 无限远 (T)",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100/specifications"
+        },
+        {
+          "label": "最大光圈",
+          "value": "F1.8 (W) – 4.9 (T)",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100/specifications"
+        }
+      ]
+    },
+    {
+      "id": "screen",
+      "title": "显示屏",
+      "rows": [
+        {
+          "label": "显示屏规格",
+          "value": "2.95 in (3.0 型) (4:3) / 1,228,800 点 / Xtra Fine / TFT LCD",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100/specifications"
+        }
+      ]
+    },
+    {
+      "id": "camera",
+      "title": "拍摄功能",
+      "rows": [
+        {
+          "label": "最高连拍速度（最大像素）",
+          "value": "10 张／秒",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100/specifications"
+        },
+        {
+          "label": "照片 ISO 感光度",
+          "value": "ISO 125–6400",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100/specifications"
+        },
+        {
+          "label": "图像处理器",
+          "value": "BIONZ™, BIONZ®",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100/specifications"
+        }
+      ]
+    },
+    {
+      "id": "recording",
+      "title": "影像记录",
+      "rows": [
+        {
+          "label": "NTSC 视频模式",
+          "value": "AVCHD (最多 1920 x 1080/60p at 28 Mbps) / MP4 (最多 1440 x 1080/30 张／秒 at 12 Mbps) / VGA (最多 640 x 480/30 张／秒 at 3 Mbps)",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100/specifications"
+        },
+        {
+          "label": "照片格式",
+          "value": "JPEG、RAW（Sony ARW 2.3）；兼容 DPOF",
+          "sourceUrl": "https://www.sony.com/electronics/support/res/manuals/D032/bdba58eb5ea23b91c96377dc0a79c187/D0321004M.pdf"
+        },
+        {
+          "label": "视频编码",
+          "value": "AVCHD 与 MP4 均为 MPEG-4 AVC/H.264",
+          "sourceUrl": "https://www.sony.com/electronics/support/res/manuals/D032/bdba58eb5ea23b91c96377dc0a79c187/D0321004M.pdf"
+        },
+        {
+          "label": "AVCHD 音频",
+          "value": "Dolby Digital 双声道",
+          "sourceUrl": "https://www.sony.com/electronics/support/res/manuals/D032/bdba58eb5ea23b91c96377dc0a79c187/D0321004M.pdf"
+        },
+        {
+          "label": "MP4 音频",
+          "value": "MPEG-4 AAC-LC 双声道",
+          "sourceUrl": "https://www.sony.com/electronics/support/res/manuals/D032/bdba58eb5ea23b91c96377dc0a79c187/D0321004M.pdf"
+        },
+        {
+          "label": "存储介质",
+          "value": "Memory Stick PRO Duo、Memory Stick Micro、SD、microSD 存储卡",
+          "sourceUrl": "https://www.sony.com/electronics/support/res/manuals/D032/bdba58eb5ea23b91c96377dc0a79c187/D0321004M.pdf"
+        }
+      ]
+    },
+    {
+      "id": "interface",
+      "title": "接口",
+      "rows": [
+        {
+          "label": "输入输出接口",
+          "value": "Micro USB, Hi-Speed USB (USB 2.0), Micro HDMI, High-Speed USB (USB 2.0), Micro HDMI, Micro USB",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100/specifications"
+        }
+      ]
+    },
+    {
+      "id": "power",
+      "title": "电源",
+      "rows": [
+        {
+          "label": "照片续航（CIPA）",
+          "value": "最多 330 张 / 165 分钟",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100/specifications"
+        },
+        {
+          "label": "电池型号",
+          "value": "可充电电池 NP-BX1",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100/specifications"
+        },
+        {
+          "label": "机内充电",
+          "value": "通过 Micro USB 连接适配器或电脑；充电时关闭相机",
+          "sourceUrl": "https://www.sony.com/electronics/support/res/manuals/D032/bdba58eb5ea23b91c96377dc0a79c187/D0321004M.pdf"
+        },
+        {
+          "label": "充满电时间",
+          "value": "约 155 分钟；25℃、电池完全耗尽、使用随附适配器",
+          "sourceUrl": "https://www.sony.com/electronics/support/res/manuals/D032/bdba58eb5ea23b91c96377dc0a79c187/D0321004M.pdf"
+        }
+      ]
+    },
+    {
+      "id": "body",
+      "title": "机身",
+      "rows": [
+        {
+          "label": "尺寸（宽×高×深）",
+          "value": "101.6 x 58.1 x 35.9 mm",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100/specifications"
+        },
+        {
+          "label": "重量（CIPA）",
+          "value": "213 g (仅机身), 240 g (含电池及存储卡)",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100/specifications"
+        },
+        {
+          "label": "工作温度",
+          "value": "0–40℃",
+          "sourceUrl": "https://www.sony.com/electronics/support/res/manuals/D032/bdba58eb5ea23b91c96377dc0a79c187/D0321004M.pdf"
+        },
+        {
+          "label": "储存温度",
+          "value": "−20–60℃",
+          "sourceUrl": "https://www.sony.com/electronics/support/res/manuals/D032/bdba58eb5ea23b91c96377dc0a79c187/D0321004M.pdf"
+        },
+        {
+          "label": "内置麦克风",
+          "value": "立体声",
+          "sourceUrl": "https://www.sony.com/electronics/support/res/manuals/D032/bdba58eb5ea23b91c96377dc0a79c187/D0321004M.pdf"
+        },
+        {
+          "label": "内置扬声器",
+          "value": "单声道",
+          "sourceUrl": "https://www.sony.com/electronics/support/res/manuals/D032/bdba58eb5ea23b91c96377dc0a79c187/D0321004M.pdf"
+        },
+        {
+          "label": "额定输入",
+          "value": "3.6V，1.5W",
+          "sourceUrl": "https://www.sony.com/electronics/support/res/manuals/D032/bdba58eb5ea23b91c96377dc0a79c187/D0321004M.pdf"
+        }
+      ]
+    },
+    {
+      "id": "flash",
+      "title": "闪光",
+      "rows": [
+        {
+          "label": "闪光范围",
+          "value": "ISO 自动：广角约 0.3–17.1m；长焦约 0.55–6.3m",
+          "sourceUrl": "https://www.sony.com/electronics/support/res/manuals/D032/bdba58eb5ea23b91c96377dc0a79c187/D0321004M.pdf"
+        }
+      ]
+    }
+  ]
+}

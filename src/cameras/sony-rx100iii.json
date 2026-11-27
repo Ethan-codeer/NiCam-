@@ -1,0 +1,308 @@
+{
+  "id": "sony-rx100iii",
+  "name": "Sony RX100 III",
+  "brand": "sony",
+  "year": null,
+  "format": "1 英寸",
+  "type": "固定镜头相机",
+  "megapixels": 20.1,
+  "width": 101.6,
+  "height": 58.1,
+  "depth": 41.0,
+  "description": "索尼1 英寸固定镜头数码相机。技术参数整理自索尼官方规格页。",
+  "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m3/specifications",
+  "verification": "verified",
+  "digital": true,
+  "specGroups": [
+    {
+      "id": "sensor",
+      "title": "传感器",
+      "rows": [
+        {
+          "label": "有效像素",
+          "value": "约 20.1 Megapixels",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m3/specifications"
+        },
+        {
+          "label": "传感器类型",
+          "value": "1.0-型 (13.2mm x 8.8mm) Exmor R CMOS 传感器, 比例 3:2",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m3/specifications"
+        }
+      ]
+    },
+    {
+      "id": "lens",
+      "title": "镜头与卡口",
+      "rows": [
+        {
+          "label": "镜头类型",
+          "value": "ZEISS Vario-Sonnar T* Lens, 10 elements in 9 groups (9 aspheric elements including AA lens)",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m3/specifications"
+        },
+        {
+          "label": "光学变焦",
+          "value": "2.9x",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m3/specifications"
+        },
+        {
+          "label": "等效焦距及视角",
+          "value": "84deg.-34deg.(24-70mm)",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m3/specifications"
+        },
+        {
+          "label": "实际焦距",
+          "value": "f=8.8-25.7mm",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m3/specifications"
+        },
+        {
+          "label": "内置 ND 滤镜",
+          "value": "自动 / 开启(3 档) / 关闭",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m3/specifications"
+        },
+        {
+          "label": "对焦距离（自镜头前端）",
+          "value": "i自动: AF (W: 约 5cm (0.17 ft.) 至 无限远, T: 约 30cm (0.99 ft.) 至 无限远) / 程序自动: AF (W: 约 5cm (0.17 ft.) 至 无限远, T: 约30cm (0.99 ft.) 至 无限远)",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m3/specifications"
+        },
+        {
+          "label": "最大光圈",
+          "value": "F1.8(W)-2.8(T)",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m3/specifications"
+        }
+      ]
+    },
+    {
+      "id": "screen",
+      "title": "显示屏",
+      "rows": [
+        {
+          "label": "显示屏规格",
+          "value": "7.5cm(3.0型)(4:3) / 1,228,800 点 / Xtra Fine / TFT LCD",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m3/specifications"
+        },
+        {
+          "label": "屏幕调整角度",
+          "value": "向上约 180°，向下约 45°",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m3/specifications"
+        }
+      ]
+    },
+    {
+      "id": "finder",
+      "title": "电子取景器",
+      "rows": [
+        {
+          "label": "取景视野率",
+          "value": "100%",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m3/specifications"
+        },
+        {
+          "label": "取景倍率",
+          "value": "约 0.59x 使用 50mm 镜头，对焦无限远, -1m(屈光度) (35mm 等效)",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m3/specifications"
+        },
+        {
+          "label": "屈光度调节",
+          "value": "-4.0 至 +3.0m-1",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m3/specifications"
+        },
+        {
+          "label": "取景器规格",
+          "value": "0.39-型 电子取景器(OLED), 1,440,000dots",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m3/specifications"
+        },
+        {
+          "label": "眼点距离",
+          "value": "约20mm 自接目镜起, 19.2mm 自目镜框起 at -1m-1(屈光度) (CIPA 标准)",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m3/specifications"
+        }
+      ]
+    },
+    {
+      "id": "camera",
+      "title": "拍摄功能",
+      "rows": [
+        {
+          "label": "最高连拍速度（最大像素）",
+          "value": "速度优先连拍: 约 10 张／秒, 连续拍摄: 约 2.9 张／秒 (AF-S)",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m3/specifications"
+        },
+        {
+          "label": "对焦区域",
+          "value": "广域,中央,自由 点 (S/M/L),锁定 AF(广域/中央/自由 点(S/M/L))",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m3/specifications"
+        },
+        {
+          "label": "照片防抖",
+          "value": "照片为光学防抖；视频支持智能增强模式，结合光学与电子补偿并抑制滚转",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m3/specifications"
+        },
+        {
+          "label": "创意风格",
+          "value": "标准、鲜艳、中性、清晰、深色、浅色、人像、风景、日落、夜景、秋叶、黑白、棕褐色；风格盒",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m3/specifications"
+        },
+        {
+          "label": "对焦模式",
+          "value": "单次 AF,连续 AF,DMF,手动对焦",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m3/specifications"
+        },
+        {
+          "label": "视频 ISO 感光度",
+          "value": "自动:(ISO125级-ISO12800级, 可设上下限), 125/160/200/250/320/400/500/640/800/1000/1250/1600/2000/2500/3200/4000/5000/6400/8000/10000/12800",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m3/specifications"
+        },
+        {
+          "label": "驱动模式",
+          "value": "单张,连续拍摄,速度优先连拍,自拍定时,自拍定时(cont.),单次包围,连续包围,白平衡包围,DRO 包围ing",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m3/specifications"
+        },
+        {
+          "label": "对焦系统",
+          "value": "对比度检测 AF",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m3/specifications"
+        },
+        {
+          "label": "快门速度",
+          "value": "i自动(4\" - 1/2000) / 程序自动(1\" - 1/2000) / 手动(B 门, 30\" - 1/2000) / 光圈优先(8\" - 1/2000) / 快门优先(30\" - 1/2000)",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m3/specifications"
+        },
+        {
+          "label": "动态范围处理",
+          "value": "关闭、DRO（自动或 1–5 级）、自动 HDR（自动曝光差或 1–6EV，1EV 步长）",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m3/specifications"
+        },
+        {
+          "label": "测光模式",
+          "value": "多区,中央重点,点",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m3/specifications"
+        },
+        {
+          "label": "自拍定时",
+          "value": "关闭、10 秒、2 秒；10 秒延迟连拍 3 或 5 张",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m3/specifications"
+        },
+        {
+          "label": "白平衡",
+          "value": "自动、日光、阴影、阴天、白炽灯、荧光灯、闪光灯、色温及滤镜、自定义、水下",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m3/specifications"
+        },
+        {
+          "label": "照片 ISO 感光度",
+          "value": "自动(ISO125-12800, 可设上下限),125/160/200/250/320/400/500/640/800/1000/1250/1600/2000/2500/3200/4000/5000/6400/8000/10000/12800 (可扩展至 ISO80/100),多帧降噪:自动(ISO125-12800), 200/400/800/1600/3200/6400/12800/25600",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m3/specifications"
+        },
+        {
+          "label": "图像处理器",
+          "value": "yes (BIONZ X)",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m3/specifications"
+        },
+        {
+          "label": "曝光补偿",
+          "value": "+/- 3.0EV, 1/3 EV 步长",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m3/specifications"
+        }
+      ]
+    },
+    {
+      "id": "flash",
+      "title": "闪光",
+      "rows": [
+        {
+          "label": "闪光灯类型",
+          "value": "内置，手动弹起",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m3/specifications"
+        },
+        {
+          "label": "对焦辅助灯",
+          "value": "自动 / 关闭",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m3/specifications"
+        },
+        {
+          "label": "闪光模式",
+          "value": "自动 / 强制闪光 / 慢速同步 / 后帘同步 / 关闭闪光",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m3/specifications"
+        }
+      ]
+    },
+    {
+      "id": "recording",
+      "title": "影像记录",
+      "rows": [
+        {
+          "label": "记录格式",
+          "value": "照片:JPEG(DCF Ver.2.0,Exif Ver.2.3,MPF Baseline 兼容), RAW (Sony ARW 2.3 格式),视频:XAVC S,视频:AVCHD 格式 Ver.2.0 兼容,视频:MP4",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m3/specifications"
+        },
+        {
+          "label": "存储介质",
+          "value": "Memory Stick Duo,Memory Stick PRO Duo,Memory Stick PRO Duo(High Speed),Memory Stick PROHG Duo,Memory Stick Micro,Memory Stick Micro (Mark2),Memory Stick XC-HG Duo,SD 存储卡,SDHC 存储卡(UHS-I),SDXC 存储卡(UHS-I),microSD 存储卡,microSDHC 存储卡,microSDXC 存储卡",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m3/specifications"
+        },
+        {
+          "label": "NTSC 视频模式",
+          "value": "NTSC/PAL Selector: [NTSC] AVCHD: 28M PS(1,920x1,080/60p) / 24M FX(1,920x1,080/60i) / 17M FH(1,920x1,080/60i) / 24M FX(1,920x1,080/24p) / 17M FH(1,920x1,080/24p),XAVC S:60p 50M(1,920x1,080/60p)/30p 50M(1,920x1,080/30p)/24p 50M(1,920x1,080/24p)/120p 50M(1,280x720/120p)/ MP4: 12M(1,440x1,080/30张／秒) / 3M VGA(640x480/30张／秒)",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m3/specifications"
+        },
+        {
+          "label": "PAL 视频模式",
+          "value": "NTSC/PAL Selector: [PAL] AVCHD: 28M PS(1,920x1,080/50p) / 24M FX(1,920x1,080/50i) / 17M FH(1,920x1,080/50i) / 24M FX(1,920x1,080/25p) / 17M FH(1,920x1,080/25p),XAVC S:50p 50M(1,920x1,080/50p)/25p 50M(1,920x1,080/25p)/100p 50M(1,280x720/100p)/ MP4: 12M(1,440x1,080/25张／秒) / 3M VGA(640x480/25张／秒)",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m3/specifications"
+        }
+      ]
+    },
+    {
+      "id": "interface",
+      "title": "接口",
+      "rows": [
+        {
+          "label": "输入输出接口",
+          "value": "Multi/Micro USB Terminal, Hi-Speed USB (USB2.0), Micro HDMI",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m3/specifications"
+        },
+        {
+          "label": "接口",
+          "value": "支持",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m3/specifications"
+        }
+      ]
+    },
+    {
+      "id": "power",
+      "title": "电源",
+      "rows": [
+        {
+          "label": "照片续航（CIPA）",
+          "value": "Monitor:约 320 / 约 160min., ViewFinder:约 230 / 约 115min.",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m3/specifications"
+        },
+        {
+          "label": "USB 充电及供电",
+          "value": "支持 (Shooting, Playback)",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m3/specifications"
+        },
+        {
+          "label": "电池系统",
+          "value": "Rechargeable battery pack NP-BX1",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m3/specifications"
+        }
+      ]
+    },
+    {
+      "id": "body",
+      "title": "机身",
+      "rows": [
+        {
+          "label": "尺寸（宽×高×深）",
+          "value": "101.6x58.1x41.0 mm(4 in. × 2 3/8 in. × 1 5/8 in.)",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m3/specifications"
+        },
+        {
+          "label": "重量（CIPA）",
+          "value": "约 290g (10.2oz.)(含电池及存储卡) / 约 263g (9.3oz.)(仅机身)",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m3/specifications"
+        }
+      ]
+    }
+  ]
+}

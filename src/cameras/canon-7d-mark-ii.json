@@ -1,0 +1,870 @@
+{
+  "id": "canon-7d-mark-ii",
+  "name": "Canon EOS 7D Mark II",
+  "brand": "canon",
+  "year": 2014,
+  "format": "APS-C",
+  "type": "单反相机",
+  "megapixels": 20.2,
+  "width": 148.6,
+  "height": 112.4,
+  "depth": 78.2,
+  "description": "Canon EOS 7D Mark II，APS-C可换镜头数码相机。",
+  "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html",
+  "verification": "verified",
+  "digital": true,
+  "specGroups": [
+    {
+      "id": "museum-1",
+      "title": "类型",
+      "rows": [
+        {
+          "label": "类型",
+          "value": "具有内置闪光灯的自动对焦/自动曝光单镜头反光式数码相机",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "记录媒体",
+          "value": "CF卡（支持I型，UDMA 7）； SD/SDHC※/SDXC※存储卡 ※ 兼容UHS-I存储卡。",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "图像感应器尺寸",
+          "value": "约22.4×15.0毫米",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "兼容镜头",
+          "value": "佳能EF系列镜头（包括EF-S系列镜头） ※ 不包括EF-M系列镜头； （35mm规格换算焦距约为镜头焦距的1.6倍）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "镜头卡口",
+          "value": "佳能EF卡口",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-2",
+      "title": "图像感应器",
+      "rows": [
+        {
+          "label": "类型",
+          "value": "CMOS图像感应器",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "有效像素",
+          "value": "约2020万像素 ※ 万位四舍五入。",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "长宽比",
+          "value": "3:2",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "除尘功能",
+          "value": "自动/手动、添加除尘数据",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-3",
+      "title": "记录系统",
+      "rows": [
+        {
+          "label": "记录格式",
+          "value": "相机文件系统设计规则2.0（DCF 2.0）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "图像类型",
+          "value": "JPEG、RAW（14位，佳能原创）、； 可以同时记录RAW+JPEG",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "记录像素",
+          "value": "L（大）：约2000万像素（5472×3648）； M（中）：约890万像素（3648×2432）； S1（小1）：约500万像素（2736×1824）； S2（小2）：约250万像素（1920×1280）； S3（小3）：约35万像素（720×480）； RAW：约2000万像素（5472×3648）； M-RAW：约1120万像素（4104×2736）； S-RAW：约500万像素（2736×1824）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "记录功能",
+          "value": "标准、自动切换存储卡、分别记录、记录到多个媒体",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "创建/选择文件夹",
+          "value": "可以",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "文件名",
+          "value": "预设代码/用户设置1/用户设置2",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "文件编号",
+          "value": "连续编号、自动重设、手动重设",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-4",
+      "title": "拍摄期间的图像处理",
+      "rows": [
+        {
+          "label": "照片风格",
+          "value": "自动、标准、人像、风光、中性、可靠设置、单色、用户定义1-3",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "白平衡",
+          "value": "具备自动、预设（日光、阴影、阴天、钨丝灯、白色荧光灯、闪光灯）、用户自定义、色温设置（约2500-10000K）、白平衡校正和白平衡包围曝光； ※ 可进行闪光灯色温信息传输",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "降噪",
+          "value": "可应用于长时间曝光和高ISO感光度拍摄",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "自动图像亮度校正",
+          "value": "具备自动亮度优化",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "高光色调优先",
+          "value": "具备",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "镜头像差校正",
+          "value": "周边光量校正、色差校正、失真校正",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "防闪烁",
+          "value": "可以",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-5",
+      "title": "取景器",
+      "rows": [
+        {
+          "label": "类型",
+          "value": "眼平五棱镜",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "视野率",
+          "value": "垂直/水平方向约为100%（眼点约为22毫米）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "放大倍率",
+          "value": "约1.00倍（-1m-1，使用50mm镜头对无限远处对焦）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "眼点",
+          "value": "约22毫米（自目镜透镜中央起-1m-1（dpt）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "内置屈光度调节",
+          "value": "约-3.0 – +1.0m-1 (dpt)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "对焦屏",
+          "value": "Eh-A标准屏幕，可更换",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "显示网格线",
+          "value": "具备",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "电子水准仪",
+          "value": "具备",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "功能设置显示",
+          "value": "拍摄模式、白平衡、驱动模式、自动对焦操作、测光模式、图像画质：JPEG/RAW、闪烁检测、警告标志！、 自动对焦状态",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "反光镜",
+          "value": "快回型",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "景深预览",
+          "value": "具备",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-6",
+      "title": "自动对焦",
+      "rows": [
+        {
+          "label": "类型",
+          "value": "TTL辅助影像重合、使用专用自动对焦感应器的相差检测",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "自动对焦点",
+          "value": "65（十字型自动对焦点：最多65点） ※ 可利用的自动对焦点、十字型对焦点和双十字型对焦点的数量根据镜头而不同。； ※ 中央自动对焦点在F2.8下进行双十字型对焦。（某些大光圈为F2.8或更大的镜头除外）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "对焦亮度范围",
+          "value": "EV -3 – 18（使用支持F2.8的中央自动对焦点、单次自动对焦、室温、ISO 100）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "对焦操作",
+          "value": "单次自动对焦、人工智能伺服自动对焦、人工智能自动对焦、手动对焦（MF）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "自动对焦区域选择模式",
+          "value": "定点自动对焦（手动选择）、单点自动对焦（手动选择）、自动对焦点扩展（手动选择：上、下、左和右）、 自动对焦点扩展（手动选择：周围）、区域自动对焦（手动区域选择）、大区域自动对焦（手动区域选择）、 65点自动选择自动对焦",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "自动对焦点自动选择条件",
+          "value": "基于EOS iTR AF设置（可进行结合人脸/色彩信息的自动对焦） ※ iTR：智能追踪和识别",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "自动对焦配置工具",
+          "value": "Case1-6",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "人工智能伺服自动对焦特性",
+          "value": "追踪灵敏度、加速/减速追踪、自动对焦点自动切换",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "自动对焦自定义功能",
+          "value": "17个功能",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "自动对焦微调",
+          "value": "自动对焦微调（所有镜头统一调整或按镜头调整）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "自动对焦辅助光",
+          "value": "由内置闪光灯发出的短促连续闪光",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-7",
+      "title": "曝光控制",
+      "rows": [
+        {
+          "label": "测光模式",
+          "value": "约15万像素 RGB+红外 测光感应器和252区TTL测光（最大光圈时）； EOS iSA（智能被摄体分析）系统； • 评价测光（与所有自动对焦点联动）； • 局部测光（取景器中央约6%的面积）； • 点测光（取景器中央约1.8%的面积）； • 中央重点平均测光",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "亮度测光范围",
+          "value": "EV 0 – 20（室温，ISO 100）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "曝光控制",
+          "value": "程序自动曝光（场景智能自动、程序）、快门优先自动曝光、光圈优先自动曝光、手动曝光、B门曝光",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "ISO感光度（推荐的曝光指数）",
+          "value": "场景智能自动：自动在ISO 100-ISO 6400之间设定； P、Tv、Av、M、B：自动ISO、ISO 100-ISO 16000（以1/3级或整级为单位）或ISO扩展到H1（相当于ISO 25600）或H2（相当于ISO 51200）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "ISO感光度设置",
+          "value": "可设定ISO感光度范围、自动ISO范围和自动ISO最低快门速度",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "曝光补偿",
+          "value": "手动：±5级间以1/3或1/2级为单位调节； 自动包围曝光：±3级间以1/3或1/2级为单位调节（可与手动曝光补偿组合使用）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "自动曝光锁",
+          "value": "自动：在使用评价测光的单次自动对焦模式下合焦时应用； 手动：通过自动曝光锁按钮",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "间隔定时器",
+          "value": "可设定拍摄间隔和拍摄数量",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "B门定时器",
+          "value": "可设定B门曝光时间",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-8",
+      "title": "HDR拍摄",
+      "rows": [
+        {
+          "label": "动态范围调整",
+          "value": "自动、±1、±2、±3",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "效果",
+          "value": "自然、标准绘画风格、浓艳绘画风格、油画风格、浮雕画风格",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "自动图像对齐",
+          "value": "具备",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-9",
+      "title": "多重曝光",
+      "rows": [
+        {
+          "label": "拍摄方法",
+          "value": "功能/控制优先、连拍优先",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "多重曝光次数",
+          "value": "2-9次曝光",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "多重曝光控制",
+          "value": "加法、平均、明亮、黑暗",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-10",
+      "title": "快门",
+      "rows": [
+        {
+          "label": "类型",
+          "value": "电子控制焦平面快门",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "快门速度",
+          "value": "1/8000秒至30秒（总快门速度范围：可用范围随拍摄模式各异）、B门、闪光同步速度为1/250秒",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-11",
+      "title": "驱动系统",
+      "rows": [
+        {
+          "label": "驱动模式",
+          "value": "单拍、高速连拍、低速连拍、静音单拍、静音连拍、10秒自拍/遥控、2秒自拍/遥控",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "连拍速度",
+          "value": "高速连拍：最高约10.0张/秒（可设定为10至2张/秒） ※ 使用EOS iTR AF时最大约9.5张/秒。",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html",
+          "condition": "数字基于使用8GB CF卡时的佳能测试标准（长宽比：3×2、ISO 100和标准照片风格）。； ※ 括号中的数值适用于基于佳能测试标准的UDMA 7模式CF卡。"
+        },
+        {
+          "label": "最大连拍数量",
+          "value": "JPEG大/优：约130张（约1090张）； RAW：约24张（约31张）； RAW+JPEG大/优：约18张（约19张） ※ 数字基于使用8GB CF卡时的佳能测试标准（长宽比：3×2、ISO 100和标准照片风格）。； ※ 括号中的数值适用于基于佳能测试标准的UDMA 7模式CF卡。",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-12",
+      "title": "闪光灯",
+      "rows": [
+        {
+          "label": "内置闪光灯",
+          "value": "可收回，自动弹起式闪光灯； 闪光指数：约11（ISO 100，以米为单位）； 闪光覆盖范围：约15mm镜头视角； 回电时间：约3秒",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "外接闪光灯",
+          "value": "EX系列闪光灯兼容",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "闪光测光",
+          "value": "E-TTL II自动闪光",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "闪光曝光补偿",
+          "value": "±3级间以1/3或1/2级为单位调节",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "闪光曝光锁",
+          "value": "具备",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "PC端子",
+          "value": "具备",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "闪光灯控制",
+          "value": "内置闪光灯功能设置、外接闪光灯功能设置、外接闪光灯自定义功能设置； 可经由光学传输进行无线闪光灯控制",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-13",
+      "title": "实时显示拍摄",
+      "rows": [
+        {
+          "label": "对焦方式",
+          "value": "全像素双核CMOS AF系统/反差检测自动对焦系统（面部+追踪、自由移动多点、自由移动1点）、手动对焦（可利用约5倍和10倍放大显示进行对焦确认）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "连续自动对焦",
+          "value": "具备",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "对焦亮度范围",
+          "value": "EV 0 – 18（室温，ISO 100）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "测光模式",
+          "value": "评价测光（315个区域）、局部测光（实时显示屏幕的约10%）、点测光（实时显示屏幕的约2.6%）、中央重点平均测光",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "亮度测光范围",
+          "value": "EV 0 – 20（室温，ISO 100）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "长宽比",
+          "value": "3:2、4:3、16:9、1:1",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "静音拍摄",
+          "value": "具备（模式1和2）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "显示网格线",
+          "value": "三种类型",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-14",
+      "title": "短片拍摄",
+      "rows": [
+        {
+          "label": "记录格式",
+          "value": "MOV/MP4； 短片：MPEG-4 AVC/H.264可变（平均）比特率； 音频：MOV：线性PCM、MP4：AAC",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "记录尺寸和帧频",
+          "value": "全高清晰度（1920×1080）：59.94p/50.00p/29.97p/25.00p/24.00p/23.98p； 高清晰度（1280×720）：59.94p/50.00p/29.97p/25.00p； 标清（640×480）：29.97p/25.00p",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "压缩方式",
+          "value": "ALL-I（编辑用/仅I）、IPB（标准）、IPB（轻） ※ IPB（轻）仅限于MP4。",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "文件尺寸",
+          "value": "[MOV]； 全高清晰度（59.94p/50.00p）/IPB（标准）：约440MB/分钟； 全高清晰度（29.97p/25.00p/24.00p/23.98p）/ALL-I：约654MB/分钟； 全高清晰度（29.97p/25.00p/24.00p/23.98p）/IPB（标准）：约225MB/分钟； 高清晰度（59.94p/50.00p）/ALL-I：约583MB/分钟； 高清晰度（59.94p/50.00p）/IPB（标准）：约196MB/分钟； 标清（29.97p/25.00p）/IPB（标准）：约75MB/分钟",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html",
+          "condition": "[MP4]； 全高清晰度（59.94p/50.00p）/IPB（标准）：约431MB/分钟； 全高清晰度（29.97p/25.00p/24.00p/23.98p）/ALL-I：约645MB/分钟； 全高清晰度（29.97p/25.00p/24.00p/23.98p）/IPB（标准）：约216MB/分钟； 全高清晰度（29.97p/25.00p）/IPB（轻）：约87MB/分钟； 高清晰度（59.94p/50.00p）/ALL-I：约574MB/分钟； 高清晰度（59.94p/50.00p）/IPB（标准）：约187MB/分钟； 高清晰度（29.97p/25.00p）/IPB（轻）：约30MB/分钟； 标清（29.97p/25.00p）/IPB（标准）：约66MB/分钟； 标清（29.97p/25.00p）/IPB（轻）：约23MB/分钟"
+        },
+        {
+          "label": "存储卡要求： （读写速度）",
+          "value": "[CF卡]； ALL-I：30MB/秒或更快； IPB（标准）、Full HD 59.94p/50.00p：30MB/秒或更快； IPB（标准）、上述以外：10MB/秒或更快； IPB（轻）：10MB/秒或更快（仅限于MP4）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html",
+          "condition": "[SD卡]； ALL-I：20MB/秒或更快； IPB（标准）、Full HD 59.94p/50.00p：20MB/秒或更快； IPB（标准）、上述以外：6MB/秒或更快； IPB（轻）：4MB/秒或更快（仅限于MP4）"
+        },
+        {
+          "label": "对焦方式",
+          "value": "与实时显示拍摄的对焦相同； 可自定义短片伺服自动对焦",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "测光方式",
+          "value": "使用图像感应器进行中央重点平均测光和评价测光 ※ 由对焦方式自动设定。",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "亮度测光范围",
+          "value": "EV 0 – 20（室温，ISO 100）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "曝光控制",
+          "value": "自动曝光拍摄（短片拍摄用程序自动曝光）、快门优先自动曝光、光圈优先自动曝光、手动曝光",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "曝光补偿",
+          "value": "±3级间以1/3级或1/2级为单位调节",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "ISO感光度（推荐的曝光指数）",
+          "value": "场景智能自动、Tv：自动在ISO 100-ISO 16000的范围内设定； P、Av、B：自动在ISO 100-ISO 16000的范围内设定、可扩展到H1（相当于ISO 25600）； M：自动ISO（自动在ISO 100-ISO 16000的范围内设置），手动设定ISO 100-ISO 16000（以1/3级或整级为单位），可扩展到H1（相当于ISO 25600）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "时间码",
+          "value": "支持",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "丢帧",
+          "value": "兼容59.94p/29.97p",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "录音",
+          "value": "具备内置单声道麦克风、外接立体声麦克风端子； 可调节录音电平、具备风声抑制功能、具备衰减器",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "耳机",
+          "value": "提供耳机插孔，可调节音量",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "显示网格线",
+          "value": "3种类型",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "静止图像拍摄",
+          "value": "可以 ※ 设定为Full HD 59.94p/50.00p时除外",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "双屏幕显示",
+          "value": "可以同时显示液晶监视器和HDMI输出短片",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "HDMI输出",
+          "value": "还可以输出没有信息显示的短片。 ※ 可选择自动/59.94i/50.00i/59.94p/50.00p/23.98p",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-15",
+      "title": "液晶监视器",
+      "rows": [
+        {
+          "label": "类型",
+          "value": "TFT彩色液晶监视器",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "监视器尺寸和点数",
+          "value": "宽屏约3.0″（约7.5厘米）（3:2）、约104万点",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "亮度调节",
+          "value": "自动（暗、标准、亮）、手动（7等级）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "界面语言",
+          "value": "具备",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "电子水准仪",
+          "value": "25种（含简体中文）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "帮助显示",
+          "value": "可以",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-16",
+      "title": "回放",
+      "rows": [
+        {
+          "label": "图像显示格式",
+          "value": "单张图像显示（无拍摄信息）、单张图像显示（有简单信息）、单张图像显示（显示的拍摄信息：详细信息、镜头/柱状图、白平衡、照片风格、色彩空间/降噪、镜头像差校正、GPS）、索引显示（4/9/36/100张图像）、双图像显示",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "高光警告",
+          "value": "曝光过度的高光区域闪烁",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "显示自动对焦点",
+          "value": "具备",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "显示网格线",
+          "value": "3种类型",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "放大查看",
+          "value": "约1.5倍-10倍，可设定初始放大倍数和位置",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "图像浏览方法",
+          "value": "单张图像、跳转（按10或100张图像、拍摄日期、文件夹、短片、静止图像、保护图像、评分）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "图像旋转",
+          "value": "具备",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "评分",
+          "value": "具备",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "短片回放",
+          "value": "支持（液晶监视器、HDMI）； 内置扬声器",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "幻灯片播放",
+          "value": "全部图像，以日期、文件夹、短片、静止图像、保护图像或评分",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "图像保护",
+          "value": "可以",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "复制图像",
+          "value": "可以",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-17",
+      "title": "图像的后期处理",
+      "rows": [
+        {
+          "label": "相机内的RAW图像处理",
+          "value": "亮度校正、白平衡、照片风格、自动亮度优化、高ISO感光度降噪功能、JPEG图像记录画质、色彩空间、周边光量校正、失真校正、色差校正",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "调整尺寸",
+          "value": "具备",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-19",
+      "title": "图像传输",
+      "rows": [
+        {
+          "label": "可传输的文件",
+          "value": "静止图像（JPEG、RAW、RAW+JPEG图像）、短片",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-20",
+      "title": "GPS功能",
+      "rows": [
+        {
+          "label": "兼容的卫星",
+          "value": "GPS卫星（美国）、GLONASS卫星（俄国）、QuasiZenith卫星系统（QZSS）“MICHIBIKI”（日本）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "添加到图像的地理标签信息",
+          "value": "纬度、经度、海拔、方向、协调世界时（UTC）、卫星信号状况",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "地理标签更新间隔",
+          "value": "1秒、5秒、10秒、15秒、30秒、1分、2分、5分",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "时间设置",
+          "value": "为相机设定GPS时间数据",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "数字罗盘",
+          "value": "采用三轴地磁传感器和三轴加速度传感器感测方向",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "记录数据",
+          "value": "每天一个文件，NMEA格式 ※ 改变时区会创建另一个文件。； ※ 可将保存在内存中的记录数据作为记录文件传输到存储卡或下载到计算机。",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "记录数据删除",
+          "value": "可以",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-22",
+      "title": "接口",
+      "rows": [
+        {
+          "label": "数码端子",
+          "value": "超高速USB（USB 3.0）； 计算机通信、直接打印、无线文件传输器WFT-E7（Ver.2）连接",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "HDMI mini输出端子",
+          "value": "C型（自动切换分辨率）、CEC兼容",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "外接麦克风输入端子",
+          "value": "3.5mm直径立体声微型插孔",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "耳机端子",
+          "value": "3.5mm直径立体声微型插孔",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "遥控端子",
+          "value": "用于N3型遥控单元",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "无线遥控",
+          "value": "与遥控器RC-6兼容",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "Eye-Fi卡",
+          "value": "支持",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-23",
+      "title": "电源",
+      "rows": [
+        {
+          "label": "电池",
+          "value": "电池LP-E6N/LP-E6、一节 ※ 可以通过家用电源插座附件使用交流电。； ※ 安装电池盒兼手柄BG-E16时，可以使用5号（AA/LR6）电池。",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "电池信息",
+          "value": "可利用剩余电量、快门释放次数、充电性能和电池注册",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "可拍摄数量 （基于CIPA测试标准）",
+          "value": "使用取景器拍摄：23℃时约670张、0℃时约640张",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html",
+          "condition": "使用实时显示拍摄：23℃时约250张、0℃时约240张"
+        },
+        {
+          "label": "短片拍摄时间",
+          "value": "23℃时约1小时40分钟； 0℃时约1小时30分钟 ※ 使用充满电的电池LP-E6N",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-24",
+      "title": "操作环境",
+      "rows": [
+        {
+          "label": "工作温度范围",
+          "value": "0°C – 40°C",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "工作湿度范围",
+          "value": "85%或更低",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-25",
+      "title": "尺寸和重量",
+      "rows": [
+        {
+          "label": "尺寸（宽×高×厚）",
+          "value": "约148.6×112.4×78.2毫米",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        },
+        {
+          "label": "重量",
+          "value": "约910克（包括电池、CF卡、SD存储卡）； 约820克（仅机身）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+        }
+      ]
+    }
+  ]
+}

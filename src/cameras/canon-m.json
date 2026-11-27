@@ -1,0 +1,281 @@
+{
+  "id": "canon-m",
+  "name": "Canon EOS M",
+  "brand": "canon",
+  "year": 2012,
+  "format": "APS-C",
+  "type": "无反相机",
+  "megapixels": 18.0,
+  "width": 108.6,
+  "height": 66.5,
+  "depth": 32.3,
+  "description": "Canon EOS M，APS-C可换镜头数码相机。",
+  "sourceUrl": "https://global.canon/zh/c-museum/product/dslr812.html",
+  "verification": "verified",
+  "digital": true,
+  "specGroups": [
+    {
+      "id": "museum-1",
+      "title": "类型",
+      "rows": [
+        {
+          "label": "类型",
+          "value": "自动对焦/自动曝光单镜头无反光镜数码相机",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr812.html"
+        },
+        {
+          "label": "记录媒体",
+          "value": "SD存储卡、SDHC存储卡、SDXC存储卡 * 兼容UHS-I",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr812.html"
+        },
+        {
+          "label": "图像感应器尺寸",
+          "value": "约22.3×14.9 mm",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr812.html"
+        },
+        {
+          "label": "兼容镜头",
+          "value": "佳能EF-M、EF*、EF-S*镜头 * 需要安装卡口适配器EF-EOS M； (有效拍摄视角约为镜头焦距的1.6倍)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr812.html"
+        },
+        {
+          "label": "镜头卡口",
+          "value": "佳能EF-M卡口",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr812.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-2",
+      "title": "图像感应器",
+      "rows": [
+        {
+          "label": "类型",
+          "value": "CMOS图像感应器",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr812.html"
+        },
+        {
+          "label": "有效像素",
+          "value": "约1800万像素",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr812.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-3",
+      "title": "记录系统",
+      "rows": [
+        {
+          "label": "记录格式",
+          "value": "DCF2.0",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr812.html"
+        },
+        {
+          "label": "图像类型",
+          "value": "JPEG、RAW(14bit、佳能原创)； 可同时记录RAW+JPEG大",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr812.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-4",
+      "title": "自动对焦",
+      "rows": [
+        {
+          "label": "类型",
+          "value": "Hybrid CMOS AF方式",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr812.html"
+        },
+        {
+          "label": "自动对焦点",
+          "value": "31点(最大)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr812.html"
+        },
+        {
+          "label": "对焦亮度范围",
+          "value": "EV1～18(常温・ISO 100)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr812.html"
+        },
+        {
+          "label": "对焦模式",
+          "value": "自动对焦、手动对焦(MF)、AF＋MF",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr812.html"
+        },
+        {
+          "label": "自动对焦辅助光",
+          "value": "内置(LED灯)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr812.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-5",
+      "title": "曝光控制",
+      "rows": [
+        {
+          "label": "测光模式",
+          "value": "基于图像感应器的实时测光； 评价测光(315区)、局部测光(实时显示画面的约11％)、点测光(实时显示画面的约2.8％)、中央重点平均测光",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr812.html"
+        },
+        {
+          "label": "ISO感光度(推荐曝光指数)",
+          "value": "基本拍摄区模式* : 在ISO 100～6400之间自动设置 * 手持拍夜景 : 在ISO 100～12800之间自动设置 创意拍摄区模式 : 在ISO 100～12800之间手动设置(全档增量)、在ISO 100～6400之间自动设置、ISO自动时可设定最大ISO感光度、或ISO扩展为”H”(相当于ISO 25600)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr812.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-6",
+      "title": "快门",
+      "rows": [
+        {
+          "label": "类型",
+          "value": "电子控制式、焦平面快门",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr812.html"
+        },
+        {
+          "label": "快门速度",
+          "value": "1/4000～1/60秒(场景智能自动模式)、； 闪光灯闪光同步速度最高为1/200秒； 1/4000～30秒、B门(总快门速度范围)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr812.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-7",
+      "title": "驱动系统",
+      "rows": [
+        {
+          "label": "驱动模式",
+          "value": "单拍、连拍、约10秒延时或约2秒延时自拍以及约10秒延时连拍",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr812.html"
+        },
+        {
+          "label": "连拍速度",
+          "value": "最快约4.3张/秒",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr812.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-8",
+      "title": "短片拍摄",
+      "rows": [
+        {
+          "label": "短片压缩格式",
+          "value": "MPEG-4 AVC/H.264； 可变(平均)比特率",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr812.html"
+        },
+        {
+          "label": "音频记录格式",
+          "value": "线性PCM",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr812.html"
+        },
+        {
+          "label": "记录格式",
+          "value": "MOV格式",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr812.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-9",
+      "title": "液晶监视器",
+      "rows": [
+        {
+          "label": "类型",
+          "value": "TFT彩色液晶监视器",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr812.html"
+        },
+        {
+          "label": "监视器尺寸和点数",
+          "value": "宽屏约3.0英寸(3 : 2)/约104万点",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr812.html"
+        },
+        {
+          "label": "亮度调节",
+          "value": "手动(7级)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr812.html"
+        },
+        {
+          "label": "功能介绍",
+          "value": "可显示",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr812.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-10",
+      "title": "接口",
+      "rows": [
+        {
+          "label": "视频/音频输出・ 数码端子",
+          "value": "模拟视频(兼容NTSC、PAL)/立体声音频输出； 计算机通信、直接打印(相当于Hi-Speed USB)、GPS接收器 GP-E2连接",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr812.html"
+        },
+        {
+          "label": "HDMI mini输出端子",
+          "value": "C型(分辨率自动转换)、CEC兼容",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr812.html"
+        },
+        {
+          "label": "外接麦克风输入端子",
+          "value": "φ3.5 mm立体声微型插孔",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr812.html"
+        },
+        {
+          "label": "无线遥控",
+          "value": "支持遥控器RC-6",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr812.html"
+        },
+        {
+          "label": "Eye-Fi卡",
+          "value": "支持",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr812.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-11",
+      "title": "电源",
+      "rows": [
+        {
+          "label": "使用电池",
+          "value": "电池 LP-E12(一节) * 可通过交流电适配器套装ACK-E12使用交流电",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr812.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-12",
+      "title": "尺寸和重量",
+      "rows": [
+        {
+          "label": "尺寸",
+          "value": "约108.6(宽)×66.5(高)×32.3(厚) mm",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr812.html"
+        },
+        {
+          "label": "重量",
+          "value": "约298克(根据CIPA指针 : 本体+电池+存储卡)； 约262克(仅相机机身、不含镜头盖)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr812.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-13",
+      "title": "操作环境",
+      "rows": [
+        {
+          "label": "工作温度范围",
+          "value": "0℃～＋40℃",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr812.html"
+        },
+        {
+          "label": "工作湿度范围",
+          "value": "85％或更小",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr812.html"
+        }
+      ]
+    }
+  ]
+}

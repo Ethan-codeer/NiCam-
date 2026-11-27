@@ -1,0 +1,535 @@
+{
+  "id": "canon-5d",
+  "name": "Canon EOS 5D",
+  "brand": "canon",
+  "year": 2005,
+  "format": "全画幅",
+  "type": "单反相机",
+  "megapixels": 12.8,
+  "width": 152.0,
+  "height": 113.0,
+  "depth": 75.0,
+  "description": "Canon EOS 5D，全画幅可换镜头数码相机。",
+  "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html",
+  "verification": "verified",
+  "digital": true,
+  "specGroups": [
+    {
+      "id": "museum-1",
+      "title": "类型",
+      "rows": [
+        {
+          "label": "类型",
+          "value": "自动对焦/自动曝光单镜头反光式数码相机",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        },
+        {
+          "label": "记录媒体",
+          "value": "1型或2型CF卡 * 兼容Microdrive及2GB容量或以上的CF卡",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        },
+        {
+          "label": "图像尺寸",
+          "value": "35.8×23.9mm",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        },
+        {
+          "label": "兼容镜头",
+          "value": "佳能EF镜头(EF-S镜头除外)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        },
+        {
+          "label": "镜头卡口",
+          "value": "佳能EF卡口",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-2",
+      "title": "成像元件",
+      "rows": [
+        {
+          "label": "类型",
+          "value": "高灵敏度、高分辨率,大尺寸单片CMOS图像感应器",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        },
+        {
+          "label": "像素",
+          "value": "有效像素：约1280万像素； 总像素：约1330万像素",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        },
+        {
+          "label": "长宽比",
+          "value": "3:2",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        },
+        {
+          "label": "色彩滤镜系统",
+          "value": "RGB原色滤镜",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        },
+        {
+          "label": "低通滤镜",
+          "value": "位于图像感应器的前面，不可取下",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-3",
+      "title": "记录系统",
+      "rows": [
+        {
+          "label": "记录格式",
+          "value": "相机文件系统设计规则2.0",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        },
+        {
+          "label": "图像格式",
+          "value": "JPEG，RAW (12位)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        },
+        {
+          "label": "RAW+JPEG 同步记录",
+          "value": "提供",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        },
+        {
+          "label": "文件大小／大/精细",
+          "value": "约4.6MB(4368×2912像素)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        },
+        {
+          "label": "大/普通",
+          "value": "约2.3MB(4368×2912像素)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        },
+        {
+          "label": "中/精细",
+          "value": "约2.7MB(3168×2112像素)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        },
+        {
+          "label": "中/普通",
+          "value": "约1.4MB(3168×2112像素)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        },
+        {
+          "label": "小/精细",
+          "value": "约2.0MB(2496×1664像素)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        },
+        {
+          "label": "小/普通",
+          "value": "约1.0MB(2496×1664像素)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        },
+        {
+          "label": "图像文件／RAW",
+          "value": "约12.9MB(4368×2912像素)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html",
+          "condition": "* 文件准确大小取决于被摄体、ISO感光度和“照片风格”等"
+        },
+        {
+          "label": "文件夹设置",
+          "value": "可以创建/选择文件夹",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        },
+        {
+          "label": "文件编号",
+          "value": "连续编号，自动重设，手动重设",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        },
+        {
+          "label": "色彩空间",
+          "value": "sRGB或Adobe RGB",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        },
+        {
+          "label": "照片风格",
+          "value": "标准、人像、风光、中性、可靠设置、单色、用户定义1、2、3",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        },
+        {
+          "label": "接口",
+          "value": "USB 2.0高速(可以选择打印/PTP，PC连接)； 视频输出(NTSC/PAL)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-4",
+      "title": "白平衡",
+      "rows": [
+        {
+          "label": "设置",
+          "value": "自动、日光、阴影、阴天、钨丝灯、白色荧光灯、闪光灯、自定义、色温设置",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        },
+        {
+          "label": "自动白平衡",
+          "value": "使用图像感应器的自动白平衡",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        },
+        {
+          "label": "色温补偿",
+          "value": "白平衡校正：±9级，以整级为增量； 白平衡包围曝光：±3级，以整级为增量 * 可使用蓝/琥珀色或洋红/绿色偏移",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        },
+        {
+          "label": "色温信息传输",
+          "value": "提供",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-5",
+      "title": "取景器",
+      "rows": [
+        {
+          "label": "类型",
+          "value": "眼平五棱镜",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        },
+        {
+          "label": "视野率",
+          "value": "垂直/水平视野率均约为96%",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        },
+        {
+          "label": "放大倍率",
+          "value": "0.71倍(50mm镜头无限远处屈光度为－1 dpt.)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        },
+        {
+          "label": "眼点",
+          "value": "20mm",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        },
+        {
+          "label": "内置屈光度调整",
+          "value": "－3.0到+1.0 dpt",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        },
+        {
+          "label": "对焦屏幕",
+          "value": "可更换(两种可选类型)，提供Ee-A(精度磨砂)对焦屏",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        },
+        {
+          "label": "反光镜",
+          "value": "快回式半透明反光镜(透光率:反光率为40:60，使用EF 600mm f/4或更短镜头时，无取景器变黑情况)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        },
+        {
+          "label": "信息",
+          "value": "自动对焦信息(自动对焦点、合焦确认指示灯)、曝光信息(快门速度、光圈值、自动曝光锁、曝光量、点测光圈、曝光警告)、闪光信息(闪光灯准备就绪、高速同步、闪光曝光锁定、闪光曝光补偿)、白平衡校正、最大连拍数量、CF卡信息",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        },
+        {
+          "label": "景深预视",
+          "value": "使用景深预视按钮启用",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-6",
+      "title": "自动对焦",
+      "rows": [
+        {
+          "label": "类型",
+          "value": "使用CMOS图像感应器的TTL-CT-SIR(TTL辅助影像重合、相位检测)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        },
+        {
+          "label": "自动对焦点",
+          "value": "9个自动对焦点和6个辅助自动对焦点",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        },
+        {
+          "label": "测光范围",
+          "value": "EV－0.5－18 (温度20℃/68℉，ISO 100)。",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        },
+        {
+          "label": "对焦模式",
+          "value": "单次自动对焦、人工智能伺服自动对焦、人工智能自动对焦、手动对焦(MF)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        },
+        {
+          "label": "自动对焦点选择",
+          "value": "自动，手动",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        },
+        {
+          "label": "选定自动对焦点显示",
+          "value": "在取景器中叠加显示并在液晶面板上进行提示",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        },
+        {
+          "label": "自动对焦辅助光",
+          "value": "从专用闪光灯发出",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-7",
+      "title": "曝光控制",
+      "rows": [
+        {
+          "label": "测光模式",
+          "value": "35区TTL全开光圈测光； • 评价测光(可与任意自动对焦点联动)； • 局部测光(在中央约占取景器面积8%)； • 点测光(在中央约占取景器面积3.5%)； • 中央重点平均测光",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        },
+        {
+          "label": "测光范围",
+          "value": "EV 1－20 (温度20℃/68℉，EF 50mm f/1.4镜头，ISO 100)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        },
+        {
+          "label": "曝光控制",
+          "value": "全自动、程序自动曝光(可偏移)、快门优先自动曝光、光圈优先自动曝光、手动曝光、E-TTL II自动闪光",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        },
+        {
+          "label": "ISO感光度范围",
+          "value": "相当于ISO 100－1600(以1/3级为增量)，ISO感光度可扩展到ISO 50和3200。 全自动：ISO 100－400自动设置",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        },
+        {
+          "label": "曝光补偿／手动",
+          "value": "±2级，以1/3或1/2级为增量(可与自动包围曝光组合)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        },
+        {
+          "label": "自动包围曝光",
+          "value": "±2级，以1/3或1/2级为增量",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        },
+        {
+          "label": "自动曝光锁定／自动",
+          "value": "合焦后，使用评价测光在“单次自动对焦”模式中应用",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        },
+        {
+          "label": "手动",
+          "value": "在所有测光模式中使用自动曝光锁定按钮",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-8",
+      "title": "快门",
+      "rows": [
+        {
+          "label": "类型",
+          "value": "电子控制焦平面快门",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        },
+        {
+          "label": "快门速度",
+          "value": "1/8000到30秒(以1/3和1/2级为增量)，B门，闪光同步速度为1/200秒。",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        },
+        {
+          "label": "快门释放",
+          "value": "轻触式电磁释放",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        },
+        {
+          "label": "自拍器",
+          "value": "10秒延迟",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        },
+        {
+          "label": "遥控",
+          "value": "使用N3型端子遥控",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-9",
+      "title": "外接闪光灯",
+      "rows": [
+        {
+          "label": "EOS专用闪光灯",
+          "value": "使用EX系列闪光灯的E-TTL II自动闪光",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        },
+        {
+          "label": "闪光曝光补偿",
+          "value": "±2级，以1/3或1/2级为增量",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        },
+        {
+          "label": "闪光曝光锁定",
+          "value": "提供",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        },
+        {
+          "label": "PC端子",
+          "value": "提供",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        },
+        {
+          "label": "根据镜头焦距变焦",
+          "value": "提供",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-10",
+      "title": "驱动系统",
+      "rows": [
+        {
+          "label": "驱动模式",
+          "value": "单张、连拍和自拍器(10秒)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        },
+        {
+          "label": "连拍",
+          "value": "最快3张/秒",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html",
+          "condition": "使用佳能512MB CF卡。； 根据被摄体、ISO感光度、“照片风格”、CF卡等而有所不同。"
+        },
+        {
+          "label": "最大连拍数量",
+          "value": "JPEG(大/精细)：约60张，RAW：约17张 * 使用佳能512MB CF卡。； * 根据被摄体、ISO感光度、“照片风格”、CF卡等而有所不同。",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-11",
+      "title": "液晶监视器",
+      "rows": [
+        {
+          "label": "类型",
+          "value": "TFT彩色液晶监视器",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        },
+        {
+          "label": "监视器尺寸",
+          "value": "2.5英寸",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        },
+        {
+          "label": "点数",
+          "value": "约230,000点",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        },
+        {
+          "label": "视野率",
+          "value": "配合有效像素视野率为100%",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        },
+        {
+          "label": "亮度调整",
+          "value": "提供五个级别",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        },
+        {
+          "label": "界面语言",
+          "value": "15种",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-12",
+      "title": "图像回放",
+      "rows": [
+        {
+          "label": "图像显示格式",
+          "value": "单张图像、拍摄信息、九张图像索引、放大显示(约1.5倍－10倍)、自动播放、图像旋转和跳转(按照10/100张图像、日期或文件夹跳转)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        },
+        {
+          "label": "高光警告",
+          "value": "在拍摄信息模式下，不包含图像信息的过度曝光高亮部分将闪烁。",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        },
+        {
+          "label": "柱状图",
+          "value": "亮度，RGB",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        },
+        {
+          "label": "自动对焦点显示",
+          "value": "可用",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-17",
+      "title": "电源",
+      "rows": [
+        {
+          "label": "电池",
+          "value": "一块BP-511A、BP-514、BP-511或BP-512电池。 * 也可通过直流电连接器使用供交流电源。； * 电池盒兼手柄BG-E4可以使用AA(5号)电池供电。",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        },
+        {
+          "label": "电池可拍摄张数",
+          "value": "温度20℃/68℉：约800张； 温度0℃/32℉：约400张 * 上述数值是在使用充满电的BP-511A电池的情况下获得的。",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        },
+        {
+          "label": "电量检查",
+          "value": "自动",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        },
+        {
+          "label": "节电",
+          "value": "提供。在1、2、4、8、15或30分钟后关闭电源",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        },
+        {
+          "label": "日期/时间电池",
+          "value": "一块CR2016锂电池",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-18",
+      "title": "尺寸及重量",
+      "rows": [
+        {
+          "label": "尺寸(宽×高×厚)",
+          "value": "152×113×75 mm(6.0×4.4×3.0英寸)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        },
+        {
+          "label": "重量",
+          "value": "约810g(28.6 oz.) (仅机身)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-19",
+      "title": "工作条件",
+      "rows": [
+        {
+          "label": "工作温度范围",
+          "value": "0℃－40℃ (32℉－104℉)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        },
+        {
+          "label": "工作湿度",
+          "value": "85%或更低",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+        }
+      ]
+    }
+  ]
+}

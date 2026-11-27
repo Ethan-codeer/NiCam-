@@ -1,0 +1,470 @@
+{
+  "id": "sony-a99ii",
+  "name": "Sony α99 II",
+  "brand": "sony",
+  "year": null,
+  "format": "全画幅",
+  "type": "半透镜相机",
+  "megapixels": 42.4,
+  "width": 142.6,
+  "height": 104.2,
+  "depth": 76.1,
+  "description": "索尼全画幅可换镜头数码相机。技术参数整理自索尼官方规格页。",
+  "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-ilca-90-series/ilca-99m2/specifications",
+  "verification": "verified",
+  "digital": true,
+  "specGroups": [
+    {
+      "id": "lens",
+      "title": "镜头与卡口",
+      "rows": [
+        {
+          "label": "镜头卡口",
+          "value": "Sony A 卡口",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-ilca-90-series/ilca-99m2/specifications"
+        },
+        {
+          "label": "镜头兼容性",
+          "value": "Sony A 卡口镜头；兼容美能达及柯尼卡美能达 A 卡口镜头",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-ilca-90-series/ilca-99m2/specifications"
+        }
+      ]
+    },
+    {
+      "id": "sensor",
+      "title": "传感器",
+      "rows": [
+        {
+          "label": "传感器类型",
+          "value": "35mm 全画幅 (35.9x24.0mm), Exmor R® CMOS 传感器",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-ilca-90-series/ilca-99m2/specifications"
+        },
+        {
+          "label": "原生画幅比例",
+          "value": "3 : 2",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-ilca-90-series/ilca-99m2/specifications"
+        },
+        {
+          "label": "除尘系统",
+          "value": "支持",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-ilca-90-series/ilca-99m2/specifications"
+        },
+        {
+          "label": "总像素",
+          "value": "约 43.6 百万像素",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-ilca-90-series/ilca-99m2/specifications"
+        },
+        {
+          "label": "有效像素",
+          "value": "约 42.4 百万像素",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-ilca-90-series/ilca-99m2/specifications"
+        }
+      ]
+    },
+    {
+      "id": "still",
+      "title": "照片记录",
+      "rows": [
+        {
+          "label": "无压缩 RAW",
+          "value": "支持",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-ilca-90-series/ilca-99m2/specifications"
+        },
+        {
+          "label": "14 位 RAW",
+          "value": "14bit RAW",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-ilca-90-series/ilca-99m2/specifications"
+        },
+        {
+          "label": "色彩空间",
+          "value": "sRGB 标准（含 sYCC 色域）及 Adobe RGB；兼容 TRILUMINOS 色彩",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-ilca-90-series/ilca-99m2/specifications"
+        },
+        {
+          "label": "动态范围处理",
+          "value": "关闭、DRO（自动或 1–5 级）、自动 HDR（自动曝光差或 1–6EV，1EV 步长）",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-ilca-90-series/ilca-99m2/specifications"
+        },
+        {
+          "label": "3:2 照片尺寸",
+          "value": "35mm 全画幅 L: 7,952 x 5,304 (42M), M: 5,168 x 3,448 (18M), S: 3984 x 2656 (11M), APS-C L: 5,168 x 3,448 (18M), M: 3,984 x 2,656 (11M), S: 2,592 x 1,728 (4.5M)",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-ilca-90-series/ilca-99m2/specifications"
+        },
+        {
+          "label": "记录格式",
+          "value": "JPEG (DCF Ver. 2.0, Exif Ver.2.31, MPF Baseline 兼容), RAW (Sony ARW 2.3 格式)",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-ilca-90-series/ilca-99m2/specifications"
+        },
+        {
+          "label": "图像质量模式",
+          "value": "RAW, RAW & JPEG, JPEG 超精细, JPEG 精细, JPEG 标准",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-ilca-90-series/ilca-99m2/specifications"
+        }
+      ]
+    },
+    {
+      "id": "video",
+      "title": "视频记录",
+      "rows": [
+        {
+          "label": "创意风格",
+          "value": "标准、鲜艳、中性、清晰、深色、浅色、人像、风景、日落、夜景、秋叶、黑白、棕褐色",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-ilca-90-series/ilca-99m2/specifications"
+        },
+        {
+          "label": "记录格式",
+          "value": "XAVCS, AVCHD 格式 Ver. 2.0 兼容, MP4",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-ilca-90-series/ilca-99m2/specifications"
+        },
+        {
+          "label": "图片配置文件",
+          "value": "支持 (关闭/PP1-PP9) Parameters: Black level, Gamma (movie, Still, Cine1-4, ITU709, ITU709 [800%], S-Log2, S-Log3), Black Gamma, Knee, color Mode, Saturation, color Phase, color Depth, Detail, Copy, Reset",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-ilca-90-series/ilca-99m2/specifications"
+        },
+        {
+          "label": "色彩空间",
+          "value": "xvYCC 标准；通过 HDMI 连接时支持 x.v.color，兼容 TRILUMINOS 色彩",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-ilca-90-series/ilca-99m2/specifications"
+        },
+        {
+          "label": "HDMI 输出",
+          "value": "3840 x 2160 (25p), 1920 x 1080 (50p), 1920 x 1080 (50i), 1920 x 1080 (24p), 1920 x 1080 (60p), 1920 x 1080 (60i), 3840 x 2160 (30p), 3840 x 2160 (24p), YCbCr 4: 2: 2 8bit/RGB 8bit",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-ilca-90-series/ilca-99m2/specifications"
+        },
+        {
+          "label": "视频编码",
+          "value": "XAVCS: MPEG-4 AVC/H.264, AVCHD: MPEG-4 AVC/H.264, MP4: MPEG-4 AVC/H.264",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-ilca-90-series/ilca-99m2/specifications"
+        },
+        {
+          "label": "音频记录格式",
+          "value": "XAVCS: LPCM 2ch, AVCHD: Dolby® Digital (AC-3) 2ch, Dolby Digital Stereo Creator, MP4: MPEG-4 AAC-LC 2ch",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-ilca-90-series/ilca-99m2/specifications"
+        }
+      ]
+    },
+    {
+      "id": "storage",
+      "title": "存储",
+      "rows": [
+        {
+          "label": "存储卡插槽",
+          "value": "卡槽 1： 兼容 Memory Stick PRO Duo 及 SD 卡, 卡槽 2： 兼容 SD 卡",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-ilca-90-series/ilca-99m2/specifications"
+        },
+        {
+          "label": "存储介质",
+          "value": "Memory Stick PRO Duo, Memory Stick PRO-HG Duo, Memory Stick Micro (M2), SD 存储卡, SDHC 存储卡 (兼容 UHS-I), SDXC 存储卡 (兼容 UHS-I), Micro SD 存储卡, Micro SDHC 存储卡, Micro SDXC 存储卡",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-ilca-90-series/ilca-99m2/specifications"
+        }
+      ]
+    },
+    {
+      "id": "wb",
+      "title": "白平衡",
+      "rows": [
+        {
+          "label": "白平衡",
+          "value": "自动、日光、阴影、阴天、白炽灯、荧光灯、闪光灯、色温及滤镜、自定义",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-ilca-90-series/ilca-99m2/specifications"
+        }
+      ]
+    },
+    {
+      "id": "focus",
+      "title": "对焦",
+      "rows": [
+        {
+          "label": "对焦点",
+          "value": "专用检测器 79 点（15 个十字点，中央点对应 F2.8）；焦平面检测器 399 点。启用混合相位检测 AF 时可选 323 点，含 79 个混合十字点",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-ilca-90-series/ilca-99m2/specifications"
+        },
+        {
+          "label": "对焦传感器",
+          "value": "Detector 1: CCD line sensors, Detector 2: Focal Plane Phase Detection sensors",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-ilca-90-series/ilca-99m2/specifications"
+        },
+        {
+          "label": "自动对焦检测范围",
+          "value": "Detector 1: 中央 area EV -4 至 18 (相当于 ISO 100, 安装 F2.8 镜头)",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-ilca-90-series/ilca-99m2/specifications"
+        },
+        {
+          "label": "对焦系统",
+          "value": "TTL 相位检测 AF",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-ilca-90-series/ilca-99m2/specifications"
+        },
+        {
+          "label": "对焦模式",
+          "value": "单次 AF (AF-S), 连续 AF (AF-C), 自动 AF (AF-A), 直接手动对焦, 手动对焦",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-ilca-90-series/ilca-99m2/specifications"
+        },
+        {
+          "label": "对焦区域",
+          "value": "广域/区域/中央/自由 点/扩展自由 点/锁定 AF (广域/区域/中央/自由 点/扩展自由 点)",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-ilca-90-series/ilca-99m2/specifications"
+        }
+      ]
+    },
+    {
+      "id": "exposure",
+      "title": "曝光与测光",
+      "rows": [
+        {
+          "label": "测光范围",
+          "value": "EV-2 至 EV17 (相当于 ISO 100 安装 F1.4 镜头)",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-ilca-90-series/ilca-99m2/specifications"
+        },
+        {
+          "label": "曝光包围",
+          "value": "连续或单张包围；3／5 张可选 1/3、1/2、2/3、1、2、3EV 步长；9 张可选 1/3、1/2、2/3、1EV",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-ilca-90-series/ilca-99m2/specifications"
+        },
+        {
+          "label": "曝光模式",
+          "value": "自动 (i自动), 程序自动曝光 (P), 光圈优先 (A), 快门优先 (S), 手动 (M), 设置调用 (MR1/2/3), 扫描全景, 视频/慢动作 及 快动作 (程序自动曝光 (P), 光圈优先 (A) /快门优先 (S) /手动 (M) 可选)",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-ilca-90-series/ilca-99m2/specifications"
+        },
+        {
+          "label": "ISO 感光度",
+          "value": "照片: ISO 100-25600 (可扩展至 ISO 50–102400), 自动 (ISO 100-6400, 可设上下限), 视频: ISO 100-25600 等效, 自动 (ISO 100-6400, 可设上下限)",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-ilca-90-series/ilca-99m2/specifications"
+        },
+        {
+          "label": "测光模式",
+          "value": "多区, 中央重点, 点测光（标准／大）, 全画面平均 高光重点",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-ilca-90-series/ilca-99m2/specifications"
+        },
+        {
+          "label": "曝光补偿",
+          "value": "+/- 5.0 EV (1/3 EV, 1/2 EV 档 可选)",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-ilca-90-series/ilca-99m2/specifications"
+        },
+        {
+          "label": "自动曝光锁定",
+          "value": "支持半按快门或 AEL 按钮锁定",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-ilca-90-series/ilca-99m2/specifications"
+        },
+        {
+          "label": "测光系统",
+          "value": "1200-zone evaluative metering",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-ilca-90-series/ilca-99m2/specifications"
+        }
+      ]
+    },
+    {
+      "id": "finder",
+      "title": "电子取景器",
+      "rows": [
+        {
+          "label": "取景视野率",
+          "value": "100%",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-ilca-90-series/ilca-99m2/specifications"
+        },
+        {
+          "label": "取景器类型",
+          "value": "0.51 英寸 (0.5 型) 电子取景器, XGA OLED",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-ilca-90-series/ilca-99m2/specifications"
+        },
+        {
+          "label": "分辨率",
+          "value": "2,359,296 点",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-ilca-90-series/ilca-99m2/specifications"
+        },
+        {
+          "label": "取景倍率",
+          "value": "约 0.78 x (使用 50mm 镜头，对焦无限远, -3.28 feet-1)",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-ilca-90-series/ilca-99m2/specifications"
+        },
+        {
+          "label": "眼点距离",
+          "value": "约 0.9 英寸 自接目镜镜片起, 0.72 英寸 自目镜框起 at -3.28 feet-1(CIPA 标准)",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-ilca-90-series/ilca-99m2/specifications"
+        },
+        {
+          "label": "屈光度调节",
+          "value": "-4.0 至 +3.0 m",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-ilca-90-series/ilca-99m2/specifications"
+        }
+      ]
+    },
+    {
+      "id": "screen",
+      "title": "显示屏",
+      "rows": [
+        {
+          "label": "分辨率",
+          "value": "1,228,800 点",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-ilca-90-series/ilca-99m2/specifications"
+        },
+        {
+          "label": "显示屏类型",
+          "value": "2.95 英寸 (3.0-型) 宽屏 TFT",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-ilca-90-series/ilca-99m2/specifications"
+        },
+        {
+          "label": "屏幕调整角度",
+          "value": "向上翻转 134°、向下 180°；顺时针旋转 180°、逆时针 90°",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-ilca-90-series/ilca-99m2/specifications"
+        }
+      ]
+    },
+    {
+      "id": "shutter",
+      "title": "快门",
+      "rows": [
+        {
+          "label": "闪光同步速度",
+          "value": "1/250 s",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-ilca-90-series/ilca-99m2/specifications"
+        },
+        {
+          "label": "电子前帘快门",
+          "value": "支持 (开／关)",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-ilca-90-series/ilca-99m2/specifications"
+        },
+        {
+          "label": "快门结构",
+          "value": "电子控制纵走式焦平面快门",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-ilca-90-series/ilca-99m2/specifications"
+        },
+        {
+          "label": "快门速度",
+          "value": "PAL 模式: 照片:1/8000 至 30 秒, B 门, 视频: 1/8000 至 1/4 (1/3 档) 最多 1/50 在自动模式下 (最多 1/25 在自动模式 慢速快门模式), NTSC 模式: 照片:1/8000 至 30 秒, B 门, 视频: 1/8000 至 1/4 (1/3 档) 最多 1/60 在自动模式下 (最多 1/30 在自动模式 慢速快门模式)",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-ilca-90-series/ilca-99m2/specifications"
+        }
+      ]
+    },
+    {
+      "id": "flash",
+      "title": "闪光",
+      "rows": [
+        {
+          "label": "闪光模式",
+          "value": "关闭闪光, 自动闪光, 强制闪光, 慢速同步 减轻红眼（开／关）, 后帘同步 高速同步, 无线闪光",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-ilca-90-series/ilca-99m2/specifications"
+        },
+        {
+          "label": "闪光补偿",
+          "value": "+/- 3.0 EV (可选 1/3 或 1/2 EV 步长)",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-ilca-90-series/ilca-99m2/specifications"
+        }
+      ]
+    },
+    {
+      "id": "stabilization",
+      "title": "防抖",
+      "rows": [
+        {
+          "label": "防抖补偿效果",
+          "value": "约 4.5 档；CIPA 标准，仅俯仰及偏航抖动，使用 SAL 135F18Z，关闭长曝光降噪",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-ilca-90-series/ilca-99m2/specifications"
+        },
+        {
+          "label": "防抖方式",
+          "value": "传感器位移式五轴防抖；效果取决于镜头规格",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-ilca-90-series/ilca-99m2/specifications"
+        }
+      ]
+    },
+    {
+      "id": "drive",
+      "title": "连拍与驱动",
+      "rows": [
+        {
+          "label": "最高连拍速度",
+          "value": "连续拍摄: Hi+: 12 张／秒, Hi: 8 张／秒, Mid: 6 张／秒, Lo: 4 张／秒",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-ilca-90-series/ilca-99m2/specifications"
+        },
+        {
+          "label": "驱动模式",
+          "value": "单张拍摄, 连续拍摄 (Hi+/Hi/Mid/Lo 可选), 自拍定时 (10/5/2 秒 延迟 可选), 自拍定时 (连续) (采用 10/5/2 秒 延迟 3/5 张 可选), 连续包围, 单次包围, 白平衡包围, DRO 包围",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-ilca-90-series/ilca-99m2/specifications"
+        }
+      ]
+    },
+    {
+      "id": "interface",
+      "title": "接口",
+      "rows": [
+        {
+          "label": "无线局域网",
+          "value": "兼容 Wi-Fi, IEEE 802.11b/g/n (2.4GHz频段), 手机查看、传送至电脑、电视查看",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-ilca-90-series/ilca-99m2/specifications"
+        },
+        {
+          "label": "高清视频输出",
+          "value": "Micro HDMI 接口 (D 型), BRAVIA Sync (HDMI 控制), PhotoTV HD, 4K 视频输出／4K 照片回放",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-ilca-90-series/ilca-99m2/specifications"
+        },
+        {
+          "label": "耳机接口",
+          "value": "支持 (3.5 mm Stereo minijack)",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-ilca-90-series/ilca-99m2/specifications"
+        },
+        {
+          "label": "NFC",
+          "value": "支持 (NFC Forum Type 3 Tag 兼容) 一触遥控、一触分享",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-ilca-90-series/ilca-99m2/specifications"
+        },
+        {
+          "label": "麦克风接口",
+          "value": "支持 (3.5 mm Stereo minijack)",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-ilca-90-series/ilca-99m2/specifications"
+        },
+        {
+          "label": "电脑连接",
+          "value": "Mass-storage, MTP, PC remote",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-ilca-90-series/ilca-99m2/specifications"
+        },
+        {
+          "label": "Multi / Micro USB 接口",
+          "value": "支持",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-ilca-90-series/ilca-99m2/specifications"
+        }
+      ]
+    },
+    {
+      "id": "power",
+      "title": "电源",
+      "rows": [
+        {
+          "label": "静态照片续航",
+          "value": "约 390 张 (取景器) /约 490 张 (显示屏) (CIPA 标准)",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-ilca-90-series/ilca-99m2/specifications"
+        },
+        {
+          "label": "视频续航（连续记录）",
+          "value": "约 135 min (取景器) /约 135 min (显示屏), (CIPA 标准)",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-ilca-90-series/ilca-99m2/specifications"
+        },
+        {
+          "label": "视频续航（实际拍摄）",
+          "value": "约 85 min (取景器) /约 85 min (显示屏), (CIPA 标准)",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-ilca-90-series/ilca-99m2/specifications"
+        },
+        {
+          "label": "电池型号",
+          "value": "一块可充电电池 NP-FM500H",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-ilca-90-series/ilca-99m2/specifications"
+        }
+      ]
+    },
+    {
+      "id": "body",
+      "title": "机身",
+      "rows": [
+        {
+          "label": "尺寸（宽×高×深）",
+          "value": "约 5 5/8 英寸 x 4 1/8 英寸 x 3 英寸; (约 142.6 mm x 104.2 mm x 76.1 mm)",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-ilca-90-series/ilca-99m2/specifications"
+        },
+        {
+          "label": "重量（含电池及存储卡）",
+          "value": "约 1 lb 13.9 oz; (约 849g)",
+          "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-ilca-90-series/ilca-99m2/specifications"
+        }
+      ]
+    }
+  ]
+}

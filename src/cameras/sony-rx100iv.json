@@ -1,0 +1,250 @@
+{
+  "id": "sony-rx100iv",
+  "name": "Sony RX100 IV",
+  "brand": "sony",
+  "year": null,
+  "format": "1 英寸",
+  "type": "固定镜头相机",
+  "megapixels": 20.1,
+  "width": null,
+  "height": null,
+  "depth": null,
+  "description": "索尼1 英寸固定镜头数码相机。技术参数整理自索尼官方规格页。",
+  "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m4/specifications",
+  "verification": "verified",
+  "digital": true,
+  "specGroups": [
+    {
+      "id": "sensor",
+      "title": "传感器",
+      "rows": [
+        {
+          "label": "有效像素",
+          "value": "20.1MP",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m4/specifications"
+        },
+        {
+          "label": "传感器类型",
+          "value": "1.0\"-型 (0.52\" x 0.35\") Exmor RS® CMOS 传感器, 比例 3:2",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m4/specifications"
+        }
+      ]
+    },
+    {
+      "id": "lens",
+      "title": "镜头与卡口",
+      "rows": [
+        {
+          "label": "镜头类型",
+          "value": "ZEISS® Vario-Sonnar® T* Lens",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m4/specifications"
+        },
+        {
+          "label": "光学变焦",
+          "value": "2.9x",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m4/specifications"
+        },
+        {
+          "label": "等效焦距及视角",
+          "value": "84 deg-34 deg (f = 24-70 mm)",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m4/specifications"
+        },
+        {
+          "label": "实际焦距",
+          "value": "f = 8.8-25.7 mm",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m4/specifications"
+        },
+        {
+          "label": "内置 ND 滤镜",
+          "value": "自动/开启 (3 档)/关闭",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m4/specifications"
+        },
+        {
+          "label": "对焦距离（自镜头前端）",
+          "value": "i自动: AF (W: 约 0.17 ft (5 cm) 至 无限远, T: 约 0.99 ft (30 cm) 至 无限远) / 程序自动: AF (W: 约 0.17 ft (5 cm) 至 无限远, T: 约 30 cm (0.99 ft) 至 无限远)",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m4/specifications"
+        },
+        {
+          "label": "最大光圈",
+          "value": "F1.8 (W) – 2.8 (T)",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m4/specifications"
+        }
+      ]
+    },
+    {
+      "id": "screen",
+      "title": "显示屏",
+      "rows": [
+        {
+          "label": "显示屏规格",
+          "value": "2.95 in (3.0型) (4:3) / 1,228,800 点 / Xtra Fine / TFT LCD",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m4/specifications"
+        },
+        {
+          "label": "屏幕调整角度",
+          "value": "向上约 180°，向下约 45°",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m4/specifications"
+        }
+      ]
+    },
+    {
+      "id": "finder",
+      "title": "电子取景器",
+      "rows": [
+        {
+          "label": "取景视野率",
+          "value": "100%",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m4/specifications"
+        },
+        {
+          "label": "取景倍率",
+          "value": "约 0.59x 使用 50mm 镜头，对焦无限远, -1m-1 (屈光度) (35mm 等效)",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m4/specifications"
+        },
+        {
+          "label": "屈光度调节",
+          "value": "-4.0 至 +3.0m-1",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m4/specifications"
+        },
+        {
+          "label": "取景器",
+          "value": "0.39-型 电子取景器 (OLED)",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m4/specifications"
+        },
+        {
+          "label": "眼点距离",
+          "value": "约 20 mm 自接目镜起, 19.2 mm 自目镜框起 at -1m-1 (屈光度) (CIPA 标准)",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m4/specifications"
+        }
+      ]
+    },
+    {
+      "id": "camera",
+      "title": "拍摄功能",
+      "rows": [
+        {
+          "label": "最高连拍速度（最大像素）",
+          "value": "速度优先连拍: 约 16 张／秒, 连续拍摄: 约 5.5张／秒",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m4/specifications"
+        },
+        {
+          "label": "对焦区域",
+          "value": "广域/中央/自由 点 (S/M/L)/扩展自由 点/锁定 AF (广域/中央/自由 点 (S/M/L)/扩展自由 点)",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m4/specifications"
+        },
+        {
+          "label": "照片防抖",
+          "value": "照片为光学防抖；视频支持智能增强模式，结合光学与电子补偿并抑制滚转",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m4/specifications"
+        },
+        {
+          "label": "创意风格",
+          "value": "标准、鲜艳、中性、清晰、深色、浅色、人像、风景、日落、夜景、秋叶、黑白、棕褐色；风格盒",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m4/specifications"
+        },
+        {
+          "label": "对焦模式",
+          "value": "单次 AF, 连续 AF, DMF, 手动对焦",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m4/specifications"
+        },
+        {
+          "label": "视频 ISO 感光度",
+          "value": "自动 (ISO 125–12800, 可设上下限), 125/160/200/250/320/400/500/640/800/1000/1250/1600/2000/2500/3200/4000/5000/6400/8000/10000/12800",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m4/specifications"
+        },
+        {
+          "label": "驱动模式",
+          "value": "单张, 连续拍摄, 速度优先连拍, 自拍定时, 自拍定时 (cont.), 连续包围 , 单次包围 , 白平衡包围 , DRO 包围ing , 低通滤镜包围",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m4/specifications"
+        },
+        {
+          "label": "对焦系统",
+          "value": "对比度检测 AF",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m4/specifications"
+        },
+        {
+          "label": "快门速度",
+          "value": "i自动 (4\" - 1/2000)/程序自动 (30\" - 1/2000)/手动 (B 门, 30\" - 1/2000)/光圈优先 (30\" - 1/2000)/快门优先 (30\" - 1/2000)",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m4/specifications"
+        },
+        {
+          "label": "动态范围处理",
+          "value": "关闭、DRO（自动或 1–5 级）、自动 HDR（自动曝光差或 1–6EV，1EV 步长）",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m4/specifications"
+        },
+        {
+          "label": "测光模式",
+          "value": "多区; 中央重点; 点",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m4/specifications"
+        },
+        {
+          "label": "图片配置文件",
+          "value": "关闭/PP1-PP7 (Black 级, Gamma (视频, Still, Cine1-2, ITU709, ITU709 [800%], S-Log2), Black Gamma, Knee, Color Mode, Color 级, Color Phase, Color Depth, Detail, Copy, Reset)",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m4/specifications"
+        },
+        {
+          "label": "自拍定时",
+          "value": "10、5、2 秒；对应延迟后连拍 3 或 5 张，亦可进行包围拍摄",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m4/specifications"
+        },
+        {
+          "label": "白平衡",
+          "value": "自动、日光、阴影、阴天、白炽灯、荧光灯、闪光灯、色温及滤镜、自定义",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m4/specifications"
+        },
+        {
+          "label": "照片 ISO 感光度",
+          "value": "自动 (ISO 125-12800, 可设上下限), 125/160/200/250/320/400/500/640/800/1000/1250/1600/2000/2500/3200/4000/5000/6400/8000/10000/12800 (可扩展至 ISO80/100), 多帧降噪: 自动 (ISO 125-12800), 200/400/800/1600/3200/6400/12800/25600",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m4/specifications"
+        },
+        {
+          "label": "图像处理器",
+          "value": "BIONZ X™",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m4/specifications"
+        },
+        {
+          "label": "曝光补偿",
+          "value": "+/- 3.0EV, 1/3 EV 步长",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m4/specifications"
+        }
+      ]
+    },
+    {
+      "id": "flash",
+      "title": "闪光",
+      "rows": [
+        {
+          "label": "闪光灯类型",
+          "value": "内置，手动弹起",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m4/specifications"
+        },
+        {
+          "label": "闪光模式",
+          "value": "自动 / 强制闪光 / 慢速同步 / 后帘同步 / 关闭闪光",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m4/specifications"
+        }
+      ]
+    },
+    {
+      "id": "recording",
+      "title": "影像记录",
+      "rows": [
+        {
+          "label": "记录格式",
+          "value": "照片: JPEG (DCF Ver 2.0, Exif Ver 2.3, MPF Baseline 兼容), RAW (Sony ARW 2.3 格式); 视频: XAVG S, AVCHD 格式 Ver.2.0 兼容 MP4",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m4/specifications"
+        },
+        {
+          "label": "照片尺寸",
+          "value": "3:2 模式: 20M (5,472 x 3,648)/10M (3,888 x 2,592)/5M (2,736 x 1,824),4:3 模式:18M (4,864 x 3,648)/10M (3,648 x 2,736)/5M (2,592 x 1,944)/VGA,16:9 模式:17M (5,472 x 3,080)/7.5M (3,648 x 2,056)/4.2M (2,720 x 1,528),1:1 模式: 13M (3,648 x 3,648)/6.5M (2,544 x 2,544)/3.7M (1,920 x 1,920), 扫描全景: 广域 (12,416 x 1,856/5,536 x 2,160), 标准 (8,192 x 1,856/3,872 x 2,160)",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m4/specifications"
+        },
+        {
+          "label": "存储介质",
+          "value": "Memory Stick Duo™; Memory Stick PRO Duo™; Memory Stick PRO Duo™ (High Speed); Memory Stick PRO-HG Duo; Memory Stick Micro™ ; Memory Stick XC-HG Duo; Memory Stick Micro™ (Mark2); SD 存储卡; SDHC 存储卡 (UHS-I); SDXC 存储卡 (UHS-I); microSD 存储卡 ; microSDHC 存储卡 ; microSDXC 存储卡",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m4/specifications"
+        }
+      ]
+    }
+  ]
+}

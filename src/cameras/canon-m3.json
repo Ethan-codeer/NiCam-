@@ -1,0 +1,267 @@
+{
+  "id": "canon-m3",
+  "name": "Canon EOS M3",
+  "brand": "canon",
+  "year": 2015,
+  "format": "APS-C",
+  "type": "无反相机",
+  "megapixels": 24.2,
+  "width": 110.9,
+  "height": 68.0,
+  "depth": 44.4,
+  "description": "Canon EOS M3，APS-C可换镜头数码相机。",
+  "sourceUrl": "https://global.canon/zh/c-museum/product/dslr820.html",
+  "verification": "verified",
+  "digital": true,
+  "specGroups": [
+    {
+      "id": "museum-1",
+      "title": "类型",
+      "rows": [
+        {
+          "label": "类型",
+          "value": "数码单镜头无反光自动对焦/自动曝光相机",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr820.html"
+        },
+        {
+          "label": "记录媒体",
+          "value": "SD存储卡、SDHC存储卡、SDXC存储卡 ※ 兼容UHS-I",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr820.html"
+        },
+        {
+          "label": "图像感应器尺寸",
+          "value": "约22.3×14.9毫米",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr820.html"
+        },
+        {
+          "label": "兼容镜头",
+          "value": "佳能EF-M、EF※和EF-S※镜头 ※ 需要卡口适配器EF-EOS M。； （35mm规格换算焦距约为镜头焦距的1.6倍）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr820.html"
+        },
+        {
+          "label": "镜头卡口",
+          "value": "佳能EF-M卡口",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr820.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-2",
+      "title": "图像感应器",
+      "rows": [
+        {
+          "label": "类型",
+          "value": "CMOS图像感应器",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr820.html"
+        },
+        {
+          "label": "有效像素",
+          "value": "约2420万像素",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr820.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-3",
+      "title": "记录系统",
+      "rows": [
+        {
+          "label": "记录格式",
+          "value": "相机文件系统设计规则2.0（DCF 2.0）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr820.html"
+        },
+        {
+          "label": "图像类型",
+          "value": "JPEG、RAW（14位，佳能原创）、RAW+JPEG； 可同时记录",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr820.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-4",
+      "title": "自动对焦",
+      "rows": [
+        {
+          "label": "类型",
+          "value": "Hybrid CMOS AF III方式； （面部+追踪优先自动对焦、单点自动对焦）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr820.html"
+        },
+        {
+          "label": "自动对焦点",
+          "value": "49个对焦点（最多）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr820.html"
+        },
+        {
+          "label": "对焦亮度范围",
+          "value": "EV 2 – 18（室温、ISO 100）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr820.html"
+        },
+        {
+          "label": "对焦操作",
+          "value": "单次自动对焦、伺服自动对焦",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr820.html"
+        },
+        {
+          "label": "自动对焦辅助光",
+          "value": "内置（LED指示灯）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr820.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-5",
+      "title": "曝光控制",
+      "rows": [
+        {
+          "label": "测光模式",
+          "value": "使用图像感应器的实时测光； 评价测光（384区）； 局部测光（拍摄屏幕的约10%）； 点测光（拍摄屏幕的约2%）； 中央重点平均测光",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr820.html"
+        },
+        {
+          "label": "ISO感光度 （推荐的曝光指数）",
+          "value": "手动设置ISO 100–12800，扩展后相当于25600； 可自动设置",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr820.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-6",
+      "title": "快门",
+      "rows": [
+        {
+          "label": "类型",
+          "value": "电子控制焦平面快门",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr820.html"
+        },
+        {
+          "label": "快门速度",
+          "value": "1/4000至30秒（总快门速度范围,可用范围随拍摄模式各异）、B门、闪光同步速度为1/200秒",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr820.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-7",
+      "title": "驱动系统",
+      "rows": [
+        {
+          "label": "驱动模式",
+          "value": "单拍、连拍",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr820.html"
+        },
+        {
+          "label": "连拍速度",
+          "value": "最高约4.2张/秒",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr820.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-8",
+      "title": "短片拍摄",
+      "rows": [
+        {
+          "label": "记录系统",
+          "value": "MP4； 短片：MPEG-4 AVC/H.264、可变（平均）比特率； 音频：MPEG-4 AAC-LC",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr820.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-9",
+      "title": "液晶监视器",
+      "rows": [
+        {
+          "label": "类型",
+          "value": "TFT彩色液晶监视器",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr820.html"
+        },
+        {
+          "label": "监视器尺寸和点数",
+          "value": "宽屏、约3.0″（3:2）、约104万点",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr820.html"
+        },
+        {
+          "label": "亮度调节",
+          "value": "手动（5级）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr820.html"
+        },
+        {
+          "label": "提示",
+          "value": "可显示",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr820.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-10",
+      "title": "接口",
+      "rows": [
+        {
+          "label": "数码端子",
+          "value": "连接计算机直接打印（相当于高速USB）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr820.html"
+        },
+        {
+          "label": "HDMI mini输出端子",
+          "value": "Type C（自动切换分辨率）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr820.html"
+        },
+        {
+          "label": "外界麦克风输入端子",
+          "value": "3.5mm直径立体声微型插孔",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr820.html"
+        },
+        {
+          "label": "无线遥控",
+          "value": "与遥控器RC-6兼容",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr820.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-11",
+      "title": "电源",
+      "rows": [
+        {
+          "label": "电池",
+          "value": "电池LP-E17（一块） ※ 可以通过交流电转接器CA-PS700和直流电连接器DR-E17使用交流电",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr820.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-12",
+      "title": "操作环境",
+      "rows": [
+        {
+          "label": "工作温度范围",
+          "value": "0℃ – 40℃",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr820.html"
+        },
+        {
+          "label": "工作湿度",
+          "value": "85％或更低",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr820.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-13",
+      "title": "尺寸和重量",
+      "rows": [
+        {
+          "label": "尺寸（宽×高×厚）",
+          "value": "约110.9×68.0×44.4毫米",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr820.html"
+        },
+        {
+          "label": "重量",
+          "value": "约366克（基于CIPA标准，包括相机机身+电池+存储卡）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr820.html",
+          "condition": "约319克（仅相机机身，不包括镜头盖）"
+        }
+      ]
+    }
+  ]
+}

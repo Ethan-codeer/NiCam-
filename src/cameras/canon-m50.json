@@ -1,0 +1,357 @@
+{
+  "id": "canon-m50",
+  "name": "Canon EOS M50",
+  "brand": "canon",
+  "year": 2018,
+  "format": "APS-C",
+  "type": "无反相机",
+  "megapixels": 24.1,
+  "width": 116.3,
+  "height": 88.1,
+  "depth": 58.7,
+  "description": "Canon EOS M50，APS-C可换镜头数码无反相机。",
+  "sourceUrl": "https://global.canon/zh/c-museum/product/dslr874.html",
+  "verification": "verified",
+  "digital": true,
+  "specGroups": [
+    {
+      "id": "m50-1",
+      "title": "传感器",
+      "rows": [
+        {
+          "label": "传感器尺寸",
+          "value": "约22.3×14.9 mm",
+          "sourceUrl": "https://global.canon/ja/c-museum/wp-content/uploads/2019/03/dslr874_zh.pdf"
+        },
+        {
+          "label": "有效像素",
+          "value": "约2410万像素",
+          "sourceUrl": "https://global.canon/ja/c-museum/wp-content/uploads/2019/03/dslr874_zh.pdf",
+          "condition": "图像处理可能降低像素数。"
+        },
+        {
+          "label": "总像素",
+          "value": "约2580万像素",
+          "sourceUrl": "https://global.canon/ja/c-museum/wp-content/uploads/2019/03/dslr874_zh.pdf"
+        },
+        {
+          "label": "画幅比例",
+          "value": "3:2",
+          "sourceUrl": "https://global.canon/ja/c-museum/wp-content/uploads/2019/03/dslr874_zh.pdf"
+        },
+        {
+          "label": "除尘",
+          "value": "支持自动／手动除尘",
+          "sourceUrl": "https://global.canon/ja/c-museum/wp-content/uploads/2019/03/dslr874_zh.pdf"
+        }
+      ]
+    },
+    {
+      "id": "m50-2",
+      "title": "自动对焦",
+      "rows": [
+        {
+          "label": "对焦方式",
+          "value": "面部＋追踪、区域、单点自动对焦",
+          "sourceUrl": "https://global.canon/ja/c-museum/wp-content/uploads/2019/03/dslr874_zh.pdf"
+        },
+        {
+          "label": "最大对焦点数",
+          "value": "143／99点",
+          "sourceUrl": "https://global.canon/ja/c-museum/wp-content/uploads/2019/03/dslr874_zh.pdf",
+          "condition": "根据所用镜头自动切换。"
+        },
+        {
+          "label": "区域对焦框",
+          "value": "最多25框",
+          "sourceUrl": "https://global.canon/ja/c-museum/wp-content/uploads/2019/03/dslr874_zh.pdf"
+        },
+        {
+          "label": "对焦亮度范围",
+          "value": "EV -2～18",
+          "sourceUrl": "https://global.canon/ja/c-museum/wp-content/uploads/2019/03/dslr874_zh.pdf",
+          "condition": "23℃、ISO 100、EF-M22mm F2 STM镜头。"
+        },
+        {
+          "label": "对焦操作",
+          "value": "单次自动对焦、伺服自动对焦",
+          "sourceUrl": "https://global.canon/ja/c-museum/wp-content/uploads/2019/03/dslr874_zh.pdf"
+        },
+        {
+          "label": "手动对焦辅助",
+          "value": "支持峰值及镜头电子手动对焦",
+          "sourceUrl": "https://global.canon/ja/c-museum/wp-content/uploads/2019/03/dslr874_zh.pdf"
+        },
+        {
+          "label": "眼睛检测",
+          "value": "支持",
+          "sourceUrl": "https://global.canon/ja/c-museum/wp-content/uploads/2019/03/dslr874_zh.pdf",
+          "condition": "固定为单次自动对焦。"
+        },
+        {
+          "label": "触控拖拽自动对焦",
+          "value": "支持",
+          "sourceUrl": "https://global.canon/ja/c-museum/wp-content/uploads/2019/03/dslr874_zh.pdf"
+        },
+        {
+          "label": "对焦辅助灯",
+          "value": "内置LED",
+          "sourceUrl": "https://global.canon/ja/c-museum/wp-content/uploads/2019/03/dslr874_zh.pdf"
+        }
+      ]
+    },
+    {
+      "id": "m50-3",
+      "title": "曝光与白平衡",
+      "rows": [
+        {
+          "label": "测光模式",
+          "value": "评价、局部、点测光、中央重点平均测光",
+          "sourceUrl": "https://global.canon/ja/c-museum/wp-content/uploads/2019/03/dslr874_zh.pdf"
+        },
+        {
+          "label": "测光亮度范围",
+          "value": "EV 0～20",
+          "sourceUrl": "https://global.canon/ja/c-museum/wp-content/uploads/2019/03/dslr874_zh.pdf",
+          "condition": "23℃、ISO 100。"
+        },
+        {
+          "label": "曝光模式",
+          "value": "程序自动曝光、快门优先、光圈优先、手动",
+          "sourceUrl": "https://global.canon/ja/c-museum/wp-content/uploads/2019/03/dslr874_zh.pdf"
+        },
+        {
+          "label": "曝光补偿",
+          "value": "±3级，1/3级步进",
+          "sourceUrl": "https://global.canon/ja/c-museum/wp-content/uploads/2019/03/dslr874_zh.pdf"
+        },
+        {
+          "label": "自动包围曝光",
+          "value": "±2级，1/3级步进，可与手动曝光补偿组合",
+          "sourceUrl": "https://global.canon/ja/c-museum/wp-content/uploads/2019/03/dslr874_zh.pdf"
+        },
+        {
+          "label": "静态图像ISO",
+          "value": "ISO 100～25600，扩展至51200",
+          "sourceUrl": "https://global.canon/ja/c-museum/wp-content/uploads/2019/03/dslr874_zh.pdf",
+          "condition": "P模式；自动模式范围为ISO 100～6400。"
+        },
+        {
+          "label": "白平衡",
+          "value": "自动（氛围／白色优先）、日光、阴影、阴天、钨丝灯、白色荧光灯、闪光灯、自定义、色温",
+          "sourceUrl": "https://global.canon/ja/c-museum/wp-content/uploads/2019/03/dslr874_zh.pdf"
+        },
+        {
+          "label": "白平衡校正",
+          "value": "支持",
+          "sourceUrl": "https://global.canon/ja/c-museum/wp-content/uploads/2019/03/dslr874_zh.pdf"
+        }
+      ]
+    },
+    {
+      "id": "m50-4",
+      "title": "快门与闪光",
+      "rows": [
+        {
+          "label": "快门类型",
+          "value": "电子控制焦平面快门，支持触摸快门",
+          "sourceUrl": "https://global.canon/ja/c-museum/wp-content/uploads/2019/03/dslr874_zh.pdf"
+        },
+        {
+          "label": "快门速度",
+          "value": "30～1/4000秒",
+          "sourceUrl": "https://global.canon/ja/c-museum/wp-content/uploads/2019/03/dslr874_zh.pdf"
+        },
+        {
+          "label": "B门",
+          "value": "支持",
+          "sourceUrl": "https://global.canon/ja/c-museum/wp-content/uploads/2019/03/dslr874_zh.pdf",
+          "condition": "仅M模式。"
+        },
+        {
+          "label": "闪光同步",
+          "value": "最高1/200秒",
+          "sourceUrl": "https://global.canon/ja/c-museum/wp-content/uploads/2019/03/dslr874_zh.pdf"
+        },
+        {
+          "label": "内置闪光灯",
+          "value": "手动弹出式，闪光指数约5（ISO 100／m）",
+          "sourceUrl": "https://global.canon/ja/c-museum/wp-content/uploads/2019/03/dslr874_zh.pdf"
+        },
+        {
+          "label": "闪光测光",
+          "value": "E-TTL II，支持减轻红眼",
+          "sourceUrl": "https://global.canon/ja/c-museum/wp-content/uploads/2019/03/dslr874_zh.pdf"
+        }
+      ]
+    },
+    {
+      "id": "m50-5",
+      "title": "取景器与显示屏",
+      "rows": [
+        {
+          "label": "电子取景器",
+          "value": "0.39英寸，约236万点",
+          "sourceUrl": "https://global.canon/ja/c-museum/wp-content/uploads/2019/03/dslr874_zh.pdf"
+        },
+        {
+          "label": "液晶显示屏",
+          "value": "3.0英寸TFT彩色液晶屏，约104万点",
+          "sourceUrl": "https://global.canon/ja/c-museum/wp-content/uploads/2019/03/dslr874_zh.pdf"
+        },
+        {
+          "label": "景深预览",
+          "value": "支持",
+          "sourceUrl": "https://global.canon/ja/c-museum/wp-content/uploads/2019/03/dslr874_zh.pdf"
+        }
+      ]
+    },
+    {
+      "id": "m50-6",
+      "title": "连拍",
+      "rows": [
+        {
+          "label": "驱动模式",
+          "value": "单张、高速连续、低速连续",
+          "sourceUrl": "https://global.canon/ja/c-museum/wp-content/uploads/2019/03/dslr874_zh.pdf"
+        },
+        {
+          "label": "高速连拍",
+          "value": "单次自动对焦最高约10.0张／秒；伺服自动对焦最高约7.4张／秒",
+          "sourceUrl": "https://global.canon/ja/c-museum/wp-content/uploads/2019/03/dslr874_zh.pdf",
+          "condition": "速度取决于所选对焦操作；所列为佳能测试标准下最高值。"
+        },
+        {
+          "label": "低速连拍",
+          "value": "单次／伺服自动对焦最高约4.0张／秒",
+          "sourceUrl": "https://global.canon/ja/c-museum/wp-content/uploads/2019/03/dslr874_zh.pdf"
+        }
+      ]
+    },
+    {
+      "id": "m50-7",
+      "title": "记录与视频",
+      "rows": [
+        {
+          "label": "静态图像格式",
+          "value": "JPEG、RAW（CR3，佳能14位RAW）",
+          "sourceUrl": "https://global.canon/ja/c-museum/wp-content/uploads/2019/03/dslr874_zh.pdf",
+          "condition": "连续拍摄的RAW图像经12位A/D转换。"
+        },
+        {
+          "label": "视频容器",
+          "value": "MP4",
+          "sourceUrl": "https://global.canon/ja/c-museum/wp-content/uploads/2019/03/dslr874_zh.pdf"
+        },
+        {
+          "label": "视频编码",
+          "value": "MPEG-4 AVC/H.264，可变平均比特率",
+          "sourceUrl": "https://global.canon/ja/c-museum/wp-content/uploads/2019/03/dslr874_zh.pdf"
+        },
+        {
+          "label": "视频分辨率与帧率",
+          "value": "4K 3840×2160：23.98／25 fps；全高清1920×1080：59.94／50／29.97／25／23.976 fps；高清1280×720：119.9／100／59.94／50 fps",
+          "sourceUrl": "https://www.canon-europe.com/cameras/eos-m50/specifications/",
+          "condition": "4K短片伺服自动对焦使用反差检测；单段时长限制见对应视频上限行。"
+        },
+        {
+          "label": "音频编码",
+          "value": "MPEG-4 AAC-LC立体声",
+          "sourceUrl": "https://global.canon/ja/c-museum/wp-content/uploads/2019/03/dslr874_zh.pdf"
+        },
+        {
+          "label": "内置麦克风",
+          "value": "立体声；支持录音电平调节、风声抑制及衰减器",
+          "sourceUrl": "https://global.canon/ja/c-museum/wp-content/uploads/2019/03/dslr874_zh.pdf"
+        },
+        {
+          "label": "单段视频上限",
+          "value": "通常约29分59秒",
+          "sourceUrl": "https://global.canon/ja/c-museum/wp-content/uploads/2019/03/dslr874_zh.pdf",
+          "condition": "高帧频短片约7分29秒；存储卡先满时提前结束。"
+        },
+        {
+          "label": "存储卡",
+          "value": "SD／SDHC／SDXC",
+          "sourceUrl": "https://global.canon/ja/c-museum/wp-content/uploads/2019/03/dslr874_zh.pdf"
+        },
+        {
+          "label": "视频截帧",
+          "value": "支持",
+          "sourceUrl": "https://global.canon/ja/c-museum/wp-content/uploads/2019/03/dslr874_zh.pdf",
+          "condition": "仅4K短片。"
+        }
+      ]
+    },
+    {
+      "id": "m50-8",
+      "title": "接口",
+      "rows": [
+        {
+          "label": "USB接口",
+          "value": "Micro USB，支持高速USB",
+          "sourceUrl": "https://global.canon/ja/c-museum/wp-content/uploads/2019/03/dslr874_zh.pdf"
+        },
+        {
+          "label": "HDMI接口",
+          "value": "Type D",
+          "sourceUrl": "https://global.canon/ja/c-museum/wp-content/uploads/2019/03/dslr874_zh.pdf"
+        },
+        {
+          "label": "蓝牙",
+          "value": "Bluetooth 4.1，低功耗技术",
+          "sourceUrl": "https://global.canon/ja/c-museum/wp-content/uploads/2019/03/dslr874_zh.pdf"
+        },
+        {
+          "label": "无线网络",
+          "value": "IEEE 802.11b/g/n",
+          "sourceUrl": "https://global.canon/ja/c-museum/wp-content/uploads/2019/03/dslr874_zh.pdf"
+        },
+        {
+          "label": "NFC",
+          "value": "NFC Forum Type 3／4 Tag",
+          "sourceUrl": "https://global.canon/ja/c-museum/wp-content/uploads/2019/03/dslr874_zh.pdf"
+        }
+      ]
+    },
+    {
+      "id": "m50-9",
+      "title": "电源与机身",
+      "rows": [
+        {
+          "label": "电池",
+          "value": "LP-E12",
+          "sourceUrl": "https://global.canon/ja/c-museum/wp-content/uploads/2019/03/dslr874_zh.pdf"
+        },
+        {
+          "label": "静态照片续航",
+          "value": "约235张；启用节电约290张",
+          "sourceUrl": "https://global.canon/ja/c-museum/wp-content/uploads/2019/03/dslr874_zh.pdf",
+          "condition": "CIPA标准，23℃；显示屏或电子取景器开启。"
+        },
+        {
+          "label": "尺寸",
+          "value": "约116.3×88.1×58.7 mm",
+          "sourceUrl": "https://global.canon/ja/c-museum/wp-content/uploads/2019/03/dslr874_zh.pdf",
+          "condition": "CIPA准则。"
+        },
+        {
+          "label": "机身重量",
+          "value": "黑色约351 g；白色约354 g",
+          "sourceUrl": "https://global.canon/ja/c-museum/wp-content/uploads/2019/03/dslr874_zh.pdf",
+          "condition": "仅机身；含电池及存储卡分别约387 g／390 g。"
+        },
+        {
+          "label": "工作温度",
+          "value": "0～40℃",
+          "sourceUrl": "https://global.canon/ja/c-museum/wp-content/uploads/2019/03/dslr874_zh.pdf"
+        },
+        {
+          "label": "工作湿度",
+          "value": "85%或更低",
+          "sourceUrl": "https://global.canon/ja/c-museum/wp-content/uploads/2019/03/dslr874_zh.pdf"
+        }
+      ]
+    }
+  ]
+}

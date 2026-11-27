@@ -1,0 +1,2586 @@
+[
+  {
+    "id": "canon-r50-v",
+    "name": "Canon EOS R50 V",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr915.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-powershot-v1",
+    "name": "Canon PowerShot V1",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc914.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-r1",
+    "name": "Canon EOS R1",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr913.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-r5-mark-ii",
+    "name": "Canon EOS R5 Mark II",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr910.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-powershot-v10",
+    "name": "Canon PowerShot V10",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc909.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-r100",
+    "name": "Canon EOS R100",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr908.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-r8",
+    "name": "Canon EOS R8",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr907.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-r50",
+    "name": "Canon EOS R50",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr906.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-r6-mark-ii",
+    "name": "Canon EOS R6 Mark II",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr905.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-r10",
+    "name": "Canon EOS R10",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr902.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-r7",
+    "name": "Canon EOS R7",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr901.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-r3",
+    "name": "Canon EOS R3",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr899.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-m50-mark-ii",
+    "name": "Canon EOS M50 Mark II",
+    "aliases": [
+      "Canon EOS Kiss M2"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr897.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-r6",
+    "name": "Canon EOS R6",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr895.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-r5",
+    "name": "Canon EOS R5",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr894.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-850d",
+    "name": "Canon EOS 850D",
+    "aliases": [
+      "Canon EOS Rebel T8i",
+      "Canon EOS Kiss X10i",
+      "Canon EOS REBEL T8i"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr892.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-1d-x-mark-iii",
+    "name": "Canon EOS-1D X Mark III",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr891.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-ra",
+    "name": "Canon EOS Ra",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr890.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-m200",
+    "name": "Canon EOS M200",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr888.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-90d",
+    "name": "Canon EOS 90D",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr887.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-m6-mark-ii",
+    "name": "Canon EOS M6 Mark II",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr886.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-powershot-g5-x-mark-ii",
+    "name": "Canon PowerShot G5 X Mark II",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc885.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-g7-x-mark-iii",
+    "name": "Canon PowerShot G7 X Mark III",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc884.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-250d",
+    "name": "Canon EOS 250D",
+    "aliases": [
+      "Canon EOS REBEL SL3",
+      "Canon EOS Kiss X10",
+      "Canon EOS 200D II"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr883.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-rp",
+    "name": "Canon EOS RP",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr880.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-powershot-sx70-hs",
+    "name": "Canon PowerShot SX70 HS",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc879.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-r",
+    "name": "Canon EOS R",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr877.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-powershot-sx740-hs",
+    "name": "Canon PowerShot SX740 HS",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc876.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-m50",
+    "name": "Canon EOS M50",
+    "aliases": [
+      "Canon EOS Kiss M"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr874.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-2000d",
+    "name": "Canon EOS 2000D",
+    "aliases": [
+      "Canon EOS Rebel T7",
+      "Canon EOS Kiss X90",
+      "Canon EOS 1500D"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr873.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-powershot-g1-x-mark-iii",
+    "name": "Canon PowerShot G1 X Mark III",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc872.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-m100",
+    "name": "Canon EOS M100",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr867.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-6d-mark-ii",
+    "name": "Canon EOS 6D Mark II",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr866.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-200d",
+    "name": "Canon EOS 200D",
+    "aliases": [
+      "Canon EOS Rebel SL2",
+      "Canon EOS Kiss X9"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr865.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-powershot-sx730-hs",
+    "name": "Canon PowerShot SX730 HS",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc863.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-800d",
+    "name": "Canon EOS 800D",
+    "aliases": [
+      "Canon EOS Rebel T7i",
+      "Canon EOS Kiss X9i"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr853.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-77d",
+    "name": "Canon EOS 77D",
+    "aliases": [
+      "Canon EOS 9000D"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr852.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-m6",
+    "name": "Canon EOS M6",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr855.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-powershot-elph-185",
+    "name": "Canon PowerShot ELPH 185",
+    "aliases": [
+      "Canon IXY 200",
+      "Canon IXUS 185"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc859.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-elph-200-is",
+    "name": "Canon PowerShot ELPH 200 IS",
+    "aliases": [
+      "Canon IXY 210",
+      "Canon IXUS 190"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc858.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-sx430-is",
+    "name": "Canon PowerShot SX430 IS",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc857.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-g9-x-mark-ii",
+    "name": "Canon PowerShot G9 X Mark II",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc856.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-m5",
+    "name": "Canon EOS M5",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr854.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-5d-mark-iv",
+    "name": "Canon EOS 5D Mark IV",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr849.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-powershot-elph-360-hs",
+    "name": "Canon PowerShot ELPH 360 HS",
+    "aliases": [
+      "Canon IXY 650",
+      "Canon IXUS 285 HS"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc851.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-sx620-hs",
+    "name": "Canon PowerShot SX620 HS",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc850.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-1300d",
+    "name": "Canon EOS 1300D",
+    "aliases": [
+      "Canon EOS Rebel T6",
+      "Canon EOS Kiss X80"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr848.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-powershot-g7-x-mark-ii",
+    "name": "Canon PowerShot G7 X Mark II",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc847.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-1d-x-mark-ii",
+    "name": "Canon EOS-1D X Mark II",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr846.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-powershot-sx720-hs",
+    "name": "Canon PowerShot SX720 HS",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc845.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-80d",
+    "name": "Canon EOS 80D",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr844.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-powershot-sx420-is",
+    "name": "Canon PowerShot SX420 IS",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc841.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-elph-180",
+    "name": "Canon PowerShot ELPH 180",
+    "aliases": [
+      "Canon IXY 180",
+      "Canon IXUS 175"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc840.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-elph-190-is",
+    "name": "Canon PowerShot ELPH 190 IS",
+    "aliases": [
+      "Canon IXY 190",
+      "Canon IXUS 180"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc839.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-g9-x",
+    "name": "Canon PowerShot G9 X",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc837.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-g5-x",
+    "name": "Canon PowerShot G5 X",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc836.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-m10",
+    "name": "Canon EOS M10",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr835.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-ixus-165",
+    "name": "Canon IXUS 165",
+    "aliases": [
+      "Canon IXY 160"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc832.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-g3-x",
+    "name": "Canon PowerShot G3 X",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc831.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-5ds",
+    "name": "Canon EOS 5DS",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr828.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-5ds-r",
+    "name": "Canon EOS 5DS R",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr828.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-powershot-elph-350-hs",
+    "name": "Canon PowerShot ELPH 350 HS",
+    "aliases": [
+      "Canon IXY 640",
+      "Canon IXUS 275 HS"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc830.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-elph-170-is",
+    "name": "Canon PowerShot ELPH 170 IS",
+    "aliases": [
+      "Canon IXY 170",
+      "Canon IXUS 170"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc829.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-760d",
+    "name": "Canon EOS 760D",
+    "aliases": [
+      "Canon EOS Rebel T6s",
+      "Canon EOS 8000D"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr827.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-750d",
+    "name": "Canon EOS 750D",
+    "aliases": [
+      "Canon EOS Rebel T6i",
+      "Canon EOS Kiss X8i"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr826.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-m3",
+    "name": "Canon EOS M3",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr820.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-powershot-sx410-is",
+    "name": "Canon PowerShot SX410 IS",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc664.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-sx530-hs",
+    "name": "Canon PowerShot SX530 HS",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc663.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-sx610-hs",
+    "name": "Canon PowerShot SX610 HS",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc662.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-sx710-hs",
+    "name": "Canon PowerShot SX710 HS",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc661.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-n2",
+    "name": "Canon PowerShot N2",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc660.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-elph-160",
+    "name": "Canon PowerShot ELPH 160",
+    "aliases": [
+      "Canon IXY 150",
+      "Canon IXUS 160"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc659.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-7d-mark-ii",
+    "name": "Canon EOS 7D Mark II",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr819.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-powershot-sx60-hs",
+    "name": "Canon PowerShot SX60 HS",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc658.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-g7-x",
+    "name": "Canon PowerShot G7 X",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc657.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-sx400-is",
+    "name": "Canon PowerShot SX400 IS",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc656.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-elph-140-is",
+    "name": "Canon PowerShot ELPH 140 IS",
+    "aliases": [
+      "Canon IXY 130",
+      "Canon IXUS 150"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc655.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-n100",
+    "name": "Canon PowerShot N100",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc654.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-1200d",
+    "name": "Canon EOS 1200D",
+    "aliases": [
+      "Canon EOS Rebel T5",
+      "Canon EOS Kiss X70",
+      "Canon EOS Hi"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr818.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-powershot-g1-x-mark-ii",
+    "name": "Canon PowerShot G1 X Mark II",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc653.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-d30",
+    "name": "Canon PowerShot D30",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc652.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-elph-135",
+    "name": "Canon PowerShot ELPH 135",
+    "aliases": [
+      "Canon IXY 120",
+      "Canon IXUS 145"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc651.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-elph-150-is",
+    "name": "Canon PowerShot ELPH 150 IS",
+    "aliases": [
+      "Canon IXY 140",
+      "Canon IXUS 155"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc650.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-elph-340-hs",
+    "name": "Canon PowerShot ELPH 340 HS",
+    "aliases": [
+      "Canon IXY 630",
+      "Canon IXUS 265 HS"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc649.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-sx600-hs",
+    "name": "Canon PowerShot SX600 HS",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc648.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-sx700-hs",
+    "name": "Canon PowerShot SX700 HS",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc647.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-m2",
+    "name": "Canon EOS M2",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr817.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-powershot-s200",
+    "name": "Canon PowerShot S200",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc646.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-s120",
+    "name": "Canon PowerShot S120",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc645.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-g16",
+    "name": "Canon PowerShot G16",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc644.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-70d",
+    "name": "Canon EOS 70D",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr816.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-powershot-a3500-is",
+    "name": "Canon PowerShot A3500 IS",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc643.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-elph-120-is",
+    "name": "Canon PowerShot ELPH 120 IS",
+    "aliases": [
+      "Canon IXY 100F",
+      "Canon IXUS 135"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc642.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-ixy-620f",
+    "name": "Canon IXY 620F",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc641.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-sx170-is",
+    "name": "Canon PowerShot SX170 IS",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc640.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-sx510-hs",
+    "name": "Canon PowerShot SX510 HS",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc639.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-100d",
+    "name": "Canon EOS 100D",
+    "aliases": [
+      "Canon EOS Rebel SL1",
+      "Canon EOS Kiss X7"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr815.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-700d",
+    "name": "Canon EOS 700D",
+    "aliases": [
+      "Canon EOS Rebel T5i",
+      "Canon EOS Kiss X7i"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr814.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-powershot-sx280-hs",
+    "name": "Canon PowerShot SX280 HS",
+    "aliases": [
+      "Canon PowerShot SX270 HS"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc638.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-n",
+    "name": "Canon PowerShot N",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc637.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-elph-115-is",
+    "name": "Canon PowerShot ELPH 115 IS",
+    "aliases": [
+      "Canon IXY 90F",
+      "Canon IXUS 132"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc636.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-a1400",
+    "name": "Canon PowerShot A1400",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc635.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-a2600",
+    "name": "Canon PowerShot A2600",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc634.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-elph-130-is",
+    "name": "Canon PowerShot ELPH 130 IS",
+    "aliases": [
+      "Canon IXY 110F",
+      "Canon IXUS 140"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc633.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-elph-330-hs",
+    "name": "Canon PowerShot ELPH 330 HS",
+    "aliases": [
+      "Canon IXY 610F",
+      "Canon IXUS 255 HS"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc632.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-6d",
+    "name": "Canon EOS 6D",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr813.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-powershot-s110",
+    "name": "Canon PowerShot S110",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc631.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-g15",
+    "name": "Canon PowerShot G15",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc630.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-m",
+    "name": "Canon EOS M",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr812.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-powershot-sx160-is",
+    "name": "Canon PowerShot SX160 IS",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc629.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-sx500-is",
+    "name": "Canon PowerShot SX500 IS",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc628.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-sx50-hs",
+    "name": "Canon PowerShot SX50 HS",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc627.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-ixus-245hs",
+    "name": "Canon IXUS 245HS",
+    "aliases": [
+      "Canon IXY 430F"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc625.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-650d",
+    "name": "Canon EOS 650D",
+    "aliases": [
+      "Canon EOS Rebel T4i",
+      "Canon EOS Kiss X6i"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr811.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-powershot-d20",
+    "name": "Canon PowerShot D20",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc623.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-60da",
+    "name": "Canon EOS 60Da",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr810.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-powershot-a1300",
+    "name": "Canon PowerShot A1300",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc622.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-a810",
+    "name": "Canon PowerShot A810",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc621.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-1d-x",
+    "name": "Canon EOS-1D X",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr809.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-5d-mark-iii",
+    "name": "Canon EOS 5D Mark III",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr808.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-powershot-sx240-hs",
+    "name": "Canon PowerShot SX240 HS",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc620.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-elph-110-hs",
+    "name": "Canon PowerShot ELPH 110 HS",
+    "aliases": [
+      "Canon IXY 220F",
+      "Canon IXUS 125 HS"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc619.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-elph-520-hs",
+    "name": "Canon PowerShot ELPH 520 HS",
+    "aliases": [
+      "Canon IXY 3",
+      "Canon IXUS 500 HS"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc618.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-elph-530-hs",
+    "name": "Canon PowerShot ELPH 530 HS",
+    "aliases": [
+      "Canon IXY 1",
+      "Canon IXUS 510 HS"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc617.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-elph-320-hs",
+    "name": "Canon PowerShot ELPH 320 HS",
+    "aliases": [
+      "Canon IXY 420F",
+      "Canon IXUS 240 HS"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc616.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-a2400-is",
+    "name": "Canon PowerShot A2400 IS",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc626.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-a2300",
+    "name": "Canon PowerShot A2300",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc615.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-a3400-is",
+    "name": "Canon PowerShot A3400 IS",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc614.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-sx260-hs",
+    "name": "Canon PowerShot SX260 HS",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc613.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-g1-x",
+    "name": "Canon PowerShot G1 X",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc612.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-a4000-is",
+    "name": "Canon PowerShot A4000 IS",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc624.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-s100",
+    "name": "Canon PowerShot S100",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc611.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-ixy-600f-samantha-thavasa-petit-choice",
+    "name": "Canon IXY 600F Samantha Thavasa Petit Choice",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc610.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-elph-510-hs",
+    "name": "Canon PowerShot ELPH 510 HS",
+    "aliases": [
+      "Canon IXY 51S",
+      "Canon IXUS 1100 HS"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc609.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-elph-310-hs",
+    "name": "Canon PowerShot ELPH 310 HS",
+    "aliases": [
+      "Canon IXY 600F",
+      "Canon IXUS 230 HS"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc608.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-sx150-is",
+    "name": "Canon PowerShot SX150 IS",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc607.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-sx40-hs",
+    "name": "Canon PowerShot SX40 HS",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc606.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-ixy-32s",
+    "name": "Canon IXY 32S",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc605.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-a3300-is",
+    "name": "Canon PowerShot A3300 IS",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc604.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-1100d",
+    "name": "Canon EOS 1100D",
+    "aliases": [
+      "Canon EOS Rebel T3",
+      "Canon EOS Kiss X50"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr807.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-600d",
+    "name": "Canon EOS 600D",
+    "aliases": [
+      "Canon EOS Rebel T3i",
+      "Canon EOS Kiss X5"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr806.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-powershot-elph-500-hs",
+    "name": "Canon PowerShot ELPH 500 HS",
+    "aliases": [
+      "Canon IXY 31S",
+      "Canon IXUS 310 HS"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc603.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-a1200",
+    "name": "Canon PowerShot A1200",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc602.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-sx230-hs",
+    "name": "Canon PowerShot SX230 HS",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc601.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-elph-100-hs",
+    "name": "Canon PowerShot ELPH 100 HS",
+    "aliases": [
+      "Canon IXY 210F",
+      "Canon IXUS 115 HS"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc600.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-elph-300-hs",
+    "name": "Canon PowerShot ELPH 300 HS",
+    "aliases": [
+      "Canon IXY 410F",
+      "Canon IXUS 220 HS"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc599.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-a2200",
+    "name": "Canon PowerShot A2200",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc598.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-a3200-is",
+    "name": "Canon PowerShot A3200 IS",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc597.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-g12",
+    "name": "Canon PowerShot G12",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc596.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-60d",
+    "name": "Canon EOS 60D",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr805.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-powershot-sd4500-is-digital-elph",
+    "name": "Canon PowerShot SD4500 IS DIGITAL ELPH",
+    "aliases": [
+      "Canon IXY 50S",
+      "Canon IXUS 1000 HS"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc595.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-sx30-is",
+    "name": "Canon PowerShot SX30 IS",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc594.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-sx130-is",
+    "name": "Canon PowerShot SX130 IS",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc593.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-s95",
+    "name": "Canon PowerShot S95",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc592.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-sd4000-is-digital-elph",
+    "name": "Canon PowerShot SD4000 IS DIGITAL ELPH",
+    "aliases": [
+      "Canon IXY 30S",
+      "Canon IXUS 300 HS"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc591.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-sx210-is",
+    "name": "Canon PowerShot SX210 IS",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc590.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-550d",
+    "name": "Canon EOS 550D",
+    "aliases": [
+      "Canon EOS Rebel T2i",
+      "Canon EOS Kiss X4"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr804.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-powershot-sd1300-is-digital-elph",
+    "name": "Canon PowerShot SD1300 IS DIGITAL ELPH",
+    "aliases": [
+      "Canon IXY 200F",
+      "Canon IXUS 105"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc589.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-sd1400-is-digital-elph",
+    "name": "Canon PowerShot SD1400 IS DIGITAL ELPH",
+    "aliases": [
+      "Canon IXY 400F",
+      "Canon IXUS 130"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc588.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-a490",
+    "name": "Canon PowerShot A490",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc585.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-sd3500-is-digital-elph",
+    "name": "Canon PowerShot SD3500 IS DIGITAL ELPH",
+    "aliases": [
+      "Canon IXY 10S",
+      "Canon IXUS 210"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc587.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-a495",
+    "name": "Canon PowerShot A495",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc586.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-a3000-is",
+    "name": "Canon PowerShot A3000 IS",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc583.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-a3100-is",
+    "name": "Canon PowerShot A3100 IS",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc584.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-1d-mark-iv",
+    "name": "Canon EOS-1D Mark IV",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr803.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-7d",
+    "name": "Canon EOS 7D",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr802.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-powershot-s90",
+    "name": "Canon PowerShot S90",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc582.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-g11",
+    "name": "Canon PowerShot G11",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc581.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-sd980-is-digital-elph",
+    "name": "Canon PowerShot SD980 IS DIGITAL ELPH",
+    "aliases": [
+      "Canon IXY DIGITAL 930 IS",
+      "Canon Digital IXUS 200 IS"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc580.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-sx120-is",
+    "name": "Canon PowerShot SX120 IS",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc579.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-sx20-is",
+    "name": "Canon PowerShot SX20 IS",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc578.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-sd940-is-digital-elph",
+    "name": "Canon PowerShot SD940 IS DIGITAL ELPH",
+    "aliases": [
+      "Canon IXY DIGITAL 220 IS",
+      "Canon Digital IXUS 120 IS"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc577.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-d10",
+    "name": "Canon PowerShot D10",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc576.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-500d",
+    "name": "Canon EOS 500D",
+    "aliases": [
+      "Canon EOS Rebel T1i",
+      "Canon EOS Kiss X3"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr801.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-powershot-sx200-is",
+    "name": "Canon PowerShot SX200 IS",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc575.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-sd970-is-digital-elph",
+    "name": "Canon PowerShot SD970 IS DIGITAL ELPH",
+    "aliases": [
+      "Canon IXY DIGITAL 830 IS",
+      "Canon Digital IXUS 990 IS"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc574.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-a2100-is",
+    "name": "Canon PowerShot A2100 IS",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc573.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-a480",
+    "name": "Canon PowerShot A480",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc572.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-a1100-is",
+    "name": "Canon PowerShot A1100 IS",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc571.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-sd1200-is-digital-elph",
+    "name": "Canon PowerShot SD1200 IS DIGITAL ELPH",
+    "aliases": [
+      "Canon IXY DIGITAL 110 IS",
+      "Canon Digital IXUS 95 IS"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc570.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-sd780-is-digital-elph",
+    "name": "Canon PowerShot SD780 IS DIGITAL ELPH",
+    "aliases": [
+      "Canon IXY DIGITAL 210 IS",
+      "Canon Digital IXUS 100 IS"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc569.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-sd960-is-digital-elph",
+    "name": "Canon PowerShot SD960 IS DIGITAL ELPH",
+    "aliases": [
+      "Canon IXY DIGITAL 510 IS",
+      "Canon Digital IXUS 110 IS"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc568.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-sx1-is",
+    "name": "Canon PowerShot SX1 IS",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc567.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-5d-mark-ii",
+    "name": "Canon EOS 5D Mark II",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr800.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-powershot-sx10-is",
+    "name": "Canon PowerShot SX10 IS",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc566.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-g10",
+    "name": "Canon PowerShot G10",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc565.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-50d",
+    "name": "Canon EOS 50D",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr799.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-powershot-sd880-is-digital-elph",
+    "name": "Canon PowerShot SD880 IS DIGITAL ELPH",
+    "aliases": [
+      "Canon IXY DIGITAL 920 IS",
+      "Canon Digital IXUS 870 IS"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc564.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-sd990-is-digital-elph",
+    "name": "Canon PowerShot SD990 IS DIGITAL ELPH",
+    "aliases": [
+      "Canon IXY DIGITAL 3000 IS",
+      "Canon Digital IXUS 980 IS"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc563.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-e1",
+    "name": "Canon PowerShot E1",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc562.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-a2000-is",
+    "name": "Canon PowerShot A2000 IS",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc561.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-a1000-is",
+    "name": "Canon PowerShot A1000 IS",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc560.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-sx110-is",
+    "name": "Canon PowerShot SX110 IS",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc559.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-1000d",
+    "name": "Canon EOS 1000D",
+    "aliases": [
+      "Canon EOS Digital Rebel XS",
+      "Canon EOS Kiss F"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr798.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-powershot-sd790-is-digital-elph",
+    "name": "Canon PowerShot SD790 IS DIGITAL ELPH",
+    "aliases": [
+      "Canon IXY DIGITAL 95 IS",
+      "Canon Digital IXUS 90 IS"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc558.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-sd770-is-digital-elph",
+    "name": "Canon PowerShot SD770 IS DIGITAL ELPH",
+    "aliases": [
+      "Canon IXY DIGITAL 25 IS",
+      "Canon Digital IXUS 85 IS"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc557.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-sd890-is-digital-elph",
+    "name": "Canon PowerShot SD890 IS DIGITAL ELPH",
+    "aliases": [
+      "Canon IXY DIGITAL 820 IS",
+      "Canon Digital IXUS 970 IS"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc556.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-450d",
+    "name": "Canon EOS 450D",
+    "aliases": [
+      "Canon EOS Digital Rebel XSi",
+      "Canon EOS Kiss X2"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr797.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-powershot-a470",
+    "name": "Canon PowerShot A470",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc555.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-sd1100-is-digital-elph",
+    "name": "Canon PowerShot SD1100 IS DIGITAL ELPH",
+    "aliases": [
+      "Canon IXY DIGITAL 20 IS",
+      "Canon Digital IXUS 80 IS"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc554.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-a580",
+    "name": "Canon PowerShot A580",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc553.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-a590-is",
+    "name": "Canon PowerShot A590 IS",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc552.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-1ds-mark-iii",
+    "name": "Canon EOS-1Ds Mark III",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr796.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-powershot-sx100-is",
+    "name": "Canon PowerShot SX100 IS",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc551.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-40d",
+    "name": "Canon EOS 40D",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr795.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-powershot-sd870-is-digital-elph",
+    "name": "Canon PowerShot SD870 IS DIGITAL ELPH",
+    "aliases": [
+      "Canon IXY DIGITAL 910 IS",
+      "Canon DIGITAL IXUS 860 IS"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc550.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-sd950-is-digital-elph",
+    "name": "Canon PowerShot SD950 IS DIGITAL ELPH",
+    "aliases": [
+      "Canon IXY DIGITAL 2000 IS",
+      "Canon DIGITAL IXUS 960 IS"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc549.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-g9",
+    "name": "Canon PowerShot G9",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc548.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-a720-is",
+    "name": "Canon PowerShot A720 IS",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc547.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-a650-is",
+    "name": "Canon PowerShot A650 IS",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc546.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-a560",
+    "name": "Canon PowerShot A560",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc545.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-s5-is",
+    "name": "Canon PowerShot S5 IS",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc544.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-sd850-is-digital-elph",
+    "name": "Canon PowerShot SD850 IS DIGITAL ELPH",
+    "aliases": [
+      "Canon IXY DIGITAL 810 IS",
+      "Canon Digital IXUS 950 IS"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc543.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-1d-mark-iii",
+    "name": "Canon EOS-1D Mark III",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr794.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-powershot-a570-is",
+    "name": "Canon PowerShot A570 IS",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc542.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-tx1",
+    "name": "Canon PowerShot TX1",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc541.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-sd750-digital-elph",
+    "name": "Canon PowerShot SD750 DIGITAL ELPH",
+    "aliases": [
+      "Canon IXY DIGITAL 90",
+      "Canon DIGITAL IXUS 75"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc540.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-sd1000-digital-elph",
+    "name": "Canon PowerShot SD1000 DIGITAL ELPH",
+    "aliases": [
+      "Canon IXY DIGITAL 10",
+      "Canon DIGITAL IXUS 70"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc539.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-a550",
+    "name": "Canon PowerShot A550",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc538.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-a460",
+    "name": "Canon PowerShot A460",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc537.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-a450",
+    "name": "Canon PowerShot A450",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc536.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-sd40-digital-elph",
+    "name": "Canon PowerShot SD40 DIGITAL ELPH",
+    "aliases": [
+      "Canon IXY DIGITAL L4",
+      "Canon Digital IXUS i7"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc535.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-sd800-is-digital-elph",
+    "name": "Canon PowerShot SD800 IS DIGITAL ELPH",
+    "aliases": [
+      "Canon IXY DIGITAL 900 IS",
+      "Canon Digital IXUS 850 IS"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc534.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-g7",
+    "name": "Canon PowerShot G7",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc533.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-sd900-digital-elph",
+    "name": "Canon PowerShot SD900 DIGITAL ELPH",
+    "aliases": [
+      "Canon IXY DIGITAL 1000",
+      "Canon Digital IXUS 900 Ti"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc532.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-400d",
+    "name": "Canon EOS 400D",
+    "aliases": [
+      "Canon EOS Digital Rebel XTi",
+      "Canon EOS Kiss Digital X"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr793.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-powershot-a710-is",
+    "name": "Canon PowerShot A710 IS",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc531.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-a640",
+    "name": "Canon PowerShot A640",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc530.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-a630",
+    "name": "Canon PowerShot A630",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc529.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-a700",
+    "name": "Canon PowerShot A700",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc528.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-sd700-is-digital-elph",
+    "name": "Canon PowerShot SD700 IS DIGITAL ELPH",
+    "aliases": [
+      "Canon IXY DIGITAL 800 IS",
+      "Canon DIGITAL IXUS 800 IS"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc527.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-sd630-digital-elph",
+    "name": "Canon PowerShot SD630 DIGITAL ELPH",
+    "aliases": [
+      "Canon IXY DIGITAL 80",
+      "Canon DIGITAL IXUS 65"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc526.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-s3-is",
+    "name": "Canon PowerShot S3 IS",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc525.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-30d",
+    "name": "Canon EOS 30D",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr792.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-powershot-a540",
+    "name": "Canon PowerShot A540",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc524.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-a530",
+    "name": "Canon PowerShot A530",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc523.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-a430",
+    "name": "Canon PowerShot A430",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc522.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-sd600-digital-elph",
+    "name": "Canon PowerShot SD600 DIGITAL ELPH",
+    "aliases": [
+      "Canon IXY DIGITAL 70",
+      "Canon DIGITAL IXUS 60"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc521.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-a420",
+    "name": "Canon PowerShot A420",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc520.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-sd430-digital-elph-wireless",
+    "name": "Canon PowerShot SD430 DIGITAL ELPH WIRELESS",
+    "aliases": [
+      "Canon IXY DIGITAL WIRELESS",
+      "Canon DIGITAL IXUS WIRELESS"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc519.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-a610",
+    "name": "Canon PowerShot A610",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc518.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-a620",
+    "name": "Canon PowerShot A620",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc517.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-s80",
+    "name": "Canon PowerShot S80",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc516.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-sd30-digital-elph",
+    "name": "Canon PowerShot SD30 DIGITAL ELPH",
+    "aliases": [
+      "Canon IXY DIGITAL L3",
+      "Canon DIGITAL IXUS i zoom"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc515.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-5d",
+    "name": "Canon EOS 5D",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr791.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-1d-mark-ii-n",
+    "name": "Canon EOS-1D Mark II N",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr790.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-powershot-a410",
+    "name": "Canon PowerShot A410",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc514.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-sd450-digital-elph",
+    "name": "Canon PowerShot SD450 DIGITAL ELPH",
+    "aliases": [
+      "Canon IXY DIGITAL 60",
+      "Canon DIGITAL IXUS 55"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc513.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-sd550-digital-elph",
+    "name": "Canon PowerShot SD550 DIGITAL ELPH",
+    "aliases": [
+      "Canon IXY DIGITAL 700",
+      "Canon DIGITAL IXUS 750"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc512.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-s2-is",
+    "name": "Canon PowerShot S2 IS",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc511.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-350d",
+    "name": "Canon EOS 350D",
+    "aliases": [
+      "Canon EOS Digital Rebel XT",
+      "Canon EOS Kiss Digital N"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr789.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-powershot-a510",
+    "name": "Canon PowerShot A510",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc510.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-sd500-digital-elph",
+    "name": "Canon PowerShot SD500 DIGITAL ELPH",
+    "aliases": [
+      "Canon IXY DIGITAL 600",
+      "Canon DIGITAL IXUS 700"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc509.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-a520",
+    "name": "Canon PowerShot A520",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc508.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-sd400-digital-elph",
+    "name": "Canon PowerShot SD400 DIGITAL ELPH",
+    "aliases": [
+      "Canon IXY DIGITAL 55",
+      "Canon DIGITAL IXUS 50"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc507.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-20da",
+    "name": "Canon EOS 20Da",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr788.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-1ds-mark-ii",
+    "name": "Canon EOS-1Ds Mark II",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr787.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-powershot-sd20-digital-elph",
+    "name": "Canon PowerShot SD20 DIGITAL ELPH",
+    "aliases": [
+      "Canon IXY DIGITAL L2",
+      "Canon DIGITAL IXUS i5"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc506.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-sd200-digital-elph",
+    "name": "Canon PowerShot SD200 DIGITAL ELPH",
+    "aliases": [
+      "Canon IXY DIGITAL 40",
+      "Canon DIGITAL IXUS 30"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc505.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-sd300-digital-elph",
+    "name": "Canon PowerShot SD300 DIGITAL ELPH",
+    "aliases": [
+      "Canon IXY DIGITAL 50",
+      "Canon DIGITAL IXUS 40"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc504.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-20d",
+    "name": "Canon EOS 20D",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr786.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-powershot-a400",
+    "name": "Canon PowerShot A400",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc503.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-a85",
+    "name": "Canon PowerShot A85",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc502.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-a95",
+    "name": "Canon PowerShot A95",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc501.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-s70",
+    "name": "Canon PowerShot S70",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc500.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-g6",
+    "name": "Canon PowerShot G6",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc499.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-s60",
+    "name": "Canon PowerShot S60",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc498.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-1d-mark-ii",
+    "name": "Canon EOS-1D Mark II",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr785.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-powershot-sd110-digital-elph",
+    "name": "Canon PowerShot SD110 DIGITAL ELPH",
+    "aliases": [
+      "Canon IXY DIGITAL 30a",
+      "Canon DIGITAL IXUS II s"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc497.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-a310",
+    "name": "Canon PowerShot A310",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc496.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-a75",
+    "name": "Canon PowerShot A75",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc495.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-s1-is",
+    "name": "Canon PowerShot S1 IS",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc494.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-pro1",
+    "name": "Canon PowerShot Pro1",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc493.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-s410-digital-elph",
+    "name": "Canon PowerShot S410 DIGITAL ELPH",
+    "aliases": [
+      "Canon IXY DIGITAL 450",
+      "Canon DIGITAL IXUS 430"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc492.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-s500-digital-elph",
+    "name": "Canon PowerShot S500 DIGITAL ELPH",
+    "aliases": [
+      "Canon IXY DIGITAL 500",
+      "Canon IXY DIGITAL 500 White Limited",
+      "Canon DIGITAL IXUS 500"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc491.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-a80",
+    "name": "Canon PowerShot A80",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc490.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-sd10-digital-elph",
+    "name": "Canon PowerShot SD10 DIGITAL ELPH",
+    "aliases": [
+      "Canon IXY DIGITAL L",
+      "Canon DIGITAL IXUS i"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc489.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-300d",
+    "name": "Canon EOS 300D",
+    "aliases": [
+      "Canon EOS Digital Rebel",
+      "Canon EOS Kiss Digital"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr784.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-powershot-g5",
+    "name": "Canon PowerShot G5",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc488.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-sd100-digital-elph",
+    "name": "Canon PowerShot SD100 DIGITAL ELPH",
+    "aliases": [
+      "Canon IXY DIGITAL 30",
+      "Canon DIGITAL IXUS II"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc487.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-a300",
+    "name": "Canon PowerShot A300",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc486.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-10d",
+    "name": "Canon EOS 10D",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr783.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-powershot-a60",
+    "name": "Canon PowerShot A60",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc485.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-a70",
+    "name": "Canon PowerShot A70",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc484.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-s400-digital-elph",
+    "name": "Canon PowerShot S400 DIGITAL ELPH",
+    "aliases": [
+      "Canon IXY DIGITAL 400",
+      "Canon DIGITAL IXUS 400"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc483.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-s50",
+    "name": "Canon PowerShot S50",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc482.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-1ds",
+    "name": "Canon EOS-1Ds",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr782.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-powershot-g3",
+    "name": "Canon PowerShot G3",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc481.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-s45",
+    "name": "Canon PowerShot S45",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc480.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-s230-digital-elph",
+    "name": "Canon PowerShot S230 DIGITAL ELPH",
+    "aliases": [
+      "Canon IXY DIGITAL 320",
+      "Canon DIGITAL IXUS v3"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc479.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-a200",
+    "name": "Canon PowerShot A200",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc478.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-s200-digital-elph",
+    "name": "Canon PowerShot S200 DIGITAL ELPH",
+    "aliases": [
+      "Canon IXY DIGITAL 200a",
+      "Canon DIGITAL IXUS V2"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc477.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-s330-digital-elph",
+    "name": "Canon PowerShot S330 DIGITAL ELPH",
+    "aliases": [
+      "Canon IXY DIGITAL 300a",
+      "Canon DIGITAL IXUS 330"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc476.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-a100",
+    "name": "Canon PowerShot A100",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc475.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-d60",
+    "name": "Canon EOS D60",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr781.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-powershot-g2-black",
+    "name": "Canon PowerShot G2 Black",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc474.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-a30",
+    "name": "Canon PowerShot A30",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc473.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-a40",
+    "name": "Canon PowerShot A40",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc472.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-1d",
+    "name": "Canon EOS-1D",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr780.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-powershot-s30",
+    "name": "Canon PowerShot S30",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc471.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-s40",
+    "name": "Canon PowerShot S40",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc470.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-g2",
+    "name": "Canon PowerShot G2",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc469.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-a10",
+    "name": "Canon PowerShot A10",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc468.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-s110-digital-elph",
+    "name": "Canon PowerShot S110 DIGITAL ELPH",
+    "aliases": [
+      "Canon IXY DIGITAL 200",
+      "Canon DIGITAL IXUS v"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc467.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-a20",
+    "name": "Canon PowerShot A20",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc466.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-s300-digital-elph",
+    "name": "Canon PowerShot S300 DIGITAL ELPH",
+    "aliases": [
+      "Canon IXY DIGITAL 300",
+      "Canon DIGITAL IXUS 300"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc465.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-pro90-is",
+    "name": "Canon PowerShot Pro90 IS",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc464.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-d30",
+    "name": "Canon EOS D30",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr779.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-powershot-g1",
+    "name": "Canon PowerShot G1",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc463.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-s100-digital-elph",
+    "name": "Canon PowerShot S100 DIGITAL ELPH",
+    "aliases": [
+      "Canon IXY DIGITAL",
+      "Canon DIGITAL IXUS"
+    ],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc462.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-s20",
+    "name": "Canon PowerShot S20",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc461.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-s10",
+    "name": "Canon PowerShot S10",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc460.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-a50",
+    "name": "Canon PowerShot A50",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc459.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-d6000",
+    "name": "Canon EOS D6000",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr778.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-powershot-pro70",
+    "name": "Canon PowerShot Pro70",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc458.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-a5-zoom",
+    "name": "Canon PowerShot A5 Zoom",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc457.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-a5",
+    "name": "Canon PowerShot A5",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc456.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-d2000",
+    "name": "Canon EOS D2000",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr777.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-powershot-600n",
+    "name": "Canon PowerShot 600N",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc455.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-350",
+    "name": "Canon PowerShot 350",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc454.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-30t",
+    "name": "Canon PowerShot 30T",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc453.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-30",
+    "name": "Canon PowerShot 30",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc452.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-powershot-600",
+    "name": "Canon PowerShot 600",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc451.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-dcs-1",
+    "name": "Canon EOS・DCS 1",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr776.html",
+    "category": "interchangeable-lens-digital"
+  },
+  {
+    "id": "canon-ce300",
+    "name": "Canon CE300",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dcc450.html",
+    "category": "compact-digital"
+  },
+  {
+    "id": "canon-dcs-3",
+    "name": "Canon EOS・DCS 3",
+    "aliases": [],
+    "sourceUrl": "https://global.canon/en/c-museum/product/dslr775.html",
+    "category": "interchangeable-lens-digital"
+  }
+]

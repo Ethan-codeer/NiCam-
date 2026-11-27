@@ -1,0 +1,1066 @@
+[
+  {
+    "id": "nikon-coolpix-a",
+    "name": "Nikon COOLPIX A",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/a/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-coolpix-a1000",
+    "name": "Nikon COOLPIX A1000",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/a1000/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-coolpix-a900",
+    "name": "Nikon COOLPIX A900",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/a900/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-coolpix-a300",
+    "name": "Nikon COOLPIX A300",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/a300/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-coolpix-a100",
+    "name": "Nikon COOLPIX A100",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/a100/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-coolpix-a10",
+    "name": "Nikon COOLPIX A10",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/a10/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-coolpix-b700",
+    "name": "Nikon COOLPIX B700",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/b700/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-coolpix-b600",
+    "name": "Nikon COOLPIX B600",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/b600/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-coolpix-b500",
+    "name": "Nikon COOLPIX B500",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/b500/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-d6",
+    "name": "Nikon D6",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d6/spec.html",
+    "category": "单反相机"
+  },
+  {
+    "id": "nikon-d5",
+    "name": "Nikon D5",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d5/spec.html",
+    "category": "单反相机"
+  },
+  {
+    "id": "nikon-d4s",
+    "name": "Nikon D4S",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d4s/spec.html",
+    "category": "单反相机"
+  },
+  {
+    "id": "nikon-d4",
+    "name": "Nikon D4",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d4/spec.html",
+    "category": "单反相机"
+  },
+  {
+    "id": "nikon-d3x",
+    "name": "Nikon D3X",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d3x/spec.html",
+    "category": "单反相机"
+  },
+  {
+    "id": "nikon-d3s",
+    "name": "Nikon D3S",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d3s/spec.html",
+    "category": "单反相机"
+  },
+  {
+    "id": "nikon-d3",
+    "name": "Nikon D3",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d3/spec.html",
+    "category": "单反相机"
+  },
+  {
+    "id": "nikon-df",
+    "name": "Nikon Df",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/slr/df/",
+    "category": "单反相机"
+  },
+  {
+    "id": "nikon-d810",
+    "name": "Nikon D810",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d810/spec.html",
+    "category": "单反相机"
+  },
+  {
+    "id": "nikon-d810a",
+    "name": "Nikon D810A",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d810a/",
+    "category": "单反相机"
+  },
+  {
+    "id": "nikon-d800e",
+    "name": "Nikon D800E",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d800d800e/",
+    "category": "单反相机"
+  },
+  {
+    "id": "nikon-d800",
+    "name": "Nikon D800",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d800d800e/spec.html",
+    "category": "单反相机"
+  },
+  {
+    "id": "nikon-d750",
+    "name": "Nikon D750",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d750/spec.html",
+    "category": "单反相机"
+  },
+  {
+    "id": "nikon-d700",
+    "name": "Nikon D700",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d700/spec.html",
+    "category": "单反相机"
+  },
+  {
+    "id": "nikon-d610",
+    "name": "Nikon D610",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d610/spec.html",
+    "category": "单反相机"
+  },
+  {
+    "id": "nikon-d600",
+    "name": "Nikon D600",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d600/spec.html",
+    "category": "单反相机"
+  },
+  {
+    "id": "nikon-d500",
+    "name": "Nikon D500",
+    "aliases": [],
+    "sourceUrl": "https://imaging.nikon.com/imaging/lineup/dslr/d500/index.html",
+    "category": "单反相机"
+  },
+  {
+    "id": "nikon-d300s",
+    "name": "Nikon D300S",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d300s/spec.html",
+    "category": "单反相机"
+  },
+  {
+    "id": "nikon-d300",
+    "name": "Nikon D300",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d300/spec.html",
+    "category": "单反相机"
+  },
+  {
+    "id": "nikon-d90",
+    "name": "Nikon D90",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d90/spec.html",
+    "category": "单反相机"
+  },
+  {
+    "id": "nikon-d80",
+    "name": "Nikon D80",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d80/spec.html",
+    "category": "单反相机"
+  },
+  {
+    "id": "nikon-d70s",
+    "name": "Nikon D70S",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d70s/spec.html",
+    "category": "单反相机"
+  },
+  {
+    "id": "nikon-d70",
+    "name": "Nikon D70",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d70/spec.html",
+    "category": "单反相机"
+  },
+  {
+    "id": "nikon-d60",
+    "name": "Nikon D60",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d60/spec.html",
+    "category": "单反相机"
+  },
+  {
+    "id": "nikon-d40x",
+    "name": "Nikon D40X",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d40x/spec.html",
+    "category": "单反相机"
+  },
+  {
+    "id": "nikon-d40",
+    "name": "Nikon D40",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d40/spec.html",
+    "category": "单反相机"
+  },
+  {
+    "id": "nikon-d7200",
+    "name": "Nikon D7200",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d7200/spec.html",
+    "category": "单反相机"
+  },
+  {
+    "id": "nikon-d7100",
+    "name": "Nikon D7100",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d7100/spec.html",
+    "category": "单反相机"
+  },
+  {
+    "id": "nikon-d7000",
+    "name": "Nikon D7000",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d7000/spec.html",
+    "category": "单反相机"
+  },
+  {
+    "id": "nikon-d5600",
+    "name": "Nikon D5600",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d5600/spec.html",
+    "category": "单反相机"
+  },
+  {
+    "id": "nikon-d5500",
+    "name": "Nikon D5500",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d5500/spec.html",
+    "category": "单反相机"
+  },
+  {
+    "id": "nikon-d5300",
+    "name": "Nikon D5300",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d5300/spec.html",
+    "category": "单反相机"
+  },
+  {
+    "id": "nikon-d5200",
+    "name": "Nikon D5200",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d5200/spec.html",
+    "category": "单反相机"
+  },
+  {
+    "id": "nikon-d5100",
+    "name": "Nikon D5100",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d5100/spec.html",
+    "category": "单反相机"
+  },
+  {
+    "id": "nikon-d5000",
+    "name": "Nikon D5000",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d5000/",
+    "category": "单反相机"
+  },
+  {
+    "id": "nikon-d3500",
+    "name": "Nikon D3500",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d3500/spec.html",
+    "category": "单反相机"
+  },
+  {
+    "id": "nikon-d3400",
+    "name": "Nikon D3400",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d3400/spec.html",
+    "category": "单反相机"
+  },
+  {
+    "id": "nikon-d3300",
+    "name": "Nikon D3300",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d3300/spec.html",
+    "category": "单反相机"
+  },
+  {
+    "id": "nikon-d3200",
+    "name": "Nikon D3200",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d3200/spec.html",
+    "category": "单反相机"
+  },
+  {
+    "id": "nikon-d3100",
+    "name": "Nikon D3100",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d3100/spec.html",
+    "category": "单反相机"
+  },
+  {
+    "id": "nikon-d3000",
+    "name": "Nikon D3000",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d3000/",
+    "category": "单反相机"
+  },
+  {
+    "id": "nikon-coolpix-p1100",
+    "name": "Nikon COOLPIX P1100",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/cdsc/p1100/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-coolpix-w300",
+    "name": "Nikon COOLPIX W300",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/w300/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-coolpix-w150",
+    "name": "Nikon COOLPIX W150",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/w150/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-coolpix-w100",
+    "name": "Nikon COOLPIX W100",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/w100/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-coolpix-aw130",
+    "name": "Nikon COOLPIX AW130",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/aw130/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-coolpix-aw120",
+    "name": "Nikon COOLPIX AW120",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/aw120/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-coolpix-aw110",
+    "name": "Nikon COOLPIX AW110",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/aw110/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-coolpix-aw100",
+    "name": "Nikon COOLPIX AW100",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/aw100/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-coolpix-l820",
+    "name": "Nikon COOLPIX L820",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/l820/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-coolpix-l810",
+    "name": "Nikon COOLPIX L810",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/l810/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-coolpix-l610",
+    "name": "Nikon COOLPIX L610",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/l610/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-coolpix-l120",
+    "name": "Nikon COOLPIX L120",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/l120/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-coolpix-l32",
+    "name": "Nikon COOLPIX L32",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/l32/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-coolpix-l30",
+    "name": "Nikon COOLPIX L30",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/l30/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-coolpix-l28",
+    "name": "Nikon COOLPIX L28",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/l28/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-coolpix-l26",
+    "name": "Nikon COOLPIX L26",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/l26/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-coolpix-l23",
+    "name": "Nikon COOLPIX L23",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/l23/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-zf",
+    "name": "Nikon Z f",
+    "aliases": [],
+    "sourceUrl": "https://imaging.nikon.com/imaging/lineup/mirrorless/z_f/index.html",
+    "category": "无反相机"
+  },
+  {
+    "id": "nikon-z50ii",
+    "name": "Nikon Z50II",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z50_2/",
+    "category": "Z卡口无反相机"
+  },
+  {
+    "id": "nikon-z30",
+    "name": "Nikon Z 30",
+    "aliases": [],
+    "sourceUrl": "https://imaging.nikon.com/imaging/lineup/mirrorless/z_30/index.html",
+    "category": "无反相机"
+  },
+  {
+    "id": "nikon-zfc",
+    "name": "Nikon Z fc",
+    "aliases": [],
+    "sourceUrl": "https://imaging.nikon.com/imaging/lineup/mirrorless/z_fc/index.html",
+    "category": "无反相机"
+  },
+  {
+    "id": "nikon-z9",
+    "name": "Nikon Z 9",
+    "aliases": [],
+    "sourceUrl": "https://imaging.nikon.com/imaging/lineup/mirrorless/z_9/index.html",
+    "category": "无反相机"
+  },
+  {
+    "id": "nikon-z8",
+    "name": "Nikon Z 8",
+    "aliases": [],
+    "sourceUrl": "https://imaging.nikon.com/imaging/lineup/mirrorless/z_8/index.html",
+    "category": "无反相机"
+  },
+  {
+    "id": "nikon-z7ii",
+    "name": "Nikon Z 7 II",
+    "aliases": [],
+    "sourceUrl": "https://imaging.nikon.com/imaging/lineup/mirrorless/z_7_2/index.html",
+    "category": "无反相机"
+  },
+  {
+    "id": "nikon-z6iii",
+    "name": "Nikon Z6III",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z6_3/",
+    "category": "Z卡口无反相机"
+  },
+  {
+    "id": "nikon-z6ii",
+    "name": "Nikon Z 6 II",
+    "aliases": [],
+    "sourceUrl": "https://imaging.nikon.com/imaging/lineup/mirrorless/z_6_2/index.html",
+    "category": "无反相机"
+  },
+  {
+    "id": "nikon-z5ii",
+    "name": "Nikon Z5II",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z5_2/",
+    "category": "Z卡口无反相机"
+  },
+  {
+    "id": "nikon-z5iic",
+    "name": "Nikon Z5IIC",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z5_2c/",
+    "category": "Z卡口无反相机"
+  },
+  {
+    "id": "nikon-z5",
+    "name": "Nikon Z 5",
+    "aliases": [],
+    "sourceUrl": "https://imaging.nikon.com/imaging/lineup/mirrorless/z_5/index.html",
+    "category": "无反相机"
+  },
+  {
+    "id": "nikon-coolpix-p7800",
+    "name": "Nikon COOLPIX P7800",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/p7800/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-coolpix-p7700",
+    "name": "Nikon COOLPIX P7700",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/p7700/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-coolpix-p7100",
+    "name": "Nikon COOLPIX P7100",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/p7100/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-coolpix-p7000",
+    "name": "Nikon COOLPIX P7000",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/p7000/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-coolpix-p6000",
+    "name": "Nikon COOLPIX P6000",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/p6000/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-coolpix-p5100",
+    "name": "Nikon COOLPIX P5100",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/p5100/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-coolpix-p5000",
+    "name": "Nikon COOLPIX P5000",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/p5000/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-coolpix-p1000",
+    "name": "Nikon COOLPIX P1000",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/p1000/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-coolpix-p900",
+    "name": "Nikon COOLPIX P900",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/p900/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-coolpix-p610",
+    "name": "Nikon COOLPIX P610",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/p610/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-coolpix-p600",
+    "name": "Nikon COOLPIX P600",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/p600/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-coolpix-p520",
+    "name": "Nikon COOLPIX P520",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/p520/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-coolpix-p510",
+    "name": "Nikon COOLPIX P510",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/p510/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-coolpix-p500",
+    "name": "Nikon COOLPIX P500",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/p500/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-coolpix-p340",
+    "name": "Nikon COOLPIX P340",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/p340/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-coolpix-p330",
+    "name": "Nikon COOLPIX P330",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/p330/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-coolpix-p310",
+    "name": "Nikon COOLPIX P310",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/p310/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-coolpix-p300",
+    "name": "Nikon COOLPIX P300",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/p300/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-coolpix-s9900",
+    "name": "Nikon COOLPIX S9900",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/s9900/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-coolpix-s9700",
+    "name": "Nikon COOLPIX S9700",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/s9700/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-coolpix-s9500",
+    "name": "Nikon COOLPIX S9500",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/s9500/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-coolpix-s9400",
+    "name": "Nikon COOLPIX S9400",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/s9400/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-coolpix-s9300",
+    "name": "Nikon COOLPIX S9300",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/s9300/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-coolpix-s9100",
+    "name": "Nikon COOLPIX S9100",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/s9100/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-coolpix-s8200",
+    "name": "Nikon COOLPIX S8200",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/s8200/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-coolpix-s8100",
+    "name": "Nikon COOLPIX S8100",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/s8100/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-coolpix-s8000",
+    "name": "Nikon COOLPIX S8000",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/s8000/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-coolpix-s7000",
+    "name": "Nikon COOLPIX S7000",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/s7000/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-coolpix-s6900",
+    "name": "Nikon COOLPIX S6900",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/s6900/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-coolpix-s6800",
+    "name": "Nikon COOLPIX S6800",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/s6800/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-coolpix-s6600",
+    "name": "Nikon COOLPIX S6600",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/s6600/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-coolpix-s6500",
+    "name": "Nikon COOLPIX S6500",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/s6500/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-coolpix-s6400",
+    "name": "Nikon COOLPIX S6400",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/s6400/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-coolpix-s6300",
+    "name": "Nikon COOLPIX S6300",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/s6300/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-coolpix-s6200",
+    "name": "Nikon COOLPIX S6200",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/s6200/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-coolpix-s6100",
+    "name": "Nikon COOLPIX S6100",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/s6100/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-coolpix-s6000",
+    "name": "Nikon COOLPIX S6000",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/s6000/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-coolpix-s5200",
+    "name": "Nikon COOLPIX S5200",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/s5200/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-coolpix-s5100",
+    "name": "Nikon COOLPIX S5100",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/s5100/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-coolpix-s4300",
+    "name": "Nikon COOLPIX S4300",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/s4300/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-coolpix-s4000",
+    "name": "Nikon COOLPIX S4000",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/s4000/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-coolpix-s3600",
+    "name": "Nikon COOLPIX S3600",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/s3600/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-coolpix-s3500",
+    "name": "Nikon COOLPIX S3500",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/s3500/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-coolpix-s3300",
+    "name": "Nikon COOLPIX S3300",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/s3300/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-coolpix-s3100",
+    "name": "Nikon COOLPIX S3100",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/s3100/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-coolpix-s2900",
+    "name": "Nikon COOLPIX S2900",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/s2900/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-coolpix-s1200pj",
+    "name": "Nikon COOLPIX S1200pj",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/s1200pj/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-coolpix-s800c",
+    "name": "Nikon COOLPIX S800c",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/s800c/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-coolpix-s100",
+    "name": "Nikon COOLPIX S100",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/s100/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-coolpix-s80",
+    "name": "Nikon COOLPIX S80",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/s80/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-coolpix-s33",
+    "name": "Nikon COOLPIX S33",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/s33/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-coolpix-s32",
+    "name": "Nikon COOLPIX S32",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/s32/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-coolpix-s31",
+    "name": "Nikon COOLPIX S31",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/s31/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-coolpix-s30",
+    "name": "Nikon COOLPIX S30",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/s30/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-coolpix-s02",
+    "name": "Nikon COOLPIX S02",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/s02/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-coolpix-s01",
+    "name": "Nikon COOLPIX S01",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/compact/s01/",
+    "category": "固定镜头数码相机"
+  },
+  {
+    "id": "nikon-d850",
+    "name": "Nikon D850",
+    "aliases": [],
+    "sourceUrl": "https://imaging.nikon.com/imaging/lineup/dslr/d850/index.html",
+    "category": "单反相机"
+  },
+  {
+    "id": "nikon-d780",
+    "name": "Nikon D780",
+    "aliases": [],
+    "sourceUrl": "https://imaging.nikon.com/imaging/lineup/dslr/d780/index.html",
+    "category": "单反相机"
+  },
+  {
+    "id": "nikon-d7500",
+    "name": "Nikon D7500",
+    "aliases": [],
+    "sourceUrl": "https://imaging.nikon.com/imaging/lineup/dslr/d7500/index.html",
+    "category": "单反相机"
+  },
+  {
+    "id": "nikon-z7",
+    "name": "Nikon Z 7",
+    "aliases": [],
+    "sourceUrl": "https://imaging.nikon.com/imaging/lineup/mirrorless/z_7/index.html",
+    "category": "无反相机"
+  },
+  {
+    "id": "nikon-z6",
+    "name": "Nikon Z 6",
+    "aliases": [],
+    "sourceUrl": "https://imaging.nikon.com/imaging/lineup/mirrorless/z_6/index.html",
+    "category": "无反相机"
+  },
+  {
+    "id": "nikon-z50",
+    "name": "Nikon Z 50",
+    "aliases": [],
+    "sourceUrl": "https://imaging.nikon.com/imaging/lineup/mirrorless/z_50/index.html",
+    "category": "无反相机"
+  },
+  {
+    "id": "nikon-1-j5",
+    "name": "Nikon 1 J5",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/j5/",
+    "category": "Nikon 1无反相机"
+  },
+  {
+    "id": "nikon-1-j4",
+    "name": "Nikon 1 J4",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/j4/",
+    "category": "Nikon 1无反相机"
+  },
+  {
+    "id": "nikon-1-j3",
+    "name": "Nikon 1 J3",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/j3/",
+    "category": "Nikon 1无反相机"
+  },
+  {
+    "id": "nikon-1-j2",
+    "name": "Nikon 1 J2",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/j2/",
+    "category": "Nikon 1无反相机"
+  },
+  {
+    "id": "nikon-1-j1",
+    "name": "Nikon 1 J1",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/j1/",
+    "category": "Nikon 1无反相机"
+  },
+  {
+    "id": "nikon-1-s2",
+    "name": "Nikon 1 S2",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/s2/",
+    "category": "Nikon 1无反相机"
+  },
+  {
+    "id": "nikon-1-s1",
+    "name": "Nikon 1 S1",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/s1/",
+    "category": "Nikon 1无反相机"
+  },
+  {
+    "id": "nikon-1-v3",
+    "name": "Nikon 1 V3",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/v3/",
+    "category": "Nikon 1无反相机"
+  },
+  {
+    "id": "nikon-1-v2",
+    "name": "Nikon 1 V2",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/v2/",
+    "category": "Nikon 1无反相机"
+  },
+  {
+    "id": "nikon-1-v1",
+    "name": "Nikon 1 V1",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/v1/",
+    "category": "Nikon 1无反相机"
+  },
+  {
+    "id": "nikon-1-aw1",
+    "name": "Nikon 1 AW1",
+    "aliases": [],
+    "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/aw1/",
+    "category": "Nikon 1无反相机"
+  }
+]

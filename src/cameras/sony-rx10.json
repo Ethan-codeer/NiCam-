@@ -1,0 +1,258 @@
+{
+  "id": "sony-rx10",
+  "name": "Sony RX10",
+  "brand": "sony",
+  "year": null,
+  "format": "1 英寸",
+  "type": "固定镜头相机",
+  "megapixels": 20.2,
+  "width": 129.0,
+  "height": 88.1,
+  "depth": 120.6,
+  "description": "索尼1 英寸固定镜头数码相机。技术参数整理自索尼官方规格页。",
+  "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx10/specifications",
+  "verification": "verified",
+  "digital": true,
+  "specGroups": [
+    {
+      "id": "sensor",
+      "title": "传感器",
+      "rows": [
+        {
+          "label": "有效像素",
+          "value": "20.2MP",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx10/specifications"
+        },
+        {
+          "label": "传感器类型",
+          "value": "1.0 in 型 (13.2 x 8.8 mm) Exmor R® CMOS 传感器",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx10/specifications"
+        }
+      ]
+    },
+    {
+      "id": "lens",
+      "title": "镜头与卡口",
+      "rows": [
+        {
+          "label": "镜头类型",
+          "value": "ZEISS® Vario-Sonnar® T* Lens",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx10/specifications"
+        },
+        {
+          "label": "光学变焦",
+          "value": "8.3x",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx10/specifications"
+        },
+        {
+          "label": "等效焦距及视角",
+          "value": "84deg.-12deg.30min. (24-200mm)",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx10/specifications"
+        },
+        {
+          "label": "实际焦距",
+          "value": "f = 8.8-73.3 mm",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx10/specifications"
+        },
+        {
+          "label": "对焦距离（自镜头前端）",
+          "value": "3 cm – 无限远 (W), 0.3 m – 无限远 (T)",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx10/specifications"
+        },
+        {
+          "label": "滤镜口径",
+          "value": "62 mm",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx10/specifications"
+        },
+        {
+          "label": "最大光圈",
+          "value": "F2.8 constant",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx10/specifications"
+        }
+      ]
+    },
+    {
+      "id": "screen",
+      "title": "显示屏",
+      "rows": [
+        {
+          "label": "显示屏规格",
+          "value": "3.0 in (7.5 cm) (4:3) / 1,440,000 点 / Xtra Fine / TFT LCD",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx10/specifications"
+        }
+      ]
+    },
+    {
+      "id": "finder",
+      "title": "电子取景器",
+      "rows": [
+        {
+          "label": "取景器",
+          "value": "0.39-型 电子取景器",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx10/specifications"
+        }
+      ]
+    },
+    {
+      "id": "camera",
+      "title": "拍摄功能",
+      "rows": [
+        {
+          "label": "最高连拍速度（最大像素）",
+          "value": "最高约 10 张／秒，最多连续 10 张",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx10/specifications"
+        },
+        {
+          "label": "照片防抖",
+          "value": "光学",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx10/specifications"
+        },
+        {
+          "label": "对焦模式",
+          "value": "单次 AF (AF-S) / 连续 AF (AF-C) / 直接手动对焦 (DMF) / 手动对焦",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx10/specifications"
+        },
+        {
+          "label": "视频 ISO 感光度",
+          "value": "自动: (ISO 125–6400 等效), 125 / 160 / 200 / 250 / 320 / 400 / 500 / 640 / 800 / 1000 / 1250 / 1600 / 2000 / 2500 / 3200 / 4000 / 5000 / 6400 / 8000 / 10000 / 12800",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx10/specifications"
+        },
+        {
+          "label": "快门速度",
+          "value": "程序自动 1–1/3200 秒；光圈优先 8–1/3200 秒；快门优先 30–1/3200 秒；手动 30–1/3200 秒及 B 门。F8 及以上光圈值可达 1/3200 秒，F2.8 最快 1/1600 秒",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx10/specifications"
+        },
+        {
+          "label": "测光模式",
+          "value": "多区, 中央重点, 点",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx10/specifications"
+        },
+        {
+          "label": "自拍定时",
+          "value": "关闭 / 10 秒 / 2 秒 / Self timer Cont.",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx10/specifications"
+        },
+        {
+          "label": "白平衡",
+          "value": "自动、日光、阴影、阴天、白炽灯、荧光灯、闪光灯、色温及滤镜、自定义",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx10/specifications"
+        },
+        {
+          "label": "照片 ISO 感光度",
+          "value": "ISO 125-25600",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx10/specifications"
+        },
+        {
+          "label": "图像处理器",
+          "value": "BIONZ X™",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx10/specifications"
+        },
+        {
+          "label": "曝光补偿",
+          "value": "+/- 3.0 EV, 1/3 EV 步长",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx10/specifications"
+        }
+      ]
+    },
+    {
+      "id": "flash",
+      "title": "闪光",
+      "rows": [
+        {
+          "label": "闪光灯类型",
+          "value": "内置，手动弹起",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx10/specifications"
+        },
+        {
+          "label": "对焦辅助灯",
+          "value": "自动 / 关闭",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx10/specifications"
+        },
+        {
+          "label": "闪光模式",
+          "value": "关闭闪光 / 自动闪光 / 强制闪光 / 慢速同步 / 后帘同步 / 无线闪光 （需兼容的选购闪光灯）",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx10/specifications"
+        }
+      ]
+    },
+    {
+      "id": "recording",
+      "title": "影像记录",
+      "rows": [
+        {
+          "label": "记录格式",
+          "value": "照片: JPEG, RAW",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx10/specifications"
+        },
+        {
+          "label": "视频尺寸",
+          "value": "AVCHD:28M PS (1920 x 1080, 60p/50p) / 24M FX (1920 x 1080, 60i/50i) / 17M FH (1920 x 1080, 60i/50i) / 24M FX (1920 x 1080, 24p/25p) / 17M FH (1920 x 1080,24p/25p); MP4:12M (1440 x 1080, 30 张／秒/25 张／秒) / 3M VGA (640 x 480, 30 张／秒/25 张／秒)",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx10/specifications"
+        },
+        {
+          "label": "照片尺寸",
+          "value": "3:2 模式:20M (5472 x 3648) / 10M (3888 x 2592) / 5M (2736 x 1824);16:9 模式:17M (5472 x 3080) / 7.5M (3648 x 2056) / 4.2M (2720 x 1528); 4:3模式:18M (4864 x 3648) / 10M (3648 x 2736) / 5M(2592 x 1944) / VGA; 1:1模式:13M (3648 x 3648) / 6.5M (2544 x 2544) / 3.7M (1920 x 1920)",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx10/specifications"
+        },
+        {
+          "label": "存储介质",
+          "value": "Memory Stick™ Duo, Memory Stick PRO Duo™, Memory Stick PRO Duo™ (high speed), Memory Stick PRO HG Duo™, Memory Stick Micro*, Memory Stick Micro (mark 2)*, Memory Stick XC-HG Duo,SD 存储卡, SDHC 存储卡, SDXC 存储卡, microSD 存储卡*, microSDHC 存储卡*, microSDXC 存储卡",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx10/specifications"
+        },
+        {
+          "label": "NTSC 视频模式",
+          "value": "AVCHD: 28M PS(1,920x1,080/60p) / 24M FX(1,920x1,080/60i) / 17M FH(1,920x1,080/60i) / 24M FX(1,920x1,080/24p) / 17M FH(1,920x1,080/24p), XAVC S*9 :60p 50M(1,920x1,080/60p)/30p 50M(1,920x1,080/30p)/24p 50M(1,920x1,080/24p)/120p 50M(1,280x720/120p), MP4: 12M (1,440x1,080/30 张／秒) / 3M VGA (640x480/30 张／秒)",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx10/specifications"
+        }
+      ]
+    },
+    {
+      "id": "interface",
+      "title": "接口",
+      "rows": [
+        {
+          "label": "输入输出接口",
+          "value": "Multi/Micro USB Terminal, Hi-Speed USB (USB 2.0), Micro HDMI, Multi Interface Shoe",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx10/specifications"
+        },
+        {
+          "label": "无线连接",
+          "value": "Wi-Fi®, NFC 开启e-touch functionality",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx10/specifications"
+        }
+      ]
+    },
+    {
+      "id": "power",
+      "title": "电源",
+      "rows": [
+        {
+          "label": "照片续航（CIPA）",
+          "value": "最多 340 张 / 170 分钟",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx10/specifications"
+        },
+        {
+          "label": "电池型号",
+          "value": "可充电电池 NP-FW50",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx10/specifications"
+        }
+      ]
+    },
+    {
+      "id": "body",
+      "title": "机身",
+      "rows": [
+        {
+          "label": "尺寸（宽×高×深）",
+          "value": "5 1/8 x 3 1/2 x 4 3/4\", 5 1/8 x 3 1/2 x 4 1/8\" (镜头前端至显示屏); 129.0 x 88.1 x 120.6 mm, 129.0 x 88.1 x 102.2 mm (镜头前端至显示屏)",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx10/specifications"
+        },
+        {
+          "label": "重量（CIPA）",
+          "value": "26.63 oz (仅机身), 28.68 oz (含电池及存储卡)",
+          "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx10/specifications"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1914 @@
+[
+  {
+    "id": "sony-a7rv",
+    "name": "Sony α7R V",
+    "aliases": [
+      "ILCE-7RM5"
+    ],
+    "sourceUrl": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7rm5/specifications",
+    "category": "E 卡口",
+    "status": "verified"
+  },
+  {
+    "id": "sony-a6700",
+    "name": "Sony α6700",
+    "aliases": [
+      "ILCE-6700"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-ilce-6000-series/ilce-6700/specifications",
+    "category": "E 卡口",
+    "status": "verified"
+  },
+  {
+    "id": "sony-a99ii",
+    "name": "Sony α99 II",
+    "aliases": [
+      "ILCA-99M2"
+    ],
+    "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-ilca-90-series/ilca-99m2/specifications",
+    "category": "A 卡口",
+    "status": "verified"
+  },
+  {
+    "id": "sony-a99",
+    "name": "Sony α99",
+    "aliases": [
+      "SLT-A99V"
+    ],
+    "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-slt-a90-series/slt-a99v/specifications",
+    "category": "SLT",
+    "status": "verified"
+  },
+  {
+    "id": "sony-a77ii",
+    "name": "Sony α77 II",
+    "aliases": [
+      "ILCA-77M2"
+    ],
+    "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-ilca-70-series/ilca-77m2/specifications",
+    "category": "A 卡口",
+    "status": "verified"
+  },
+  {
+    "id": "sony-a77",
+    "name": "Sony α77",
+    "aliases": [
+      "SLT-A77V"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-slt-a70-series/slt-a77v/specifications",
+    "category": "SLT",
+    "status": "verified"
+  },
+  {
+    "id": "sony-a68",
+    "name": "Sony α68",
+    "aliases": [
+      "ILCA-68"
+    ],
+    "sourceUrl": "https://www.sony.com/electronics/support/a-mount-body-ilca-60-series/ilca-68/specifications",
+    "category": "A 卡口",
+    "status": "awaiting-photo"
+  },
+  {
+    "id": "sony-a65",
+    "name": "Sony α65",
+    "aliases": [
+      "SLT-A65V"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-slt-a60-series/slt-a65v/specifications",
+    "category": "SLT",
+    "status": "verified"
+  },
+  {
+    "id": "sony-a58",
+    "name": "Sony α58",
+    "aliases": [
+      "SLT-A58"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-slt-a50-series/slt-a58/specifications",
+    "category": "SLT",
+    "status": "verified"
+  },
+  {
+    "id": "sony-a57",
+    "name": "Sony α57",
+    "aliases": [
+      "SLT-A57"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-slt-a50-series/slt-a57/specifications",
+    "category": "SLT",
+    "status": "verified"
+  },
+  {
+    "id": "sony-a55",
+    "name": "Sony α55",
+    "aliases": [
+      "SLT-A55V"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-slt-a50-series/slt-a55v/specifications",
+    "category": "SLT",
+    "status": "verified"
+  },
+  {
+    "id": "sony-a33",
+    "name": "Sony α33",
+    "aliases": [
+      "SLT-A33"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-slta30-series/slt-a33/specifications",
+    "category": "SLT",
+    "status": "verified"
+  },
+  {
+    "id": "sony-nex7",
+    "name": "Sony NEX-7",
+    "aliases": [
+      "NEX-7",
+      "NEX-7K"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-nex-7-series/nex-7/specifications",
+    "category": "NEX",
+    "status": "verified"
+  },
+  {
+    "id": "sony-nex6",
+    "name": "Sony NEX-6",
+    "aliases": [
+      "NEX-6"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-nex-6-series/nex-6/specifications",
+    "category": "NEX",
+    "status": "verified"
+  },
+  {
+    "id": "sony-rx100",
+    "name": "Sony RX100",
+    "aliases": [
+      "DSC-RX100"
+    ],
+    "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100/specifications",
+    "category": "Cyber-shot RX",
+    "status": "verified"
+  },
+  {
+    "id": "sony-rx100ii",
+    "name": "Sony RX100 II",
+    "aliases": [
+      "DSC-RX100M2"
+    ],
+    "sourceUrl": "https://www.sony.ie/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m2/specifications",
+    "category": "Cyber-shot RX",
+    "status": "verified"
+  },
+  {
+    "id": "sony-rx100iii",
+    "name": "Sony RX100 III",
+    "aliases": [
+      "DSC-RX100M3"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m3/specifications",
+    "category": "Cyber-shot RX",
+    "status": "verified"
+  },
+  {
+    "id": "sony-rx100iv",
+    "name": "Sony RX100 IV",
+    "aliases": [
+      "DSC-RX100M4"
+    ],
+    "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m4/specifications",
+    "category": "Cyber-shot RX",
+    "status": "verified"
+  },
+  {
+    "id": "sony-rx10",
+    "name": "Sony RX10",
+    "aliases": [
+      "DSC-RX10"
+    ],
+    "sourceUrl": "https://www.sony.com/electronics/support/compact-cameras-dsc-rx-series/dsc-rx10/specifications",
+    "category": "Cyber-shot RX",
+    "status": "verified"
+  },
+  {
+    "id": "sony-rx1",
+    "name": "Sony RX1",
+    "aliases": [
+      "DSC-RX1"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series/dsc-rx1/specifications",
+    "category": "Cyber-shot RX",
+    "status": "verified"
+  },
+  {
+    "id": "sony-dscm1",
+    "name": "Sony DSC-M1",
+    "aliases": [
+      "DSC-M1"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-m-series",
+    "category": "compact-cameras-dsc-m-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dscm2",
+    "name": "Sony DSC-M2",
+    "aliases": [
+      "DSC-M2"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-m-series",
+    "category": "compact-cameras-dsc-m-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dslra700",
+    "name": "Sony DSLR-A700",
+    "aliases": [
+      "DSLR-A700",
+      "DSLR-A700K"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-dslr-a700-series",
+    "category": "a-mount-body-dslr-a700-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dslra700p",
+    "name": "Sony DSLR-A700P",
+    "aliases": [
+      "DSLR-A700P"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-dslr-a700-series",
+    "category": "a-mount-body-dslr-a700-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dslra700z",
+    "name": "Sony DSLR-A700Z",
+    "aliases": [
+      "DSLR-A700Z"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-dslr-a700-series",
+    "category": "a-mount-body-dslr-a700-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-ilce9m3",
+    "name": "Sony ILCE-9M3",
+    "aliases": [
+      "ILCE-9M3"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-ilce-9-series",
+    "category": "e-mount-body-ilce-9-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-a9ii",
+    "name": "Sony α9 II",
+    "aliases": [
+      "ILCE-9M2"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-ilce-9-series",
+    "category": "e-mount-body-ilce-9-series",
+    "status": "verified"
+  },
+  {
+    "id": "sony-a9",
+    "name": "Sony α9",
+    "aliases": [
+      "ILCE-9"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-ilce-9-series",
+    "category": "e-mount-body-ilce-9-series",
+    "status": "verified"
+  },
+  {
+    "id": "sony-dslra100",
+    "name": "Sony DSLR-A100",
+    "aliases": [
+      "DSLR-A100",
+      "DSLR-A100K"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-dslr-a100-series",
+    "category": "a-mount-body-dslr-a100-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dslra100h",
+    "name": "Sony DSLR-A100H",
+    "aliases": [
+      "DSLR-A100H"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-dslr-a100-series",
+    "category": "a-mount-body-dslr-a100-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dslra100w",
+    "name": "Sony DSLR-A100W",
+    "aliases": [
+      "DSLR-A100W"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-dslr-a100-series",
+    "category": "a-mount-body-dslr-a100-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dscrx10m5",
+    "name": "Sony DSC-RX10M5",
+    "aliases": [
+      "DSC-RX10M5"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/digital-cameras-compact-cameras",
+    "category": "digital-cameras-compact-cameras",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dscrx100m7",
+    "name": "Sony DSC-RX100M7",
+    "aliases": [
+      "DSC-RX100M7"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/digital-cameras-compact-cameras",
+    "category": "digital-cameras-compact-cameras",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dscrx10m4",
+    "name": "Sony DSC-RX10M4",
+    "aliases": [
+      "DSC-RX10M4"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/digital-cameras-compact-cameras",
+    "category": "digital-cameras-compact-cameras",
+    "status": "pending"
+  },
+  {
+    "id": "sony-zv1m2",
+    "name": "Sony ZV-1M2",
+    "aliases": [
+      "ZV-1M2"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/digital-cameras-compact-cameras",
+    "category": "digital-cameras-compact-cameras",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dscrx100m7a",
+    "name": "Sony DSC-RX100M7A",
+    "aliases": [
+      "DSC-RX100M7A"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/digital-cameras-compact-cameras",
+    "category": "digital-cameras-compact-cameras",
+    "status": "pending"
+  },
+  {
+    "id": "sony-zv1",
+    "name": "Sony ZV-1",
+    "aliases": [
+      "ZV-1"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/digital-cameras-compact-cameras",
+    "category": "digital-cameras-compact-cameras",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dschx400v",
+    "name": "Sony DSC-HX400V",
+    "aliases": [
+      "DSC-HX400V"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/digital-cameras-compact-cameras",
+    "category": "digital-cameras-compact-cameras",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dscwx350",
+    "name": "Sony DSC-WX350",
+    "aliases": [
+      "DSC-WX350"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/digital-cameras-compact-cameras",
+    "category": "digital-cameras-compact-cameras",
+    "status": "pending"
+  },
+  {
+    "id": "sony-ilce7m5",
+    "name": "Sony ILCE-7M5",
+    "aliases": [
+      "ILCE-7M5"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/digital-cameras-interchangeable-lens-cameras",
+    "category": "digital-cameras-interchangeable-lens-cameras",
+    "status": "pending"
+  },
+  {
+    "id": "sony-a7iv",
+    "name": "Sony α7 IV",
+    "aliases": [
+      "ILCE-7M4"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/digital-cameras-interchangeable-lens-cameras",
+    "category": "digital-cameras-interchangeable-lens-cameras",
+    "status": "verified"
+  },
+  {
+    "id": "sony-a7iii",
+    "name": "Sony α7 III",
+    "aliases": [
+      "ILCE-7M3"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/digital-cameras-interchangeable-lens-cameras",
+    "category": "digital-cameras-interchangeable-lens-cameras",
+    "status": "verified"
+  },
+  {
+    "id": "sony-ilce7rm6",
+    "name": "Sony ILCE-7RM6",
+    "aliases": [
+      "ILCE-7RM6"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/digital-cameras-interchangeable-lens-cameras",
+    "category": "digital-cameras-interchangeable-lens-cameras",
+    "status": "pending"
+  },
+  {
+    "id": "sony-ilce1m2",
+    "name": "Sony ILCE-1M2",
+    "aliases": [
+      "ILCE-1M2"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/digital-cameras-interchangeable-lens-cameras",
+    "category": "digital-cameras-interchangeable-lens-cameras",
+    "status": "pending"
+  },
+  {
+    "id": "sony-a7siii",
+    "name": "Sony α7S III",
+    "aliases": [
+      "ILCE-7SM3"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/digital-cameras-interchangeable-lens-cameras",
+    "category": "digital-cameras-interchangeable-lens-cameras",
+    "status": "verified"
+  },
+  {
+    "id": "sony-a6400",
+    "name": "Sony α6400",
+    "aliases": [
+      "ILCE-6400",
+      "ILCE-6400A"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/digital-cameras-interchangeable-lens-cameras",
+    "category": "digital-cameras-interchangeable-lens-cameras",
+    "status": "verified"
+  },
+  {
+    "id": "sony-zve10",
+    "name": "Sony ZV-E10",
+    "aliases": [
+      "ZV-E10"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/digital-cameras-interchangeable-lens-cameras",
+    "category": "digital-cameras-interchangeable-lens-cameras",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dscu10",
+    "name": "Sony DSC-U10",
+    "aliases": [
+      "DSC-U10"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-u-series",
+    "category": "compact-cameras-dsc-u-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dscu20",
+    "name": "Sony DSC-U20",
+    "aliases": [
+      "DSC-U20"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-u-series",
+    "category": "compact-cameras-dsc-u-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dscu30",
+    "name": "Sony DSC-U30",
+    "aliases": [
+      "DSC-U30"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-u-series",
+    "category": "compact-cameras-dsc-u-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dscu40",
+    "name": "Sony DSC-U40",
+    "aliases": [
+      "DSC-U40"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-u-series",
+    "category": "compact-cameras-dsc-u-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dscu50",
+    "name": "Sony DSC-U50",
+    "aliases": [
+      "DSC-U50"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-u-series",
+    "category": "compact-cameras-dsc-u-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dscu60",
+    "name": "Sony DSC-U60",
+    "aliases": [
+      "DSC-U60"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-u-series",
+    "category": "compact-cameras-dsc-u-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-ilce3000",
+    "name": "Sony ILCE-3000",
+    "aliases": [
+      "ILCE-3000",
+      "ILCE-3000K"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-ilce-3000-series",
+    "category": "e-mount-body-ilce-3000-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-ilce3500j",
+    "name": "Sony ILCE-3500J",
+    "aliases": [
+      "ILCE-3500J"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-ilce-3000-series",
+    "category": "e-mount-body-ilce-3000-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-ilce5100",
+    "name": "Sony ILCE-5100",
+    "aliases": [
+      "ILCE-5100",
+      "ILCE-5100L",
+      "ILCE-5100Y"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-ilce-5000-series",
+    "category": "e-mount-body-ilce-5000-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-ilce5000",
+    "name": "Sony ILCE-5000",
+    "aliases": [
+      "ILCE-5000",
+      "ILCE-5000L",
+      "ILCE-5000Y"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-ilce-5000-series",
+    "category": "e-mount-body-ilce-5000-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dslra200",
+    "name": "Sony DSLR-A200",
+    "aliases": [
+      "DSLR-A200",
+      "DSLR-A200K"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-dslr-a200-series",
+    "category": "a-mount-body-dslr-a200-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dslra230",
+    "name": "Sony DSLR-A230",
+    "aliases": [
+      "DSLR-A230",
+      "DSLR-A230Y"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-dslr-a200-series",
+    "category": "a-mount-body-dslr-a200-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dslra290",
+    "name": "Sony DSLR-A290",
+    "aliases": [
+      "DSLR-A290",
+      "DSLR-A290L",
+      "DSLR-A290Y"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-dslr-a200-series",
+    "category": "a-mount-body-dslr-a200-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dslra200h",
+    "name": "Sony DSLR-A200H",
+    "aliases": [
+      "DSLR-A200H"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-dslr-a200-series",
+    "category": "a-mount-body-dslr-a200-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dslra200w",
+    "name": "Sony DSLR-A200W",
+    "aliases": [
+      "DSLR-A200W"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-dslr-a200-series",
+    "category": "a-mount-body-dslr-a200-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dslra230h",
+    "name": "Sony DSLR-A230H",
+    "aliases": [
+      "DSLR-A230H"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-dslr-a200-series",
+    "category": "a-mount-body-dslr-a200-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dslra350",
+    "name": "Sony DSLR-A350",
+    "aliases": [
+      "DSLR-A350",
+      "DSLR-A350K",
+      "DSLR-A350X"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/interchangeable-lens-cameras-a-mount-body",
+    "category": "interchangeable-lens-cameras-a-mount-body",
+    "status": "pending"
+  },
+  {
+    "id": "sony-slta77",
+    "name": "Sony SLT-A77",
+    "aliases": [
+      "SLT-A77"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/interchangeable-lens-cameras-a-mount-body",
+    "category": "interchangeable-lens-cameras-a-mount-body",
+    "status": "pending"
+  },
+  {
+    "id": "sony-slta37",
+    "name": "Sony SLT-A37",
+    "aliases": [
+      "SLT-A37"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/interchangeable-lens-cameras-a-mount-body",
+    "category": "interchangeable-lens-cameras-a-mount-body",
+    "status": "pending"
+  },
+  {
+    "id": "sony-slta55",
+    "name": "Sony SLT-A55",
+    "aliases": [
+      "SLT-A55"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/interchangeable-lens-cameras-a-mount-body",
+    "category": "interchangeable-lens-cameras-a-mount-body",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dscw830",
+    "name": "Sony DSC-W830",
+    "aliases": [
+      "DSC-W830"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-w-series",
+    "category": "compact-cameras-dsc-w-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dscw800",
+    "name": "Sony DSC-W800",
+    "aliases": [
+      "DSC-W800"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-w-series",
+    "category": "compact-cameras-dsc-w-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dscw810",
+    "name": "Sony DSC-W810",
+    "aliases": [
+      "DSC-W810"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-w-series",
+    "category": "compact-cameras-dsc-w-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dscw80",
+    "name": "Sony DSC-W80",
+    "aliases": [
+      "DSC-W80"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-w-series",
+    "category": "compact-cameras-dsc-w-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dscw570",
+    "name": "Sony DSC-W570",
+    "aliases": [
+      "DSC-W570"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-w-series",
+    "category": "compact-cameras-dsc-w-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dscw320",
+    "name": "Sony DSC-W320",
+    "aliases": [
+      "DSC-W320"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-w-series",
+    "category": "compact-cameras-dsc-w-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dscw50",
+    "name": "Sony DSC-W50",
+    "aliases": [
+      "DSC-W50"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-w-series",
+    "category": "compact-cameras-dsc-w-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dscw55",
+    "name": "Sony DSC-W55",
+    "aliases": [
+      "DSC-W55"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-w-series",
+    "category": "compact-cameras-dsc-w-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dscw350",
+    "name": "Sony DSC-W350",
+    "aliases": [
+      "DSC-W350"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-w-series",
+    "category": "compact-cameras-dsc-w-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dscw115",
+    "name": "Sony DSC-W115",
+    "aliases": [
+      "DSC-W115"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-w-series",
+    "category": "compact-cameras-dsc-w-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dscst80",
+    "name": "Sony DSC-ST80",
+    "aliases": [
+      "DSC-ST80"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-st-series",
+    "category": "compact-cameras-dsc-st-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dslra390",
+    "name": "Sony DSLR-A390",
+    "aliases": [
+      "DSLR-A390"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-dslr-a300-series",
+    "category": "a-mount-body-dslr-a300-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dslra330",
+    "name": "Sony DSLR-A330",
+    "aliases": [
+      "DSLR-A330"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-dslr-a300-series",
+    "category": "a-mount-body-dslr-a300-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dslra300",
+    "name": "Sony DSLR-A300",
+    "aliases": [
+      "DSLR-A300",
+      "DSLR-A300K",
+      "DSLR-A300X"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-dslr-a300-series",
+    "category": "a-mount-body-dslr-a300-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dslra380",
+    "name": "Sony DSLR-A380",
+    "aliases": [
+      "DSLR-A380"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-dslr-a300-series",
+    "category": "a-mount-body-dslr-a300-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dslra350h",
+    "name": "Sony DSLR-A350H",
+    "aliases": [
+      "DSLR-A350H"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-dslr-a300-series",
+    "category": "a-mount-body-dslr-a300-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-a1",
+    "name": "Sony α1",
+    "aliases": [
+      "ILCE-1"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-ilce-1-series",
+    "category": "e-mount-body-ilce-1-series",
+    "status": "verified"
+  },
+  {
+    "id": "sony-dscs650",
+    "name": "Sony DSC-S650",
+    "aliases": [
+      "DSC-S650"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-s-series",
+    "category": "compact-cameras-dsc-s-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dscs80",
+    "name": "Sony DSC-S80",
+    "aliases": [
+      "DSC-S80"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-s-series",
+    "category": "compact-cameras-dsc-s-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dscs930",
+    "name": "Sony DSC-S930",
+    "aliases": [
+      "DSC-S930"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-s-series",
+    "category": "compact-cameras-dsc-s-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dscs730",
+    "name": "Sony DSC-S730",
+    "aliases": [
+      "DSC-S730"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-s-series",
+    "category": "compact-cameras-dsc-s-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dscs90",
+    "name": "Sony DSC-S90",
+    "aliases": [
+      "DSC-S90"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-s-series",
+    "category": "compact-cameras-dsc-s-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dscs50",
+    "name": "Sony DSC-S50",
+    "aliases": [
+      "DSC-S50"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-s-series",
+    "category": "compact-cameras-dsc-s-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dscs700",
+    "name": "Sony DSC-S700",
+    "aliases": [
+      "DSC-S700"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-s-series",
+    "category": "compact-cameras-dsc-s-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dscs750",
+    "name": "Sony DSC-S750",
+    "aliases": [
+      "DSC-S750"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-s-series",
+    "category": "compact-cameras-dsc-s-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dscs2000",
+    "name": "Sony DSC-S2000",
+    "aliases": [
+      "DSC-S2000"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-s-series",
+    "category": "compact-cameras-dsc-s-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dscs30",
+    "name": "Sony DSC-S30",
+    "aliases": [
+      "DSC-S30"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-s-series",
+    "category": "compact-cameras-dsc-s-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dslra580",
+    "name": "Sony DSLR-A580",
+    "aliases": [
+      "DSLR-A580",
+      "DSLR-A580L",
+      "DSLR-A580Y"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-dslr-a500-series",
+    "category": "a-mount-body-dslr-a500-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dslra550",
+    "name": "Sony DSLR-A550",
+    "aliases": [
+      "DSLR-A550"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-dslr-a500-series",
+    "category": "a-mount-body-dslr-a500-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dslra560",
+    "name": "Sony DSLR-A560",
+    "aliases": [
+      "DSLR-A560",
+      "DSLR-A560L",
+      "DSLR-A560Y"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-dslr-a500-series",
+    "category": "a-mount-body-dslr-a500-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dslra500",
+    "name": "Sony DSLR-A500",
+    "aliases": [
+      "DSLR-A500",
+      "DSLR-A500L",
+      "DSLR-A500Y"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-dslr-a500-series",
+    "category": "a-mount-body-dslr-a500-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-ilce7cm2",
+    "name": "Sony ILCE-7CM2",
+    "aliases": [
+      "ILCE-7CM2"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-ilce-7-series",
+    "category": "e-mount-body-ilce-7-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-a7ii",
+    "name": "Sony α7 II",
+    "aliases": [
+      "ILCE-7M2"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-ilce-7-series",
+    "category": "e-mount-body-ilce-7-series",
+    "status": "verified"
+  },
+  {
+    "id": "sony-a7riv",
+    "name": "Sony α7R IV",
+    "aliases": [
+      "ILCE-7RM4"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-ilce-7-series",
+    "category": "e-mount-body-ilce-7-series",
+    "status": "verified"
+  },
+  {
+    "id": "sony-a7c",
+    "name": "Sony α7C",
+    "aliases": [
+      "ILCE-7C"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-ilce-7-series",
+    "category": "e-mount-body-ilce-7-series",
+    "status": "verified"
+  },
+  {
+    "id": "sony-dscrx1rm3",
+    "name": "Sony DSC-RX1RM3",
+    "aliases": [
+      "DSC-RX1RM3"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series",
+    "category": "compact-cameras-dsc-rx-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dscrx100m6",
+    "name": "Sony DSC-RX100M6",
+    "aliases": [
+      "DSC-RX100M6"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series",
+    "category": "compact-cameras-dsc-rx-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dscrx10m3",
+    "name": "Sony DSC-RX10M3",
+    "aliases": [
+      "DSC-RX10M3"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-rx-series",
+    "category": "compact-cameras-dsc-rx-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dscwx500",
+    "name": "Sony DSC-WX500",
+    "aliases": [
+      "DSC-WX500"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-wx-series",
+    "category": "compact-cameras-dsc-wx-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dscwx220",
+    "name": "Sony DSC-WX220",
+    "aliases": [
+      "DSC-WX220"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-wx-series",
+    "category": "compact-cameras-dsc-wx-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dscwx80",
+    "name": "Sony DSC-WX80",
+    "aliases": [
+      "DSC-WX80"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-wx-series",
+    "category": "compact-cameras-dsc-wx-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dscwx300",
+    "name": "Sony DSC-WX300",
+    "aliases": [
+      "DSC-WX300"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-wx-series",
+    "category": "compact-cameras-dsc-wx-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dscwx60",
+    "name": "Sony DSC-WX60",
+    "aliases": [
+      "DSC-WX60"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-wx-series",
+    "category": "compact-cameras-dsc-wx-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dscwx100",
+    "name": "Sony DSC-WX100",
+    "aliases": [
+      "DSC-WX100"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-wx-series",
+    "category": "compact-cameras-dsc-wx-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dscwx7",
+    "name": "Sony DSC-WX7",
+    "aliases": [
+      "DSC-WX7"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-wx-series",
+    "category": "compact-cameras-dsc-wx-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dscwx200",
+    "name": "Sony DSC-WX200",
+    "aliases": [
+      "DSC-WX200"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-wx-series",
+    "category": "compact-cameras-dsc-wx-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dscwx10",
+    "name": "Sony DSC-WX10",
+    "aliases": [
+      "DSC-WX10"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-wx-series",
+    "category": "compact-cameras-dsc-wx-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dslra450",
+    "name": "Sony DSLR-A450",
+    "aliases": [
+      "DSLR-A450",
+      "DSLR-A450L",
+      "DSLR-A450Y"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-dslr-a400-series",
+    "category": "a-mount-body-dslr-a400-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-nex3n",
+    "name": "Sony NEX-3N",
+    "aliases": [
+      "NEX-3N",
+      "NEX-3NL",
+      "NEX-3NY"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-nex-3-series",
+    "category": "e-mount-body-nex-3-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-nex3",
+    "name": "Sony NEX-3",
+    "aliases": [
+      "NEX-3"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-nex-3-series",
+    "category": "e-mount-body-nex-3-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-nexf3",
+    "name": "Sony NEX-F3",
+    "aliases": [
+      "NEX-F3",
+      "NEX-F3D",
+      "NEX-F3K",
+      "NEX-F3Y"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-nex-3-series",
+    "category": "e-mount-body-nex-3-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-nexc3",
+    "name": "Sony NEX-C3",
+    "aliases": [
+      "NEX-C3",
+      "NEX-C3Y"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-nex-3-series",
+    "category": "e-mount-body-nex-3-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dschx300",
+    "name": "Sony DSC-HX300",
+    "aliases": [
+      "DSC-HX300"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-hx-series",
+    "category": "compact-cameras-dsc-hx-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dschx50",
+    "name": "Sony DSC-HX50",
+    "aliases": [
+      "DSC-HX50"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-hx-series",
+    "category": "compact-cameras-dsc-hx-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dschx90",
+    "name": "Sony DSC-HX90",
+    "aliases": [
+      "DSC-HX90"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-hx-series",
+    "category": "compact-cameras-dsc-hx-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dschx90v",
+    "name": "Sony DSC-HX90V",
+    "aliases": [
+      "DSC-HX90V"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-hx-series",
+    "category": "compact-cameras-dsc-hx-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dschx60",
+    "name": "Sony DSC-HX60",
+    "aliases": [
+      "DSC-HX60"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-hx-series",
+    "category": "compact-cameras-dsc-hx-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dschx80",
+    "name": "Sony DSC-HX80",
+    "aliases": [
+      "DSC-HX80"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-hx-series",
+    "category": "compact-cameras-dsc-hx-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dschx20v",
+    "name": "Sony DSC-HX20V",
+    "aliases": [
+      "DSC-HX20V"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-hx-series",
+    "category": "compact-cameras-dsc-hx-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dschx99",
+    "name": "Sony DSC-HX99",
+    "aliases": [
+      "DSC-HX99"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-hx-series",
+    "category": "compact-cameras-dsc-hx-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dschx60v",
+    "name": "Sony DSC-HX60V",
+    "aliases": [
+      "DSC-HX60V"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-hx-series",
+    "category": "compact-cameras-dsc-hx-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dsct70",
+    "name": "Sony DSC-T70",
+    "aliases": [
+      "DSC-T70"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-t-series",
+    "category": "compact-cameras-dsc-t-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dsct300",
+    "name": "Sony DSC-T300",
+    "aliases": [
+      "DSC-T300"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-t-series",
+    "category": "compact-cameras-dsc-t-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dsct100",
+    "name": "Sony DSC-T100",
+    "aliases": [
+      "DSC-T100"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-t-series",
+    "category": "compact-cameras-dsc-t-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dsct200",
+    "name": "Sony DSC-T200",
+    "aliases": [
+      "DSC-T200"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-t-series",
+    "category": "compact-cameras-dsc-t-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dsct5",
+    "name": "Sony DSC-T5",
+    "aliases": [
+      "DSC-T5"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-t-series",
+    "category": "compact-cameras-dsc-t-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dsct9",
+    "name": "Sony DSC-T9",
+    "aliases": [
+      "DSC-T9"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-t-series",
+    "category": "compact-cameras-dsc-t-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dsct77",
+    "name": "Sony DSC-T77",
+    "aliases": [
+      "DSC-T77"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-t-series",
+    "category": "compact-cameras-dsc-t-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dsct10",
+    "name": "Sony DSC-T10",
+    "aliases": [
+      "DSC-T10"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-t-series",
+    "category": "compact-cameras-dsc-t-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dsct7",
+    "name": "Sony DSC-T7",
+    "aliases": [
+      "DSC-T7"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-t-series",
+    "category": "compact-cameras-dsc-t-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dsct700",
+    "name": "Sony DSC-T700",
+    "aliases": [
+      "DSC-T700"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-t-series",
+    "category": "compact-cameras-dsc-t-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-zve10m2",
+    "name": "Sony ZV-E10M2",
+    "aliases": [
+      "ZV-E10M2"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-zv-e-series",
+    "category": "e-mount-body-zv-e-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-zve1",
+    "name": "Sony ZV-E1",
+    "aliases": [
+      "ZV-E1"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-zv-e-series",
+    "category": "e-mount-body-zv-e-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-zve10m2k",
+    "name": "Sony ZV-E10M2K",
+    "aliases": [
+      "ZV-E10M2K"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-zv-e-series",
+    "category": "e-mount-body-zv-e-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-zve10k",
+    "name": "Sony ZV-E10K",
+    "aliases": [
+      "ZV-E10K"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-zv-e-series",
+    "category": "e-mount-body-zv-e-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-zve10l",
+    "name": "Sony ZV-E10L",
+    "aliases": [
+      "ZV-E10L"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-zv-e-series",
+    "category": "e-mount-body-zv-e-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-zve1l",
+    "name": "Sony ZV-E1L",
+    "aliases": [
+      "ZV-E1L"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-zv-e-series",
+    "category": "e-mount-body-zv-e-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dslra850",
+    "name": "Sony DSLR-A850",
+    "aliases": [
+      "DSLR-A850"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-dslr-a800-series",
+    "category": "a-mount-body-dslr-a800-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dslra850q",
+    "name": "Sony DSLR-A850Q",
+    "aliases": [
+      "DSLR-A850Q"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-dslr-a800-series",
+    "category": "a-mount-body-dslr-a800-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dsctx10",
+    "name": "Sony DSC-TX10",
+    "aliases": [
+      "DSC-TX10"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-tx-series",
+    "category": "compact-cameras-dsc-tx-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dsctx20",
+    "name": "Sony DSC-TX20",
+    "aliases": [
+      "DSC-TX20"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-tx-series",
+    "category": "compact-cameras-dsc-tx-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dsctx5",
+    "name": "Sony DSC-TX5",
+    "aliases": [
+      "DSC-TX5"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-tx-series",
+    "category": "compact-cameras-dsc-tx-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dsctx1",
+    "name": "Sony DSC-TX1",
+    "aliases": [
+      "DSC-TX1"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-tx-series",
+    "category": "compact-cameras-dsc-tx-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dsctx100",
+    "name": "Sony DSC-TX100",
+    "aliases": [
+      "DSC-TX100"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-tx-series",
+    "category": "compact-cameras-dsc-tx-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dsctx200v",
+    "name": "Sony DSC-TX200V",
+    "aliases": [
+      "DSC-TX200V"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-tx-series",
+    "category": "compact-cameras-dsc-tx-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dsctx300v",
+    "name": "Sony DSC-TX300V",
+    "aliases": [
+      "DSC-TX300V"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-tx-series",
+    "category": "compact-cameras-dsc-tx-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dsctx30",
+    "name": "Sony DSC-TX30",
+    "aliases": [
+      "DSC-TX30"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-tx-series",
+    "category": "compact-cameras-dsc-tx-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dsctx55",
+    "name": "Sony DSC-TX55",
+    "aliases": [
+      "DSC-TX55"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-tx-series",
+    "category": "compact-cameras-dsc-tx-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dsctx100v",
+    "name": "Sony DSC-TX100V",
+    "aliases": [
+      "DSC-TX100V"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-tx-series",
+    "category": "compact-cameras-dsc-tx-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dscp200",
+    "name": "Sony DSC-P200",
+    "aliases": [
+      "DSC-P200"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-p-series",
+    "category": "compact-cameras-dsc-p-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dscp73",
+    "name": "Sony DSC-P73",
+    "aliases": [
+      "DSC-P73"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-p-series",
+    "category": "compact-cameras-dsc-p-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dscp100",
+    "name": "Sony DSC-P100",
+    "aliases": [
+      "DSC-P100"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-p-series",
+    "category": "compact-cameras-dsc-p-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dscp43",
+    "name": "Sony DSC-P43",
+    "aliases": [
+      "DSC-P43"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-p-series",
+    "category": "compact-cameras-dsc-p-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dscp10",
+    "name": "Sony DSC-P10",
+    "aliases": [
+      "DSC-P10"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-p-series",
+    "category": "compact-cameras-dsc-p-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dscp150",
+    "name": "Sony DSC-P150",
+    "aliases": [
+      "DSC-P150"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-p-series",
+    "category": "compact-cameras-dsc-p-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dscp72",
+    "name": "Sony DSC-P72",
+    "aliases": [
+      "DSC-P72"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-p-series",
+    "category": "compact-cameras-dsc-p-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dscp93",
+    "name": "Sony DSC-P93",
+    "aliases": [
+      "DSC-P93"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-p-series",
+    "category": "compact-cameras-dsc-p-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dscp120",
+    "name": "Sony DSC-P120",
+    "aliases": [
+      "DSC-P120"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-p-series",
+    "category": "compact-cameras-dsc-p-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dscp41",
+    "name": "Sony DSC-P41",
+    "aliases": [
+      "DSC-P41"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-p-series",
+    "category": "compact-cameras-dsc-p-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dscf828",
+    "name": "Sony DSC-F828",
+    "aliases": [
+      "DSC-F828"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-f-series",
+    "category": "compact-cameras-dsc-f-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dscf1",
+    "name": "Sony DSC-F1",
+    "aliases": [
+      "DSC-F1"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-f-series",
+    "category": "compact-cameras-dsc-f-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dscf505",
+    "name": "Sony DSC-F505",
+    "aliases": [
+      "DSC-F505"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-f-series",
+    "category": "compact-cameras-dsc-f-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dscf505k",
+    "name": "Sony DSC-F505K",
+    "aliases": [
+      "DSC-F505K"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-f-series",
+    "category": "compact-cameras-dsc-f-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dscf505v",
+    "name": "Sony DSC-F505V",
+    "aliases": [
+      "DSC-F505V"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-f-series",
+    "category": "compact-cameras-dsc-f-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dscf55",
+    "name": "Sony DSC-F55",
+    "aliases": [
+      "DSC-F55"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-f-series",
+    "category": "compact-cameras-dsc-f-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dscf55e",
+    "name": "Sony DSC-F55E",
+    "aliases": [
+      "DSC-F55E"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-f-series",
+    "category": "compact-cameras-dsc-f-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dscf55v",
+    "name": "Sony DSC-F55V",
+    "aliases": [
+      "DSC-F55V"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-f-series",
+    "category": "compact-cameras-dsc-f-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dscf77a",
+    "name": "Sony DSC-F77A",
+    "aliases": [
+      "DSC-F77A"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-f-series",
+    "category": "compact-cameras-dsc-f-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-dscf707",
+    "name": "Sony DSC-F707",
+    "aliases": [
+      "DSC-F707"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/compact-cameras-dsc-f-series",
+    "category": "compact-cameras-dsc-f-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-a6000",
+    "name": "Sony α6000",
+    "aliases": [
+      "ILCE-6000"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-ilce-6000-series",
+    "category": "e-mount-body-ilce-6000-series",
+    "status": "verified"
+  },
+  {
+    "id": "sony-ilce6100",
+    "name": "Sony ILCE-6100",
+    "aliases": [
+      "ILCE-6100",
+      "ILCE-6100A"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-ilce-6000-series",
+    "category": "e-mount-body-ilce-6000-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-a6300",
+    "name": "Sony α6300",
+    "aliases": [
+      "ILCE-6300"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-ilce-6000-series",
+    "category": "e-mount-body-ilce-6000-series",
+    "status": "verified"
+  },
+  {
+    "id": "sony-a6600",
+    "name": "Sony α6600",
+    "aliases": [
+      "ILCE-6600"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-ilce-6000-series",
+    "category": "e-mount-body-ilce-6000-series",
+    "status": "verified"
+  },
+  {
+    "id": "sony-a6500",
+    "name": "Sony α6500",
+    "aliases": [
+      "ILCE-6500"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-ilce-6000-series",
+    "category": "e-mount-body-ilce-6000-series",
+    "status": "verified"
+  },
+  {
+    "id": "sony-ilce6400ak",
+    "name": "Sony ILCE-6400AK",
+    "aliases": [
+      "ILCE-6400AK"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-ilce-6000-series",
+    "category": "e-mount-body-ilce-6000-series",
+    "status": "pending"
+  },
+  {
+    "id": "sony-a7riii",
+    "name": "Sony α7R III",
+    "aliases": [
+      "ILCE-7RM3"
+    ],
+    "sourceUrl": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7rm3/specifications",
+    "category": "无反相机",
+    "status": "verified"
+  },
+  {
+    "id": "sony-a7s",
+    "name": "Sony α7S",
+    "aliases": [
+      "ILCE-7S"
+    ],
+    "sourceUrl": "https://www.sony.com.sg/electronics/support/e-mount-body-ilce-7-series/ilce-7s/specifications",
+    "category": "无反相机",
+    "status": "verified"
+  },
+  {
+    "id": "sony-a7r",
+    "name": "Sony α7R",
+    "aliases": [
+      "ILCE-7R"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-ilce-7-series/ilce-7r/specifications",
+    "category": "无反相机",
+    "status": "verified"
+  },
+  {
+    "id": "sony-a7",
+    "name": "Sony α7",
+    "aliases": [
+      "ILCE-7"
+    ],
+    "sourceUrl": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7/specifications",
+    "category": "无反相机",
+    "status": "verified"
+  },
+  {
+    "id": "sony-a7sii",
+    "name": "Sony α7S II",
+    "aliases": [
+      "ILCE-7SM2"
+    ],
+    "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-ilce-7-series/ilce-7sm2/specifications",
+    "category": "无反相机",
+    "status": "verified"
+  },
+  {
+    "id": "sony-a7rii",
+    "name": "Sony α7R II",
+    "aliases": [
+      "ILCE-7RM2"
+    ],
+    "sourceUrl": "https://www.sony.com/electronics/support/e-mount-body/ilce-7rm2/specifications",
+    "category": "无反相机",
+    "status": "verified"
+  }
+]

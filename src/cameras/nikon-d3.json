@@ -1,0 +1,270 @@
+{
+  "id": "nikon-d3",
+  "name": "Nikon D3",
+  "brand": "nikon",
+  "year": null,
+  "format": "全画幅",
+  "type": "单反相机",
+  "megapixels": 12.1,
+  "width": 159.5,
+  "height": 157.0,
+  "depth": 87.5,
+  "description": "Nikon D3，尼康FX全画幅F卡口数码单反相机。",
+  "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d3/spec.html",
+  "verification": "verified",
+  "digital": true,
+  "specGroups": [
+    {
+      "id": "g1",
+      "title": "基本与传感器",
+      "rows": [
+        {
+          "label": "相机类型",
+          "value": "可换镜头数码单反相机",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d3/spec.html"
+        },
+        {
+          "label": "镜头卡口",
+          "value": "尼康F卡口；带AF触点与机身对焦耦合",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d3/spec.html"
+        },
+        {
+          "label": "画幅",
+          "value": "FX全画幅",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d3/spec.html"
+        },
+        {
+          "label": "有效像素",
+          "value": "1210万像素",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d3/spec.html"
+        },
+        {
+          "label": "图像传感器",
+          "value": "36.0×23.9mm CMOS",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d3/spec.html"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "title": "照片与存储",
+      "rows": [
+        {
+          "label": "大尺寸照片",
+          "value": "4256×2832像素（FX画幅）",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d3/spec.html"
+        },
+        {
+          "label": "中尺寸照片",
+          "value": "3184×2120像素（FX画幅）",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d3/spec.html"
+        },
+        {
+          "label": "小尺寸照片",
+          "value": "2128×1416像素（FX画幅）",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d3/spec.html"
+        },
+        {
+          "label": "存储介质",
+          "value": "CompactFlash、Microdrive；支持UDMA",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d3/spec.html"
+        },
+        {
+          "label": "RAW记录",
+          "value": "12/14位RAW；无损压缩、压缩、未压缩可选",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d3/spec.html"
+        },
+        {
+          "label": "JPEG画质",
+          "value": "JPEG Baseline；FINE、NORMAL、BASIC，压缩率约1/4、1/8、1/16",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d3/spec.html"
+        },
+        {
+          "label": "同时记录",
+          "value": "RAW + JPEG",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d3/spec.html"
+        },
+        {
+          "label": "TIFF记录",
+          "value": "支持RGB TIFF",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d3/spec.html"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "title": "取景与显示",
+      "rows": [
+        {
+          "label": "光学取景器",
+          "value": "眼平五棱镜光学取景器",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d3/spec.html"
+        },
+        {
+          "label": "取景器视野率",
+          "value": "FX约100%；DX约97%；5:4上下约100%、左右约97%",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d3/spec.html"
+        },
+        {
+          "label": "取景器放大倍率",
+          "value": "约0.7倍（50mm f/1.4镜头、无限远、屈光度−1.0m⁻¹）",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d3/spec.html"
+        },
+        {
+          "label": "眼点距离",
+          "value": "18mm（屈光度−1.0m⁻¹）",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d3/spec.html"
+        },
+        {
+          "label": "屈光度调节",
+          "value": "-3～+1m⁻¹",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d3/spec.html"
+        },
+        {
+          "label": "显示屏",
+          "value": "3英寸TFT液晶，约92万点",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d3/spec.html"
+        },
+        {
+          "label": "反光镜",
+          "value": "快速回位式",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d3/spec.html"
+        },
+        {
+          "label": "屏幕亮度",
+          "value": "可调节",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d3/spec.html"
+        }
+      ]
+    },
+    {
+      "id": "g4",
+      "title": "快门与驱动",
+      "rows": [
+        {
+          "label": "快门类型",
+          "value": "电子控制纵走式焦平面快门",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d3/spec.html"
+        },
+        {
+          "label": "快门速度",
+          "value": "1/8000～30秒；B门",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d3/spec.html"
+        },
+        {
+          "label": "闪光同步速度",
+          "value": "1/250秒及更慢快门",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d3/spec.html"
+        },
+        {
+          "label": "自拍延时",
+          "value": "2、5、10、20秒",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d3/spec.html"
+        },
+        {
+          "label": "连拍速度",
+          "value": "FX与5:4约9张/秒；DX约9～11张/秒；条件：AF-C、S/M模式、快门1/250秒或更快，其他默认；使用EN-EL4a/EN-EL4或EH-6电源",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d3/spec.html"
+        }
+      ]
+    },
+    {
+      "id": "g5",
+      "title": "曝光与感光度",
+      "rows": [
+        {
+          "label": "曝光模式",
+          "value": "P程序自动、S快门优先、A光圈优先、M手动",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d3/spec.html"
+        },
+        {
+          "label": "曝光补偿",
+          "value": "±5EV；支持1/3、1/2EV步长，及1EV步长",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d3/spec.html"
+        },
+        {
+          "label": "感光度",
+          "value": "ISO 200～6400；可扩展至等效ISO 100～25600",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d3/spec.html"
+        },
+        {
+          "label": "取景器测光",
+          "value": "TTL全开光圈测光；1005像素RGB传感器",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d3/spec.html"
+        },
+        {
+          "label": "测光模式",
+          "value": "矩阵、中央重点、点测光",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d3/spec.html"
+        },
+        {
+          "label": "白平衡",
+          "value": "自动、预设手动白平衡；白炽灯、荧光灯、晴天、闪光、阴天、阴影等选项；支持色温设置",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d3/spec.html"
+        },
+        {
+          "label": "曝光锁定",
+          "value": "使用AE/AF锁定按钮锁定测得的曝光值",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d3/spec.html"
+        }
+      ]
+    },
+    {
+      "id": "g6",
+      "title": "自动对焦",
+      "rows": [
+        {
+          "label": "取景器自动对焦",
+          "value": "TTL相位检测；Multi-CAM 3500FX",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d3/spec.html"
+        },
+        {
+          "label": "对焦点",
+          "value": "51点",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d3/spec.html"
+        },
+        {
+          "label": "对焦锁定",
+          "value": "AF-S下半按快门，或使用AE/AF锁定按钮",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d3/spec.html"
+        },
+        {
+          "label": "取景器AF检测范围",
+          "value": "-1～+19EV（ISO 100、20℃）",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d3/spec.html"
+        }
+      ]
+    },
+    {
+      "id": "g7",
+      "title": "机身与连接",
+      "rows": [
+        {
+          "label": "尺寸（宽×高×深）",
+          "value": "约159.5×157×87.5mm",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d3/spec.html"
+        },
+        {
+          "label": "重量",
+          "value": "约1240g（不含电池、存储卡等附件）",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d3/spec.html"
+        },
+        {
+          "label": "电池",
+          "value": "EN-EL4a / EN-EL4锂离子充电电池，使用1块",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d3/spec.html"
+        },
+        {
+          "label": "USB接口",
+          "value": "Hi-Speed USB",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d3/spec.html"
+        },
+        {
+          "label": "三脚架接口",
+          "value": "1/4英寸（ISO 1222）",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d3/spec.html"
+        }
+      ]
+    }
+  ]
+}

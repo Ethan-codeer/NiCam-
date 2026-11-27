@@ -1,0 +1,253 @@
+{
+  "id": "sony-rx100ii",
+  "name": "Sony RX100 II",
+  "brand": "sony",
+  "year": null,
+  "format": "1 英寸",
+  "type": "固定镜头相机",
+  "megapixels": 20.2,
+  "width": 101.6,
+  "height": 58.1,
+  "depth": 38.3,
+  "description": "索尼1 英寸固定镜头数码相机。技术参数整理自索尼官方规格页。",
+  "sourceUrl": "https://www.sony.ie/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m2/specifications",
+  "verification": "verified",
+  "digital": true,
+  "specGroups": [
+    {
+      "id": "sensor",
+      "title": "传感器",
+      "rows": [
+        {
+          "label": "有效像素",
+          "value": "约 20.2 Megapixels",
+          "sourceUrl": "https://www.sony.ie/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m2/specifications"
+        },
+        {
+          "label": "传感器类型",
+          "value": "1.0\" 型 (13.2 x 8.8mm) Exmor R™ CMOS 传感器",
+          "sourceUrl": "https://www.sony.ie/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m2/specifications"
+        }
+      ]
+    },
+    {
+      "id": "lens",
+      "title": "镜头与卡口",
+      "rows": [
+        {
+          "label": "镜头类型",
+          "value": "ZEISS Vario Sonnar T* Lens",
+          "sourceUrl": "https://www.sony.ie/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m2/specifications"
+        },
+        {
+          "label": "光学变焦",
+          "value": "3.6x",
+          "sourceUrl": "https://www.sony.ie/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m2/specifications"
+        },
+        {
+          "label": "等效焦距及视角",
+          "value": "75deg.-24deg.(28-100mm 1) 2",
+          "sourceUrl": "https://www.sony.ie/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m2/specifications"
+        },
+        {
+          "label": "实际焦距",
+          "value": "f=10.4-37.1 mm",
+          "sourceUrl": "https://www.sony.ie/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m2/specifications"
+        },
+        {
+          "label": "对焦距离（自镜头前端）",
+          "value": "5 cm - 无限远 (W), 0.55 m - 无限远 (T)",
+          "sourceUrl": "https://www.sony.ie/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m2/specifications"
+        },
+        {
+          "label": "最大光圈",
+          "value": "F1.8 (W) - 4.9 (T)",
+          "sourceUrl": "https://www.sony.ie/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m2/specifications"
+        }
+      ]
+    },
+    {
+      "id": "screen",
+      "title": "显示屏",
+      "rows": [
+        {
+          "label": "显示屏规格",
+          "value": "3.0'' (7.5 cm) (4:3) / 1,228,800 点 / Xtra Fine / TFT LCD",
+          "sourceUrl": "https://www.sony.ie/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m2/specifications"
+        }
+      ]
+    },
+    {
+      "id": "finder",
+      "title": "电子取景器",
+      "rows": [
+        {
+          "label": "取景器",
+          "value": "Optional (sold separately)",
+          "sourceUrl": "https://www.sony.ie/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m2/specifications"
+        }
+      ]
+    },
+    {
+      "id": "camera",
+      "title": "拍摄功能",
+      "rows": [
+        {
+          "label": "最高连拍速度（最大像素）",
+          "value": "最高约 10 张／秒",
+          "sourceUrl": "https://www.sony.ie/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m2/specifications"
+        },
+        {
+          "label": "照片 ISO 感光度",
+          "value": "ISO 160–25600",
+          "sourceUrl": "https://www.sony.ie/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m2/specifications"
+        },
+        {
+          "label": "图像处理器",
+          "value": "BIONZ™",
+          "sourceUrl": "https://www.sony.ie/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m2/specifications"
+        }
+      ]
+    },
+    {
+      "id": "flash",
+      "title": "闪光",
+      "rows": [
+        {
+          "label": "闪光灯类型",
+          "value": "内置，自动弹起",
+          "sourceUrl": "https://www.sony.ie/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m2/specifications"
+        },
+        {
+          "label": "闪光范围",
+          "value": "ISO 自动：广角约 0.3–15.0m；长焦约 0.55–5.7m",
+          "sourceUrl": "https://www.sony.com/electronics/support/res/manuals/4465/44659733M.pdf"
+        }
+      ]
+    },
+    {
+      "id": "recording",
+      "title": "影像记录",
+      "rows": [
+        {
+          "label": "NTSC 视频模式",
+          "value": "AVCHD (最多 1,920 x 1,080/50p at 28Mbps) / MP4 (最多 1,440 x 1,080/25张／秒 at 12Mbps) / VGA (最多 VGA 640 x 480/25p at 3Mbps)",
+          "sourceUrl": "https://www.sony.ie/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m2/specifications"
+        },
+        {
+          "label": "照片格式",
+          "value": "JPEG、RAW（Sony ARW 2.3）；兼容 DPOF",
+          "sourceUrl": "https://www.sony.com/electronics/support/res/manuals/4465/44659733M.pdf"
+        },
+        {
+          "label": "MP4 视频编码",
+          "value": "MPEG-4 AVC/H.264",
+          "sourceUrl": "https://www.sony.com/electronics/support/res/manuals/4465/44659733M.pdf"
+        },
+        {
+          "label": "AVCHD 音频",
+          "value": "Dolby Digital 双声道",
+          "sourceUrl": "https://www.sony.com/electronics/support/res/manuals/4465/44659733M.pdf"
+        },
+        {
+          "label": "MP4 音频",
+          "value": "MPEG-4 AAC-LC 双声道",
+          "sourceUrl": "https://www.sony.com/electronics/support/res/manuals/4465/44659733M.pdf"
+        },
+        {
+          "label": "存储介质",
+          "value": "Memory Stick XC Duo、PRO Duo、Micro、SD、microSD 存储卡",
+          "sourceUrl": "https://www.sony.com/electronics/support/res/manuals/4465/44659733M.pdf"
+        }
+      ]
+    },
+    {
+      "id": "interface",
+      "title": "接口",
+      "rows": [
+        {
+          "label": "输入输出接口",
+          "value": "Multi/Micro USB Terminal, Hi-Speed USB (USB 2.0), Micro HDMI 4, Multi Interface Shoe",
+          "sourceUrl": "https://www.sony.ie/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m2/specifications"
+        },
+        {
+          "label": "无线连接",
+          "value": "Wi-Fi, NFC 开启e-touch functionality",
+          "sourceUrl": "https://www.sony.ie/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m2/specifications"
+        },
+        {
+          "label": "无线局域网标准",
+          "value": "IEEE 802.11b/g/n，2.4GHz",
+          "sourceUrl": "https://www.sony.com/electronics/support/res/manuals/4465/44659733M.pdf"
+        },
+        {
+          "label": "无线安全协议",
+          "value": "WEP、WPA-PSK、WPA2-PSK",
+          "sourceUrl": "https://www.sony.com/electronics/support/res/manuals/4465/44659733M.pdf"
+        },
+        {
+          "label": "NFC 标准",
+          "value": "NFC Forum Type 3 Tag",
+          "sourceUrl": "https://www.sony.com/electronics/support/res/manuals/4465/44659733M.pdf"
+        }
+      ]
+    },
+    {
+      "id": "power",
+      "title": "电源",
+      "rows": [
+        {
+          "label": "照片续航（CIPA）",
+          "value": "最多 350 张 / 175 分钟",
+          "sourceUrl": "https://www.sony.ie/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m2/specifications"
+        },
+        {
+          "label": "电池型号",
+          "value": "可充电电池 NP-BX1",
+          "sourceUrl": "https://www.sony.ie/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m2/specifications"
+        }
+      ]
+    },
+    {
+      "id": "body",
+      "title": "机身",
+      "rows": [
+        {
+          "label": "尺寸（宽×高×深）",
+          "value": "101.6 x 58.1 x 38.3 mm",
+          "sourceUrl": "https://www.sony.ie/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m2/specifications"
+        },
+        {
+          "label": "重量（CIPA）",
+          "value": "254 g (仅机身), 281 g (含电池及存储卡)",
+          "sourceUrl": "https://www.sony.ie/electronics/support/compact-cameras-dsc-rx-series/dsc-rx100m2/specifications"
+        },
+        {
+          "label": "工作温度",
+          "value": "0–40℃",
+          "sourceUrl": "https://www.sony.com/electronics/support/res/manuals/4465/44659733M.pdf"
+        },
+        {
+          "label": "储存温度",
+          "value": "−20–60℃",
+          "sourceUrl": "https://www.sony.com/electronics/support/res/manuals/4465/44659733M.pdf"
+        },
+        {
+          "label": "内置麦克风",
+          "value": "立体声",
+          "sourceUrl": "https://www.sony.com/electronics/support/res/manuals/4465/44659733M.pdf"
+        },
+        {
+          "label": "内置扬声器",
+          "value": "单声道",
+          "sourceUrl": "https://www.sony.com/electronics/support/res/manuals/4465/44659733M.pdf"
+        },
+        {
+          "label": "拍摄功耗",
+          "value": "约 1.5W",
+          "sourceUrl": "https://www.sony.com/electronics/support/res/manuals/4465/44659733M.pdf"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,531 @@
+{
+  "id": "canon-10d",
+  "name": "Canon EOS 10D",
+  "brand": "canon",
+  "year": 2003,
+  "format": "APS-C",
+  "type": "单反相机",
+  "megapixels": 6.3,
+  "width": 149.7,
+  "height": 107.5,
+  "depth": 75.0,
+  "description": "Canon EOS 10D，APS-C可换镜头数码相机。",
+  "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html",
+  "verification": "verified",
+  "digital": true,
+  "specGroups": [
+    {
+      "id": "museum-1",
+      "title": "类型",
+      "rows": [
+        {
+          "label": "类型",
+          "value": "带有内置闪光灯的自动对焦/自动曝光单镜头反光式数码相机",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        },
+        {
+          "label": "记录媒体",
+          "value": "1型和2型CF卡",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        },
+        {
+          "label": "图像尺寸",
+          "value": "约22.7 mm×15.1 mm",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        },
+        {
+          "label": "兼容镜头",
+          "value": "佳能EF镜头；(35mm等效焦距约为标示焦距的1.6倍。)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        },
+        {
+          "label": "镜头卡口",
+          "value": "佳能EF卡口",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-2",
+      "title": "图像感应器",
+      "rows": [
+        {
+          "label": "类型",
+          "value": "高灵敏度、高分辨率、单片CMOS图像感应器",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        },
+        {
+          "label": "像素",
+          "value": "有效像素：约630万像素(3088×2056)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        },
+        {
+          "label": "总像素",
+          "value": "约650万像素(3152×2068)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        },
+        {
+          "label": "长宽比",
+          "value": "3:2",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        },
+        {
+          "label": "色彩滤镜系统",
+          "value": "RGB原色滤镜",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        },
+        {
+          "label": "低通滤镜",
+          "value": "位于图像感应器的前面，不可取下",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-3",
+      "title": "记录系统",
+      "rows": [
+        {
+          "label": "记录格式",
+          "value": "JPEG(设置Adobe RGB时除外)支持；相机文件系统的设计规则和RAW",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        },
+        {
+          "label": "图像格式",
+          "value": "JPEG和RAW(12位)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        },
+        {
+          "label": "文件大小",
+          "value": "(1) 大/精细：约2.4 MB (3072×2048像素)； (2) 大/普通：约1.2 MB (3072×2048像素)； (3) 中/精细：约1.3 MB (2048×1360像素)； (4) 中/普通：约0.7 MB (2048×1360像素)； (5) 小/精细：约0.8MB (1536×1024像素)； (6) 小/普通：约0.4 MB (1536×1024像素)； (7) RAW (3072×2048像素)； RAW +小/普通：约6.0 MB； RAW +小/精细：约6.4 MB； RAW +中/普通：约6.2 MB； RAW +中/精细：约6.8 MB； RAW +大/普通：约6.7 MB； RAW +大/精细：约8.0 MB * 文件准确大小取决于被摄体和ISO感光度。",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        },
+        {
+          "label": "文件编号",
+          "value": "连续编号，自动重设",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        },
+        {
+          "label": "色彩空间",
+          "value": "sRGB，Adobe RGB；可以设置标准参数和最多三套的自定义处理参数(4项，每项有5个设置)。",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-4",
+      "title": "处理参数",
+      "rows": [
+        {
+          "label": "接口",
+          "value": "USB (使用专用电缆)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-5",
+      "title": "白平衡",
+      "rows": [
+        {
+          "label": "设置",
+          "value": "自动、日光、阴影、阴天、钨丝灯、荧光灯、闪光灯、手动、色温设置",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        },
+        {
+          "label": "自动白平衡",
+          "value": "使用图像感应器的自动白平衡",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        },
+        {
+          "label": "色温补偿",
+          "value": "白平衡包围曝光：±3级(以整级为增量)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-6",
+      "title": "取景器",
+      "rows": [
+        {
+          "label": "类型",
+          "value": "眼平五棱镜",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        },
+        {
+          "label": "视野率",
+          "value": "配合有效像素的视野率：水平和垂直方向上为95%",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        },
+        {
+          "label": "放大倍率",
+          "value": "约0.88倍(50mm镜头无限远处屈光度为－1dpt.)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        },
+        {
+          "label": "眼点",
+          "value": "约20 mm",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        },
+        {
+          "label": "屈光度调整范围",
+          "value": "约－3.0到+1.0 dpt",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        },
+        {
+          "label": "对焦屏幕",
+          "value": "固定式新激光磨砂屏",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        },
+        {
+          "label": "反光镜",
+          "value": "快回式半透明反光镜；(透光率:反光率为40:60，使用EF 600mm f/4或更短镜头时，无取景器变黑情况)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        },
+        {
+          "label": "取景器信息",
+          "value": "自动对焦(自动对焦点、合焦确认指示灯)，曝光(快门速度、光圈值、手动曝光、自动曝光锁定、曝光补偿量、自动包围曝光量、局部测光区域)，闪光(闪光灯准备就绪、消除红眼灯开、高速同步、闪光曝光锁定、闪光曝光补偿量)，警告(曝光警告、错误闪光曝光锁定警告、CF卡已满警告、CF卡错误警告、无CF卡警告、处理中)，每次连拍的最大拍摄数量，剩余可拍摄数量、景深预视：使用景深预视按钮启用",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-7",
+      "title": "自动对焦",
+      "rows": [
+        {
+          "label": "类型",
+          "value": "使用CMOS图像感应器的TTL-CT-SIR；(TTL双重图像相位校验)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        },
+        {
+          "label": "自动对焦点",
+          "value": "7",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        },
+        {
+          "label": "自动对焦工作范围",
+          "value": "EV 0.5－18(温度20℃，ISO 100)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        },
+        {
+          "label": "对焦模式",
+          "value": "单次自动对焦、人工智能伺服自动对焦、人工智能自动对焦、手动对焦(MF)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        },
+        {
+          "label": "自动对焦点选择",
+          "value": "自动选择、手动选择、注册对焦点",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        },
+        {
+          "label": "活动自动对焦点指示",
+          "value": "在取景器中叠加显示并在液晶面板上进行提示",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        },
+        {
+          "label": "自动对焦辅助光",
+          "value": "频闪辅助光",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        },
+        {
+          "label": "有效范围",
+          "value": "在中央约4.0m (约13.1英尺)，非中央约3.5m (约11.5英尺)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-8",
+      "title": "曝光控制",
+      "rows": [
+        {
+          "label": "测光系统",
+          "value": "采用硅光电管的35区TTL全开光圈测光； (1) 评价测光(可与任意自动对焦点联动)； (2) 局部测光(在中央约占取景器面积9%)； (3) 中央重点平均测光",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        },
+        {
+          "label": "测光范围",
+          "value": "EV 1－20 (温度20℃，50mm f/1.4镜头，ISO 100)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        },
+        {
+          "label": "曝光控制系统",
+          "value": "程序自动曝光(全自动、人像、风光、近摄、运动、夜景人像、闪光灯关闭、程序)，快门优先自动曝光，光圈优先自动曝光，景深自动曝光，手动曝光，E-TTL自动闪光",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        },
+        {
+          "label": "ISO感光度",
+          "value": "基本拍摄区模式：自动",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        },
+        {
+          "label": "创意拍摄区模式",
+          "value": "相当于ISO 100、200、400、800、1600和ISO感光度扩展的ISO 3200。",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        },
+        {
+          "label": "曝光补偿",
+          "value": "自动包围曝光：±2级，以1/2或1/3级为增量",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        },
+        {
+          "label": "手动",
+          "value": "±2级，以1/2或1/3级为增量(可与AEB组合)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        },
+        {
+          "label": "自动曝光锁定",
+          "value": "自动：合焦后，在可评价测光的“单次自动对焦”模式中应用。",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        },
+        {
+          "label": "手动",
+          "value": "使用自动曝光锁定按钮应用。",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-9",
+      "title": "快门",
+      "rows": [
+        {
+          "label": "类型",
+          "value": "电子控制焦平面快门",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        },
+        {
+          "label": "快门速度",
+          "value": "1/4000－30秒(以1/2或1/3级为增量)，B门，闪光同步速度为1/200秒。",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        },
+        {
+          "label": "快门释放",
+          "value": "轻触式电磁释放",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        },
+        {
+          "label": "自拍器",
+          "value": "约10秒延迟",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        },
+        {
+          "label": "遥控",
+          "value": "N3型遥控",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-10",
+      "title": "内置闪光灯",
+      "rows": [
+        {
+          "label": "类型",
+          "value": "自动弹出E-TTL自动闪光灯(可收起)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        },
+        {
+          "label": "闪光指数",
+          "value": "约13(ISO 100，以m为单位)，约43(ISO 100，以英尺为单位)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        },
+        {
+          "label": "回电时间",
+          "value": "约3秒",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        },
+        {
+          "label": "闪光灯准备就绪指示",
+          "value": "取景器中闪光灯准备就绪图标亮起",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        },
+        {
+          "label": "闪光灯覆盖率",
+          "value": "覆盖约18mm镜头视角",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        },
+        {
+          "label": "闪光测光系统",
+          "value": "E-TTL自动闪光(与所有自动对焦点联动)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        },
+        {
+          "label": "闪光曝光补偿",
+          "value": "±2级，以1/2和1/3级为增量",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-11",
+      "title": "外接闪光灯",
+      "rows": [
+        {
+          "label": "EOS专用闪光灯",
+          "value": "佳能Speedlite EX系列E-TTL自动闪光灯",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        },
+        {
+          "label": "PC端子",
+          "value": "提供",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-12",
+      "title": "驱动系统",
+      "rows": [
+        {
+          "label": "驱动模式",
+          "value": "单张、连拍、自拍器",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        },
+        {
+          "label": "连拍速度",
+          "value": "最高约3张/秒(速度为1/250秒或更快)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        },
+        {
+          "label": "最大连拍数量连拍",
+          "value": "约9张",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-13",
+      "title": "液晶监视器",
+      "rows": [
+        {
+          "label": "类型",
+          "value": "TFT彩色液晶监视器",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        },
+        {
+          "label": "屏幕尺寸",
+          "value": "约1.8英寸",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        },
+        {
+          "label": "点数",
+          "value": "约118,000点",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        },
+        {
+          "label": "图像视野率",
+          "value": "配合有效像素视野率约100%",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        },
+        {
+          "label": "亮度控制",
+          "value": "5级",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-14",
+      "title": "回放",
+      "rows": [
+        {
+          "label": "图像显示格式",
+          "value": "单张图像、单张图像(信息)、放大显示(约1.5－10倍，15级，可以连续显示放大的图像)、九张图像索引、自动播放、图像旋转、跳转",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        },
+        {
+          "label": "高光警告",
+          "value": "在单张图像和单张图像(信息)模式下，不包含图像信息的过度曝光高亮部分将闪烁",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-17",
+      "title": "菜单",
+      "rows": [
+        {
+          "label": "菜单种类",
+          "value": "拍摄菜单：红色；回放菜单：蓝色；设置菜单：黄色",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        },
+        {
+          "label": "液晶监视器语言",
+          "value": "提供12种语言(英语、德语、法语、荷兰语、丹麦语、芬兰语、意大利语、挪威语、瑞典语、西班牙语、简体中文和日语)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        },
+        {
+          "label": "固件升级",
+          "value": "可由用户升级",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-19",
+      "title": "电源",
+      "rows": [
+        {
+          "label": "电池",
+          "value": "一块BP-511/BP-512电池 * 可通过直流电连接器提供交流电。",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        },
+        {
+          "label": "电池可拍摄张数／温度",
+          "value": "拍摄条件",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        },
+        {
+          "label": "不使用闪光灯",
+          "value": "50%使用闪光灯",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        },
+        {
+          "label": "20 ℃ / 68 ℉／约650张",
+          "value": "约500张",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        },
+        {
+          "label": "0℃ / 32℉／约500张",
+          "value": "约400张",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html",
+          "condition": "* 上述数值是在使用充满电的BP-511/BP-512电池的情况下获得的。"
+        },
+        {
+          "label": "电量检查",
+          "value": "自动",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        },
+        {
+          "label": "节电",
+          "value": "提供。在1、2、4、8、15或30分钟后关闭电源",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        },
+        {
+          "label": "日期/时间后备电池",
+          "value": "一块CR2025锂电池",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-20",
+      "title": "尺寸及重量",
+      "rows": [
+        {
+          "label": "尺寸(宽×高×厚)",
+          "value": "约149.7×107.5×75.0 mm(约5.9×4.2×3.0英寸)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        },
+        {
+          "label": "重量",
+          "value": "约790 g (约27.9 oz)(仅机身)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+        }
+      ]
+    }
+  ]
+}

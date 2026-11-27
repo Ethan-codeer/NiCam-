@@ -1,0 +1,387 @@
+{
+  "id": "sony-nex6",
+  "name": "Sony NEX-6",
+  "brand": "sony",
+  "year": null,
+  "format": "APS-C",
+  "type": "无反相机",
+  "megapixels": 16.1,
+  "width": 119.9,
+  "height": 66.9,
+  "depth": 42.6,
+  "description": "索尼APS-C可换镜头数码相机。技术参数整理自索尼官方规格页。",
+  "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-nex-6-series/nex-6/specifications",
+  "verification": "verified",
+  "digital": true,
+  "specGroups": [
+    {
+      "id": "lens",
+      "title": "镜头与卡口",
+      "rows": [
+        {
+          "label": "Sony E 卡口",
+          "value": "支持",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-nex-6-series/nex-6/specifications"
+        },
+        {
+          "label": "Sony A 卡口",
+          "value": "不支持",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-nex-6-series/nex-6/specifications"
+        }
+      ]
+    },
+    {
+      "id": "sensor",
+      "title": "传感器",
+      "rows": [
+        {
+          "label": "传感器类型",
+          "value": "CMOS 传感器",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-nex-6-series/nex-6/specifications"
+        },
+        {
+          "label": "彩色滤镜",
+          "value": "R, G, B, Primary color",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-nex-6-series/nex-6/specifications"
+        },
+        {
+          "label": "传感器尺寸",
+          "value": "23.5 x 15.6mm (APS-C size)",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-nex-6-series/nex-6/specifications"
+        },
+        {
+          "label": "防尘涂层",
+          "value": "光学滤镜防尘涂层及超声波振动除尘",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-nex-6-series/nex-6/specifications"
+        }
+      ]
+    },
+    {
+      "id": "camera",
+      "title": "拍摄功能",
+      "rows": [
+        {
+          "label": "有效像素",
+          "value": "约 16.1",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-nex-6-series/nex-6/specifications"
+        },
+        {
+          "label": "白平衡包围",
+          "value": "不支持",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-nex-6-series/nex-6/specifications"
+        },
+        {
+          "label": "ISO 感光度",
+          "value": "ISO100 - 25600 等效",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-nex-6-series/nex-6/specifications"
+        },
+        {
+          "label": "白平衡色温范围",
+          "value": "支持 (G7 至 M7,15 档) (A7 至 B7,15 档)",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-nex-6-series/nex-6/specifications"
+        },
+        {
+          "label": "白平衡预设",
+          "value": "自动、日光、阴影、阴天、白炽灯、荧光灯、闪光灯、色温及滤镜、自定义",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-nex-6-series/nex-6/specifications"
+        },
+        {
+          "label": "总像素",
+          "value": "约 16.7",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-nex-6-series/nex-6/specifications"
+        }
+      ]
+    },
+    {
+      "id": "stabilization",
+      "title": "防抖",
+      "rows": [
+        {
+          "label": "机身防抖效果",
+          "value": "不支持",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-nex-6-series/nex-6/specifications"
+        },
+        {
+          "label": "传感器位移防抖",
+          "value": "不支持",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-nex-6-series/nex-6/specifications"
+        }
+      ]
+    },
+    {
+      "id": "focus",
+      "title": "自动对焦",
+      "rows": [
+        {
+          "label": "对焦点",
+          "value": "99 点(相位检测 AF)/25 点(conotrast-detection AF)",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-nex-6-series/nex-6/specifications"
+        },
+        {
+          "label": "自动对焦模式",
+          "value": "单次 AF, 连续 AF",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-nex-6-series/nex-6/specifications"
+        },
+        {
+          "label": "对焦辅助灯",
+          "value": "支持 (内置 LED)",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-nex-6-series/nex-6/specifications"
+        },
+        {
+          "label": "自动对焦范围（ISO 100）",
+          "value": "0 至 20 (相当于 ISO 100 安装 F2.8 镜头)",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-nex-6-series/nex-6/specifications"
+        }
+      ]
+    },
+    {
+      "id": "exposure",
+      "title": "曝光与测光",
+      "rows": [
+        {
+          "label": "自动曝光包围",
+          "value": "3 张；步长 1/3 或 2/3EV",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-nex-6-series/nex-6/specifications"
+        },
+        {
+          "label": "自动曝光锁定",
+          "value": "支持半按快门或 AEL 按钮锁定",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-nex-6-series/nex-6/specifications"
+        },
+        {
+          "label": "测光系统",
+          "value": "1200-zone evaluative metering",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-nex-6-series/nex-6/specifications"
+        },
+        {
+          "label": "曝光补偿",
+          "value": "支持 (+/-3EV 采用 1/3 EV 步长)",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-nex-6-series/nex-6/specifications"
+        }
+      ]
+    },
+    {
+      "id": "shutter",
+      "title": "快门",
+      "rows": [
+        {
+          "label": "快门速度",
+          "value": "1/4000 - 30 及 B 门",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-nex-6-series/nex-6/specifications"
+        },
+        {
+          "label": "快门结构",
+          "value": "电子控制纵走式焦平面快门",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-nex-6-series/nex-6/specifications"
+        },
+        {
+          "label": "闪光同步速度",
+          "value": "1/160",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-nex-6-series/nex-6/specifications"
+        }
+      ]
+    },
+    {
+      "id": "flash",
+      "title": "闪光",
+      "rows": [
+        {
+          "label": "闪光测光方式",
+          "value": "Pre-flash TTL",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-nex-6-series/nex-6/specifications"
+        },
+        {
+          "label": "闪光模式",
+          "value": "关闭闪光, 自动闪光, 强制闪光, 慢速同步, 后帘同步,无线闪光 (需外置闪光灯，另购)",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-nex-6-series/nex-6/specifications"
+        },
+        {
+          "label": "闪光补偿",
+          "value": "+/-2.0 EV (1/3 EV 步长)",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-nex-6-series/nex-6/specifications"
+        },
+        {
+          "label": "闪光灯类型",
+          "value": "内置闪光灯",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-nex-6-series/nex-6/specifications"
+        }
+      ]
+    },
+    {
+      "id": "finder",
+      "title": "电子取景器",
+      "rows": [
+        {
+          "label": "取景视野率",
+          "value": "100%",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-nex-6-series/nex-6/specifications"
+        },
+        {
+          "label": "眼点距离",
+          "value": "约 23mm 自接目镜起, 21mm 自目镜框起 at -1m-1(屈光度)",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-nex-6-series/nex-6/specifications"
+        },
+        {
+          "label": "取景倍率（50mm，无限远）",
+          "value": "约 1.09x 使用 50mm 镜头，对焦无限远, -1m-1 (屈光度)",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-nex-6-series/nex-6/specifications"
+        },
+        {
+          "label": "屈光度调节",
+          "value": "-4m-1 至 +1.0m",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-nex-6-series/nex-6/specifications"
+        },
+        {
+          "label": "取景器类型",
+          "value": "XGA OLED Tru-Finder",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-nex-6-series/nex-6/specifications"
+        }
+      ]
+    },
+    {
+      "id": "screen",
+      "title": "显示屏",
+      "rows": [
+        {
+          "label": "显示屏点数",
+          "value": "921.600",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-nex-6-series/nex-6/specifications"
+        },
+        {
+          "label": "显示屏尺寸",
+          "value": "7.5cm(3.0型)",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-nex-6-series/nex-6/specifications"
+        },
+        {
+          "label": "显示屏类型",
+          "value": "广域 型 TFT",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-nex-6-series/nex-6/specifications"
+        }
+      ]
+    },
+    {
+      "id": "recording",
+      "title": "影像记录",
+      "rows": [
+        {
+          "label": "视频编码",
+          "value": "MPEG-4 AVC (H.264)",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-nex-6-series/nex-6/specifications"
+        },
+        {
+          "label": "照片画质选项",
+          "value": "RAW, RAW + JPEG, JPEG 精细, JPEG 标准",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-nex-6-series/nex-6/specifications"
+        },
+        {
+          "label": "MP4 视频模式",
+          "value": "1440 x 1080(25张／秒, 12 Mbps), VGA(640 x 480, 25张／秒. 3Mbps)",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-nex-6-series/nex-6/specifications"
+        },
+        {
+          "label": "视频记录格式",
+          "value": "AVCHD / MP4",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-nex-6-series/nex-6/specifications"
+        },
+        {
+          "label": "记录格式",
+          "value": "JPEG (DCF Ver. 2.0, Exif Ver.2.3, MPF Baseline 兼容), RAW (Sony ARW 2.3 格式)",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-nex-6-series/nex-6/specifications"
+        },
+        {
+          "label": "AVCHD 视频模式",
+          "value": "1920 x 1080(50p, 28M, PS), 1920 x 1080(50i, 24M FX), 1920 x 1080(50i, 17M FH), 1920 x 1080(24p, 24M, FX), 1920 x 1080(24p, 17M, FH), 1440 x 1080 (25张／秒), 640 x 480 (25张／秒)",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-nex-6-series/nex-6/specifications"
+        },
+        {
+          "label": "照片小尺寸",
+          "value": "2448 X 1624 (4M)",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-nex-6-series/nex-6/specifications"
+        },
+        {
+          "label": "JPEG 大尺寸",
+          "value": "4912 X 3264 (16M)",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-nex-6-series/nex-6/specifications"
+        },
+        {
+          "label": "最高连拍速度",
+          "value": "速度优先连拍: 10 张／秒",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-nex-6-series/nex-6/specifications"
+        },
+        {
+          "label": "存储介质",
+          "value": "Memory Stick PRO Duo™,Memory Stick PRO-HG Duo™, SD 存储卡, SDHC 存储卡, SDXC 存储卡",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-nex-6-series/nex-6/specifications"
+        },
+        {
+          "label": "照片中尺寸",
+          "value": "3568 X 2368 (8.4M)",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-nex-6-series/nex-6/specifications"
+        },
+        {
+          "label": "音频记录格式",
+          "value": "Dolby Digital (AC-3) / MPEG-4 AAC-LC, 2ch",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-nex-6-series/nex-6/specifications"
+        }
+      ]
+    },
+    {
+      "id": "general",
+      "title": "一般规格",
+      "rows": [
+        {
+          "label": "工作温度（℃）",
+          "value": "0 - 40",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-nex-6-series/nex-6/specifications"
+        }
+      ]
+    },
+    {
+      "id": "power",
+      "title": "电源",
+      "rows": [
+        {
+          "label": "照片续航（CIPA）",
+          "value": "约 360 张",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-nex-6-series/nex-6/specifications"
+        },
+        {
+          "label": "仅机身重量（克）",
+          "value": "287",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-nex-6-series/nex-6/specifications"
+        },
+        {
+          "label": "电池型号",
+          "value": "NP-FW50",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-nex-6-series/nex-6/specifications"
+        },
+        {
+          "label": "电池系统",
+          "value": "NP-FW50",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-nex-6-series/nex-6/specifications"
+        }
+      ]
+    },
+    {
+      "id": "body",
+      "title": "机身",
+      "rows": [
+        {
+          "label": "宽度（毫米）",
+          "value": "119.9",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-nex-6-series/nex-6/specifications"
+        },
+        {
+          "label": "深度（毫米）",
+          "value": "42.6",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-nex-6-series/nex-6/specifications"
+        },
+        {
+          "label": "高度（毫米）",
+          "value": "66.9",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/e-mount-body-nex-6-series/nex-6/specifications"
+        }
+      ]
+    }
+  ]
+}

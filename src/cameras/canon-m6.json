@@ -1,0 +1,336 @@
+{
+  "id": "canon-m6",
+  "name": "Canon EOS M6",
+  "brand": "canon",
+  "year": 2017,
+  "format": "APS-C",
+  "type": "无反相机",
+  "megapixels": 24.2,
+  "width": 112.0,
+  "height": 68.0,
+  "depth": 44.5,
+  "description": "Canon EOS M6，APS-C可换镜头数码相机。",
+  "sourceUrl": "https://global.canon/zh/c-museum/product/dslr855.html",
+  "verification": "verified",
+  "digital": true,
+  "specGroups": [
+    {
+      "id": "museum-1",
+      "title": "类型",
+      "rows": [
+        {
+          "label": "类型",
+          "value": "数码单镜头无反光镜的自动对焦/自动曝光相机",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr855.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-2",
+      "title": "图像感应器",
+      "rows": [
+        {
+          "label": "图像感应器尺寸",
+          "value": "约22.3×14.9毫米",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr855.html"
+        },
+        {
+          "label": "相机有效像素",
+          "value": "约2420万像素 ※ 处理图像可能会导致像素降低。",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr855.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-3",
+      "title": "自动对焦",
+      "rows": [
+        {
+          "label": "类型",
+          "value": "面部+追踪优先自动对焦、平滑区域自动对焦、单点自动对焦； 自动对焦点（最大）：49个对焦点； 对焦亮度范围（室温、ISO 100、使用EF-M 22mm f/2 STM时）EV -1～18",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr855.html"
+        },
+        {
+          "label": "对焦操作",
+          "value": "单次自动对焦、伺服自动对焦",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr855.html"
+        },
+        {
+          "label": "自动对焦辅助光",
+          "value": "内置（LED指示灯）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr855.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-4",
+      "title": "曝光控制",
+      "rows": [
+        {
+          "label": "测光模式",
+          "value": "静止图像：使用图像感应器的实时测光、评价测光、局部测光、点测光、中央重点平均测光； 短片：使用图像感应器的实时测光、评价测光",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr855.html"
+        },
+        {
+          "label": "测光亮度范围 （室温、ISO 100）",
+          "value": "静止图像：EV 1～20； 短片：EV 2～20",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr855.html"
+        },
+        {
+          "label": "曝光控制",
+          "value": "静止图像：程序自动曝光、快门优先自动曝光、光圈优先自动曝光、手动曝光",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr855.html"
+        },
+        {
+          "label": "曝光控制（静止图像）",
+          "value": "曝光补偿：±3级间以1/3级为单位调节； 程序偏移：具备； 自动曝光锁：手动/自动； 自动包围曝光：±2级间以1/3级为单位调节（可与手动曝光补偿组合使用）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr855.html"
+        },
+        {
+          "label": "曝光控制（短片）",
+          "value": "曝光补偿：±3级间以1/3级为单位调节； 自动曝光锁：手动/自动",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr855.html"
+        },
+        {
+          "label": "ISO感光度（静止图像） ※ 推荐的曝光指数",
+          "value": "[ISO自动范围]； 最低感光度（自动模式）：ISO 100； 最高感光度（自动模式）：ISO 6400； ISO自动模式下的最高感光度设置：P模式、Tv模式、Av模式、M模式、C（C1、C2）模式、已选择短片手动曝光时",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr855.html",
+          "condition": "[可用感光度设置（P模式）]； 最低感光度：ISO 100； 最高感光度：ISO 25600； 可设置的级数：1/3级"
+        },
+        {
+          "label": "ISO感光度（短片） ※ 推荐的曝光指数",
+          "value": "[全高清（1920×1080）]； 自动设置：ISO 100（最低感光度）、ISO 6400（最高感光度）； 手动设置：ISO 100（最低感光度）、ISO 6400（最高感光度）、ISO 12800（扩展后）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr855.html",
+          "condition": "[高清（1280×720）]； 自动设置：ISO 100（最低感光度）、ISO 6400（最高感光度）； 手动设置：ISO 100（最低感光度）、ISO 6400（最高感光度）、ISO 12800（扩展后）[VGA（640×480）]； 自动设置：ISO 100（最低感光度）、ISO 6400（最高感光度）； 手动设置：ISO 100（最低感光度）、ISO 6400（最高感光度）、ISO 12800（扩展后）"
+        }
+      ]
+    },
+    {
+      "id": "museum-5",
+      "title": "白平衡",
+      "rows": [
+        {
+          "label": "白平衡设置",
+          "value": "自动、日光、阴影、阴天、钨丝灯、白色荧光灯、闪光灯、色温、用户自定义",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr855.html"
+        },
+        {
+          "label": "白平衡校正",
+          "value": "具备",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr855.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-6",
+      "title": "快门",
+      "rows": [
+        {
+          "label": "类型",
+          "value": "电子控制焦平面快门、触摸快门",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr855.html"
+        },
+        {
+          "label": "快门速度",
+          "value": "1/4000秒至30秒（总快门速度范围；可用范围随拍摄模式而异。）、； 闪光同步速度最高为1/200秒",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr855.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-7",
+      "title": "显示屏",
+      "rows": [
+        {
+          "label": "类型",
+          "value": "TFT彩色液晶屏",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr855.html"
+        },
+        {
+          "label": "屏幕尺寸",
+          "value": "约3.0″",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr855.html"
+        },
+        {
+          "label": "有效像素",
+          "value": "约104万点",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr855.html"
+        },
+        {
+          "label": "景深预览",
+          "value": "具备",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr855.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-8",
+      "title": "拍摄",
+      "rows": [
+        {
+          "label": "图像处理／降噪",
+          "value": "长时间曝光拍摄：曝光1秒及以上和B门曝光； 高ISO感光度拍摄：以任意ISO感光度拍摄",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr855.html"
+        },
+        {
+          "label": "图像校正",
+          "value": "自动亮度优化：具备； 高光色调优先：具备",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr855.html"
+        },
+        {
+          "label": "镜头校正 （EF-M镜头具有内置镜头校正数据）",
+          "value": "周边光量校正、色差校正、衍射校正",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr855.html"
+        },
+        {
+          "label": "照片风格",
+          "value": "自动、标准、人像、风光、精致细节、中性、可靠设置、单色、用户定义1、用户定义2、用户定义3",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr855.html"
+        },
+        {
+          "label": "连拍",
+          "value": "驱动模式：单拍、连拍（最高：约9.0张/秒）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr855.html",
+          "condition": "[最大连拍数量]； JPEG大/优、JPEG大/标准：约26张； JPEG中/优、JPEG中/标准：约24张； JPEG小1/优、JPEG小1/标准：约24张； JPEG小2/优：约24张； RAW：约17张； RAW+JPEG：约16张"
+        }
+      ]
+    },
+    {
+      "id": "museum-9",
+      "title": "记录",
+      "rows": [
+        {
+          "label": "文件格式",
+          "value": "符合DCF,兼容DPOF（1.1版）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr855.html"
+        },
+        {
+          "label": "数据类型（静止图像）",
+          "value": "记录格式：Exif 2.3（DCF 2.0）； 图像※：JPEG/RAW（CR2，佳能14位RAW格式） ※ 使用12位模数转换处理连续拍摄的RAW图像。",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr855.html"
+        },
+        {
+          "label": "数据类型（短片）／记录格式",
+          "value": "MP4",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr855.html"
+        },
+        {
+          "label": "视频",
+          "value": "MPEG-4 AVC/H.264",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr855.html"
+        },
+        {
+          "label": "音声",
+          "value": "MPEG-4 AAC-LC（立体声）； 内置麦克风：立体声； 录音电平调节：具备； 防风屏（使用内置麦克风时）：具备； 衰减器：具备",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr855.html"
+        },
+        {
+          "label": "拍摄张数（静止图像） ※ 使用16GBUHS-I存储卡",
+          "value": "JPEG大/优：约1833张； JPEG大/标准：约2760张； JPEG中/优：约3114张； JPEG中/标准：约4671张； JPEG小1/优：约4717张； JPEG小1/标准：约6656张； JPEG小2/优：约8098张； RAW：约450张； RAW+JPEG：约361张",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr855.html"
+        },
+        {
+          "label": "拍摄张数（短片） ※ 使用16GB UHS-I存储卡",
+          "value": "[记录文件尺寸]； FHD/59.94p、FHD/50.00p：约4288KB/秒； FHD/29.97p、FHD/25.00p：约2945KB/秒； FHD/23.98p：约2945KB/秒； HD/59.94p、HD/50.00p：约1969KB/秒； VGA/29.97p、VGA/25.00p：约382KB/秒",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr855.html",
+          "condition": "[每个存储卡的可记录时间]； FHD/59.94p、FHD/50.00p：约59分30秒； FHD/29.97p、FHD/25.00p：约1小时26分5秒； FHD/23.98p：约1小时26分5秒； HD/59.94p、HD/50.00p：约2小时8分27秒； VGA/29.97p、VGA/25.00p：约10小时22分35秒"
+        },
+        {
+          "label": "记录媒体",
+          "value": "SD存储卡、SDHC存储卡、SDXC存储卡",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr855.html"
+        },
+        {
+          "label": "文件夹设置",
+          "value": "毎月/毎日",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr855.html"
+        },
+        {
+          "label": "文件编号",
+          "value": "连续编号、自动重设",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr855.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-10",
+      "title": "电源",
+      "rows": [
+        {
+          "label": "电池",
+          "value": "LP-E17（一块）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr855.html",
+          "condition": "[静止图像拍摄张数（符合CIPA准则）]； 显示屏开：约295张； 电子彩色取景器开（选购）：约290张； [静止图像拍摄张数（省电模式开）]； 显示屏开：约425张[短片记录时间（符合CIPA准则）]； 显示屏开：约85分； 电子彩色取景器开（选购）：约85分； 短片记录时间（连拍）※； 显示屏开：约145分； 电子彩色取景器开（选购）：约145分 ※ 在以下条件下拍摄时的总拍摄时间：； -在默认设置下使用自动模式； -不适用变焦和其他操作； -达到单个短片的最大记录时长时，记录自动停止/重新开始"
+        }
+      ]
+    },
+    {
+      "id": "museum-11",
+      "title": "接口",
+      "rows": [
+        {
+          "label": "有线",
+          "value": "数码端子（符合高速USB）； HDMI输出端子：Type D； 记录时的HDMI输出（无声的拍摄画面）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr855.html"
+        },
+        {
+          "label": "无线（NFC）",
+          "value": "符合NFC Forum类型3/4标记（动态）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr855.html"
+        },
+        {
+          "label": "无线（蓝牙）",
+          "value": "遵循标准：蓝牙规格版本4.1（蓝牙低功耗技术）； 传输方案：GFSK调制方案",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr855.html"
+        },
+        {
+          "label": "无线（Wi-Fi）／遵循标准",
+          "value": "IEEE 802.11b（DS-SS调制）、IEEE 802.11g（OFDM调制）、IEEE 802.11n（OFDM调制）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr855.html"
+        },
+        {
+          "label": "传输频率",
+          "value": "频率：2412-2462MHz； 信道：1–11ch",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr855.html"
+        },
+        {
+          "label": "安全性",
+          "value": "基础结构模式：WPA2-PSK（AES/TKIP）、WPA-PSK（AES/TKIP）、WEP ※ 符合Wi-Fi Protected Setup。 相机接入点模式：WPA2-PSK（AES）； 点对点模式：WPA2-PSK（AES）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr855.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-12",
+      "title": "操作环境",
+      "rows": [
+        {
+          "label": "工作温度范围",
+          "value": "0℃～40℃",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr855.html"
+        },
+        {
+          "label": "工作湿度",
+          "value": "85％或更低",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr855.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-13",
+      "title": "尺寸和重量",
+      "rows": [
+        {
+          "label": "尺寸 （宽×高×厚）",
+          "value": "约112.0×68.0×44.5毫米 ※ 基于CIPA标准",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr855.html"
+        },
+        {
+          "label": "重量",
+          "value": "约343克（仅机身、不包括镜头盖）； 约390克（含电池、存储卡） ※ 基于CIPA标准",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr855.html"
+        }
+      ]
+    }
+  ]
+}

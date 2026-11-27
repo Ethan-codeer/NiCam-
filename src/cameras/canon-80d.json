@@ -1,0 +1,820 @@
+{
+  "id": "canon-80d",
+  "name": "Canon EOS 80D",
+  "brand": "canon",
+  "year": 2016,
+  "format": "APS-C",
+  "type": "单反相机",
+  "megapixels": 24.2,
+  "width": 139.0,
+  "height": 105.2,
+  "depth": 78.5,
+  "description": "Canon EOS 80D，APS-C可换镜头数码相机。",
+  "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html",
+  "verification": "verified",
+  "digital": true,
+  "specGroups": [
+    {
+      "id": "museum-1",
+      "title": "类型",
+      "rows": [
+        {
+          "label": "类型",
+          "value": "具有内置闪光灯的自动对焦/自动曝光单镜头反光式数码相机",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "记录媒体",
+          "value": "SD/SDHC※/SDXC※存储卡 ※ 支持UHS-I存储卡",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "图像感应器尺寸",
+          "value": "约22.3×14.9mm",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "兼容镜头",
+          "value": "佳能EF镜头（包括EF-S镜头） ※ 不包括EF-M镜头； （35mm规格换算焦距约为镜头焦距的1.6倍）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "镜头卡口",
+          "value": "佳能EF卡口",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-2",
+      "title": "图像感应器",
+      "rows": [
+        {
+          "label": "类型",
+          "value": "CMOS图像感应器",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "有效像素",
+          "value": "约2420万像素 ※ 万位四舍五入。",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "长宽比",
+          "value": "3:2",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "除尘功能",
+          "value": "自动、手动、添加除尘数据",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-3",
+      "title": "记录系统",
+      "rows": [
+        {
+          "label": "记录格式",
+          "value": "相机文件系统设计规则2.0（DCF 2.0）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "图像类型",
+          "value": "JPEG、RAW(14位，佳能原创)、； 可以同时记录RAW+JPEG",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "记录像素",
+          "value": "L（大）：2400万像素（6000×4000）； M（中）：约1060万像素（3984×2656）； S1（小1）：约590万像素（2976×1984）； S2（小2）：约250万像素（1920×1280）； S3（小3）：约35万像素（720×480）； RAW：2400万像素（6000×4000）； M-RAW：1350万像素（4500×3000）； S-RAW：600万像素（3000×2000）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "长宽比",
+          "value": "3:2、4:3、16:9、1:1",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "创建/选择文件夹",
+          "value": "可以",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "文件编号",
+          "value": "连续编号、自动重设、手动重设",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-4",
+      "title": "拍摄期间的图像处理",
+      "rows": [
+        {
+          "label": "照片风格",
+          "value": "自动、标准、人像、风光、精致细节、中性、可靠设置、单色、用户定义1-3",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "白平衡",
+          "value": "具备自动（氛围优先）、自动（白色优先）、预设（日光、阴影、阴天、钨丝灯、白色荧光灯、闪光灯）、用户自定义、色温设置（约2500-10000K）、白平衡校正和白平衡包围曝光 ※ 支持闪光色温信息传输",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "降噪",
+          "value": "可应用于长时间曝光和高ISO感光度拍摄",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "自动图像亮度校正",
+          "value": "具备自动亮度优化",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "高光色调优先",
+          "value": "具备",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "镜头像差校正",
+          "value": "周边光量校正、色差校正、失真校正",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-5",
+      "title": "取景器",
+      "rows": [
+        {
+          "label": "类型",
+          "value": "眼平五棱镜",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "视野率（以长宽比表示）",
+          "value": "3:2（垂直：约100%，水平：约100%）、； 4:3（垂直：约100%，水平：约97%）、； 16:9（垂直：约97%，水平：约100%）、； 1:1（垂直：约100%，水平：约96%） ※ 眼点约为22毫米。",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "放大倍率",
+          "value": "约0.95倍（-1m-1，使用50mm镜头对无限远处对焦）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "眼点",
+          "value": "约22毫米（自目镜透镜中央起-1m-1）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "屈光度调节范围",
+          "value": "约-3.0 – +1.0m-1（dpt）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "对焦屏",
+          "value": "固定式",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "显示网格线",
+          "value": "具备",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "电子水准仪",
+          "value": "具备",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "反光镜",
+          "value": "快回型",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "景深预览",
+          "value": "具备",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-6",
+      "title": "自动对焦（取景器拍摄时）",
+      "rows": [
+        {
+          "label": "类型",
+          "value": "TTL辅助影像重合、使用专用自动对焦感应器的相差检测",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "自动对焦点",
+          "value": "45（十字型自动对焦点：最多45点） ※ 取决于使用的镜头和长宽比设置，可用的自动对焦点、双十字型自动对焦点和十字型自动对焦点的数量会有所不同。 ※ 中央自动对焦点在F2.8下进行双十字型对焦。（自动对焦组：使用A组镜头时）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "对焦亮度范围",
+          "value": "EV -3 – 18（使用支持F2.8的中央自动对焦点、单次自动对焦、室温、ISO 100）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "对焦操作",
+          "value": "单次自动对焦、人工智能伺服自动对焦、人工智能自动对焦、手动对焦（MF）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "自动对焦区域选择模式",
+          "value": "单点自动对焦（手动选择）、区域自动对焦（手动选择区域）、大区域自动对焦（手动选择区域）、45点自动选择自动对焦",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "自动对焦点自动选择条件",
+          "value": "可以使用相当于肤色的色彩信息自动选择自动对焦点。",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "人工智能伺服自动对焦特性",
+          "value": "追踪灵敏度、加速/减速追踪、自动对焦点自动切换",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "自动对焦精细调整",
+          "value": "自动对焦微调（所有镜头统一调整或按镜头调整）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "自动对焦辅助光",
+          "value": "由内置闪光灯发出的短促连续闪光",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-7",
+      "title": "曝光控制",
+      "rows": [
+        {
+          "label": "测光模式",
+          "value": "使用7560像素 RGB+红外 测光感应器的63区TTL全开光圈测光； • 评价测光（与所有自动对焦点联动）； • 局部测光（取景器中央约6.0%的面积）； • 点测光（取景器中央约3.8%的面积）； • 中央重点平均测光",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "测光亮度范围",
+          "value": "EV 1 – 20（室温、ISO 100）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "拍摄模式",
+          "value": "基本拍摄区模式：场景智能自动、闪光灯关闭、创意自动、特殊场景模式（食物、儿童、烛光、夜景人像、手持夜景、HDR逆光控制、人像、风光、微距、运动）、创意滤镜（颗粒黑白、柔焦、鱼眼效果、玩具相机效果、微缩景观效果、水彩画效果、HDR标准绘画风格、HDR浓艳绘画风格、HDR油画风格、HDR浮雕画风格）； 创意拍摄区模式：程序自动曝光、快门优先自动曝光、光圈优先自动曝光、手动曝光、B门曝光、自定义拍摄模式",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "ISO感光度（推荐的曝光指数）",
+          "value": "基本拍摄区模式※：在ISO 100-ISO 6400之间自动设置 ※ 手持夜景：在ISO 100-ISO 12800之间自动设置；风光：在ISO 100-ISO 1600之间自动设置 P、Tv、Av、M、B：ISO自动、ISO 100-ISO 16000手动设置（以1/3级或整级为单位调节），以及ISO扩展到H（相当于ISO 25600）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "ISO感光度设置",
+          "value": "静止图像范围、自动范围以及可自动设置的最低快门速度",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "曝光补偿",
+          "value": "手动：±5级间以1/3或1/2级为单位调节； 自动包围曝光：±3级间以1/3或1/2级为单位调节（可与手动曝光补偿组合使用）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "自动曝光锁",
+          "value": "自动：在使用评价测光的单次自动对焦下合焦时应用； 手动：使用自动曝光锁按钮",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "防闪烁",
+          "value": "可以",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "间隔定时器",
+          "value": "可设置拍摄间隔和拍摄数量",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "B门定时器",
+          "value": "可设定B门曝光时间",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-8",
+      "title": "HDR拍摄",
+      "rows": [
+        {
+          "label": "动态范围调整",
+          "value": "自动、±1、±2、±3",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "效果",
+          "value": "自然、标准绘画风格、浓艳绘画风格、油画风格、浮雕画风格",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "自动图像对齐",
+          "value": "具备",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-9",
+      "title": "多重曝光",
+      "rows": [
+        {
+          "label": "多重曝光控制",
+          "value": "加法、平均",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-10",
+      "title": "快门",
+      "rows": [
+        {
+          "label": "类型",
+          "value": "电子控制焦平面快门",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "快门速度",
+          "value": "1/8000秒至30秒（总快门速度范围；可用范围随拍摄模式各异）、B门、闪光同步速度为1/250秒",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-11",
+      "title": "驱动系统",
+      "rows": [
+        {
+          "label": "驱动模式",
+          "value": "单拍、高速连拍、低速连拍、静音单拍、静音连拍、10秒自拍/遥控、2秒自拍/遥控",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "连拍速度",
+          "value": "高速连拍：最高约7.0张/秒※ ※ 实时显示拍摄期间或设为[伺服自动对焦]时最高约5.0张/秒 低速连拍：最高约3.0张/秒； 静音连拍：最高约3.0张/秒",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html",
+          "condition": "数字基于使用8GB存储卡时的佳能测试标准（3:2长宽比、ISO 100和标准照片风格）。 ※ 括号中的数值适用于基于佳能测试标准的兼容UHS-I的16GB存储卡。"
+        },
+        {
+          "label": "最大连拍数量",
+          "value": "JPEG大/优：约77张（约110张）； RAW：约20张（约25张）； RAW+JPEG大/优：约20张（约22张） ※ 数字基于使用8GB存储卡时的佳能测试标准（3:2长宽比、ISO 100和标准照片风格）。 ※ 括号中的数值适用于基于佳能测试标准的兼容UHS-I的16GB存储卡。",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-12",
+      "title": "闪光灯",
+      "rows": [
+        {
+          "label": "内置闪光灯",
+          "value": "可收回，自动弹起式闪光灯； 闪光指数：约12（ISO 100、以米为单位）； 闪光覆盖范围：约17mm镜头视角； 充电时间：约3秒",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "外接闪光灯",
+          "value": "EX系列闪光灯兼容",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "闪光测光",
+          "value": "E-TTL II自动闪光",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "闪光曝光补偿",
+          "value": "±3级间以1/3或1/2级为单位调节",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "闪光曝光锁",
+          "value": "具备",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "PC端子",
+          "value": "无",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "闪光灯控制",
+          "value": "内置闪光灯功能设置、外接闪光灯功能设置、外接闪光灯自定义功能设置； 可经由光学传输进行无线闪光灯控制",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-13",
+      "title": "实时显示拍摄",
+      "rows": [
+        {
+          "label": "对焦方式",
+          "value": "双像素CMOS自动对焦系统",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "自动对焦方式",
+          "value": "面部+追踪、自由移动多点、自由移动1点； 手动对焦（能放大约5倍/10倍）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "自动对焦操作",
+          "value": "单次自动对焦、伺服自动对焦",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "对焦亮度范围",
+          "value": "EV 0 – 18（室温、ISO 100）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "测光模式",
+          "value": "评价测光（315个区域）、局部测光（实时显示屏幕的约6.1%）、点测光（实时显示屏幕的约2.6%）、； 中央重点平均测光",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "测光亮度范围",
+          "value": "EV 0 – 20（室温、ISO 100）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "曝光补偿",
+          "value": "±3级间以1/3级或1/2级为单位调节",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "创意滤镜",
+          "value": "具备",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "静音实时显示拍摄",
+          "value": "具备（模式1和2）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "触摸快门",
+          "value": "具备",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "显示网格线",
+          "value": "三种类型",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-14",
+      "title": "短片拍摄",
+      "rows": [
+        {
+          "label": "记录格式",
+          "value": "MOV/MP4； [短片] MPEG-4 AVC/H.264、可变（平均）比特率； [音频] MOV：线性PCM；MP4：AAC",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "记录尺寸和帧频",
+          "value": "[MOV]； Full HD（1920×1080）：29.97p/25.00p/23.98p； [MP4]； Full HD（1920×1080）：59.94p/50.00p/29.97p/25.00p/23.98p； HD（1280×720）：59.94p/50.00p/29.97p/25.00p",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "压缩方法",
+          "value": "[MOV] : ALL-I（编辑用/仅I）； [MP4] : IPB（标准）、IPB（轻）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "比特率",
+          "value": "[MOV]； Full HD（29.97p/25.00p/23.98p）/ALL-I：约90Mbps； [MP4]； Full HD（59.94p/50.00p）/IPB（标准）：约60Mbps； Full HD（29.97p/25.00p/23.98p）/IPB（标准）：约30Mbps； Full HD（29.97p/25.00p）/IPB（轻）：约12Mbps； HD（59.94p/50.00p）/IPB（标准）：约26Mbps； HD（29.97p/25.00p）/IPB（轻）：约4Mbps； HDR短片拍摄：约30Mbps",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "对焦方式",
+          "value": "双像素CMOS自动对焦系统",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "自动对焦方式",
+          "value": "面部+追踪、自由移动多点、自由移动1点； 手动对焦（能放大约5倍/10倍）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "短片伺服自动对焦",
+          "value": "具备 ※ 短片伺服自动对焦可自定义",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "数字变焦",
+          "value": "约3倍-10倍",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "对焦亮度范围",
+          "value": "EV 0 – 18（室温、ISO 100）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "测光模式",
+          "value": "中央重点平均测光或评价测光",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "测光亮度范围",
+          "value": "EV 0 – 20（室温、ISO 100）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "曝光控制",
+          "value": "自动曝光拍摄（短片拍摄用程序自动曝光）和手动曝光",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "曝光补偿",
+          "value": "±3级间以1/3或1/2级为单位调节",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "ISO感光度（推荐的曝光指数）",
+          "value": "对于自动曝光拍摄：在ISO 100-ISO 12800之间自动设置。在创意拍摄区模式下，上限可扩展到H（相当于ISO 25600）。； 对于手动曝光拍摄：ISO自动（ISO 100-ISO 12800自动设置）、ISO 100-ISO 12800手动设置（以1/3级和整级为单位调节）、可扩展到H（相当于ISO 25600）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "ISO感光度设置",
+          "value": "可设定短片拍摄的范围",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "HDR短片拍摄",
+          "value": "可以",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "用于短片的创意滤镜",
+          "value": "回忆、梦幻、老电影、黑白分明、微缩景观效果短片",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "视频快照",
+          "value": "可设为2秒/4秒/8秒",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "录音",
+          "value": "具备内置立体声麦克风、外接立体声麦克风端子； 可调节录音电平、具备风声抑制功能、具备衰减器",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "耳机",
+          "value": "具备耳机端子、可调节音量",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "显示网格线",
+          "value": "三种类型",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "延时短片",
+          "value": "可设定拍摄间隔和拍摄张数； 可以查看所需拍摄时间、回放长度和存储卡剩余容量",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "静止图像拍摄",
+          "value": "在短片拍摄期间不可用",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-15",
+      "title": "液晶监视器",
+      "rows": [
+        {
+          "label": "类型",
+          "value": "TFT彩色液晶监视器",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "监视器尺寸和点数",
+          "value": "宽屏约3.0″（3:2）、约104万点",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "亮度调节",
+          "value": "手动（7级）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "电子水准仪",
+          "value": "具备",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "触摸屏技术",
+          "value": "电容式感应",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "功能介绍/帮助",
+          "value": "可显示",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-16",
+      "title": "回放",
+      "rows": [
+        {
+          "label": "图像显示格式",
+          "value": "单张图像显示（无拍摄信息）、单张图像显示（带基本信息）、单张图像显示（显示的拍摄信息：详细信息、镜头/柱状图、白平衡、照片风格1、照片风格2、色彩空间/降噪、镜头像差校正）、索引显示（4/9/36/100张图像）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "高光警告",
+          "value": "曝光过度的高光区域闪烁",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "显示自动对焦点",
+          "value": "具备（因拍摄条件而异可能不会显示）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "显示网格线",
+          "value": "三种类型",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "放大显示",
+          "value": "约1.5倍-10倍",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "图像浏览方法",
+          "value": "单张图像、按10张或100张图像跳转、按拍摄日期、按文件夹、按短片、按静止图像、按评分",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "图像旋转",
+          "value": "可以",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "图像保护",
+          "value": "可以",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "评分",
+          "value": "具备",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "短片回放",
+          "value": "支持（液晶监视器、HDMI）、内置扬声器",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "幻灯片播放",
+          "value": "全部图像、按日期、按文件夹、按短片、按静止图像、按评分",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "背景音乐",
+          "value": "可以为幻灯片播放和短片回放选择",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-17",
+      "title": "图像的后期处理",
+      "rows": [
+        {
+          "label": "相机内的RAW图像处理",
+          "value": "亮度调节、白平衡、照片风格、自动亮度优化、高ISO感光度降噪功能、JPEG图像记录画质、色彩空间、周边光量校正、失真校正、色差校正",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "调整尺寸",
+          "value": "具备",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "创意滤镜",
+          "value": "颗粒黑白、柔焦、鱼眼效果、油画效果、水彩画效果、玩具相机效果、微缩景观效果",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-20",
+      "title": "接口",
+      "rows": [
+        {
+          "label": "数码端子",
+          "value": "计算机通信（相当于Hi-Speed USB）、GPS接收器GP-E2、Connect Station CS100连接",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "HDMI mini输出端子",
+          "value": "C型（自动切换分辨率）、CEC兼容",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "外接麦克风输入端子",
+          "value": "3.5mm直径立体声微型插孔",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "遥控端子",
+          "value": "用于快门线RS-60E3",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "无线遥控",
+          "value": "与遥控器RC-6兼容",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "Eye-Fi卡",
+          "value": "兼容",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-21",
+      "title": "电源",
+      "rows": [
+        {
+          "label": "电池",
+          "value": "电池LP-E6N/LP-E6（一块） ※ 可以通过家用电源插座附件使用交流电。 ※ 安装电池盒兼手柄BG-E14时，可以使用5号（AA/R6）电池。",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "电池信息",
+          "value": "可利用剩余电量、快门释放次数、充电性能和电池注册",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "可拍摄数量（基于CIPA测试标准，50%使用闪光灯）",
+          "value": "使用取景器拍摄：； 室温（23℃）下约960张；； 低温（0℃）下约860张； 使用实时显示拍摄：； 室温（23℃）下约300张；； 低温（0℃）下约270张",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "短片拍摄时间",
+          "value": "室温（23℃）下总计约1小时50分钟； 低温（0℃）下总计约1小时40分钟 ※ 使用充满电的电池LP-E6N。",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-22",
+      "title": "操作环境",
+      "rows": [
+        {
+          "label": "工作温度范围",
+          "value": "0℃ – 40℃",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "工作湿度范围",
+          "value": "85%或更低",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-23",
+      "title": "尺寸和重量",
+      "rows": [
+        {
+          "label": "尺寸（宽×高×厚）",
+          "value": "约139.0×105.2×78.5毫米",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        },
+        {
+          "label": "重量",
+          "value": "约730克（基于CIPA方针）； 约650克（仅机身）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+        }
+      ]
+    }
+  ]
+}

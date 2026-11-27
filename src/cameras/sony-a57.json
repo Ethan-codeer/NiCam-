@@ -1,0 +1,372 @@
+{
+  "id": "sony-a57",
+  "name": "Sony α57",
+  "brand": "sony",
+  "year": null,
+  "format": "APS-C",
+  "type": "半透镜相机",
+  "megapixels": 16.1,
+  "width": 132.1,
+  "height": 97.5,
+  "depth": 80.7,
+  "description": "索尼APS-C可换镜头数码相机。技术参数整理自索尼官方规格页。",
+  "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-slt-a50-series/slt-a57/specifications",
+  "verification": "verified",
+  "digital": true,
+  "specGroups": [
+    {
+      "id": "lens",
+      "title": "镜头与卡口",
+      "rows": [
+        {
+          "label": "Sony A 卡口",
+          "value": "支持",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-slt-a50-series/slt-a57/specifications"
+        }
+      ]
+    },
+    {
+      "id": "sensor",
+      "title": "传感器",
+      "rows": [
+        {
+          "label": "传感器尺寸",
+          "value": "23.5 x 15.6mm (APS-C size)",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-slt-a50-series/slt-a57/specifications"
+        },
+        {
+          "label": "彩色滤镜",
+          "value": "R, G, B, Primary color",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-slt-a50-series/slt-a57/specifications"
+        },
+        {
+          "label": "传感器类型",
+          "value": "CMOS 传感器",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-slt-a50-series/slt-a57/specifications"
+        }
+      ]
+    },
+    {
+      "id": "camera",
+      "title": "拍摄功能",
+      "rows": [
+        {
+          "label": "ISO 感光度",
+          "value": "ISO100 - 16000 等效",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-slt-a50-series/slt-a57/specifications"
+        },
+        {
+          "label": "白平衡包围",
+          "value": "3 张, 可选 2 档",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-slt-a50-series/slt-a57/specifications"
+        },
+        {
+          "label": "总像素",
+          "value": "约 16.7",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-slt-a50-series/slt-a57/specifications"
+        },
+        {
+          "label": "白平衡色温范围",
+          "value": "2500 - 9900 k (G7 至 M7,15 档) (A7 至 B7,15 档)",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-slt-a50-series/slt-a57/specifications"
+        },
+        {
+          "label": "白平衡预设",
+          "value": "自动、日光、阴影、阴天、白炽灯、荧光灯、闪光灯、色温及滤镜、自定义",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-slt-a50-series/slt-a57/specifications"
+        },
+        {
+          "label": "有效像素",
+          "value": "约 16.1",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-slt-a50-series/slt-a57/specifications"
+        }
+      ]
+    },
+    {
+      "id": "stabilization",
+      "title": "防抖",
+      "rows": [
+        {
+          "label": "传感器位移防抖",
+          "value": "支持",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-slt-a50-series/slt-a57/specifications"
+        },
+        {
+          "label": "机身防抖效果",
+          "value": "约 2.5–4.5 档；效果随拍摄条件及镜头变化",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-slt-a50-series/slt-a57/specifications"
+        }
+      ]
+    },
+    {
+      "id": "focus",
+      "title": "自动对焦",
+      "rows": [
+        {
+          "label": "对焦辅助灯",
+          "value": "支持 (内置)",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-slt-a50-series/slt-a57/specifications"
+        },
+        {
+          "label": "自动对焦范围（ISO 100）",
+          "value": "-1 至 18",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-slt-a50-series/slt-a57/specifications"
+        },
+        {
+          "label": "自动对焦模式",
+          "value": "单次 AF, 自动 AF, 连续 AF",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-slt-a50-series/slt-a57/specifications"
+        },
+        {
+          "label": "对焦检测器",
+          "value": "15 点 (3 点为十字型)",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-slt-a50-series/slt-a57/specifications"
+        }
+      ]
+    },
+    {
+      "id": "exposure",
+      "title": "曝光与测光",
+      "rows": [
+        {
+          "label": "测光系统",
+          "value": "1200-zone evaluative metering",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-slt-a50-series/slt-a57/specifications"
+        },
+        {
+          "label": "曝光补偿",
+          "value": "支持, +/- 3.0EV (1/3 EV 步长s)",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-slt-a50-series/slt-a57/specifications"
+        },
+        {
+          "label": "自动曝光包围",
+          "value": "3 张；步长 1/3 或 2/3EV",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-slt-a50-series/slt-a57/specifications"
+        },
+        {
+          "label": "自动曝光锁定",
+          "value": "支持半按快门或 AEL 按钮锁定",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-slt-a50-series/slt-a57/specifications"
+        }
+      ]
+    },
+    {
+      "id": "shutter",
+      "title": "快门",
+      "rows": [
+        {
+          "label": "快门速度",
+          "value": "1/4000 - 30 及 B 门",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-slt-a50-series/slt-a57/specifications"
+        },
+        {
+          "label": "闪光同步速度",
+          "value": "1/160",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-slt-a50-series/slt-a57/specifications"
+        },
+        {
+          "label": "快门结构",
+          "value": "电子控制纵走式焦平面快门",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-slt-a50-series/slt-a57/specifications"
+        }
+      ]
+    },
+    {
+      "id": "flash",
+      "title": "闪光",
+      "rows": [
+        {
+          "label": "闪光测光方式",
+          "value": "ADI / Pre-flash TTL",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-slt-a50-series/slt-a57/specifications"
+        },
+        {
+          "label": "内置闪光指数（ISO 100，米）",
+          "value": "10",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-slt-a50-series/slt-a57/specifications"
+        },
+        {
+          "label": "闪光补偿",
+          "value": "+/- 2.0EV (1/3 EV 步长s)",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-slt-a50-series/slt-a57/specifications"
+        },
+        {
+          "label": "闪光模式",
+          "value": "自动闪光, 强制闪光, 慢速同步, Rear flash sync, Red-eye reduction",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-slt-a50-series/slt-a57/specifications"
+        }
+      ]
+    },
+    {
+      "id": "finder",
+      "title": "电子取景器",
+      "rows": [
+        {
+          "label": "取景倍率（50mm，无限远）",
+          "value": "1.04x",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-slt-a50-series/slt-a57/specifications"
+        },
+        {
+          "label": "屈光度调节",
+          "value": "-4.0 至 +3.0 屈光度",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-slt-a50-series/slt-a57/specifications"
+        },
+        {
+          "label": "取景视野率",
+          "value": "100",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-slt-a50-series/slt-a57/specifications"
+        },
+        {
+          "label": "取景器类型",
+          "value": "电子",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-slt-a50-series/slt-a57/specifications"
+        }
+      ]
+    },
+    {
+      "id": "screen",
+      "title": "显示屏",
+      "rows": [
+        {
+          "label": "显示屏点数",
+          "value": "921600",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-slt-a50-series/slt-a57/specifications"
+        },
+        {
+          "label": "显示屏类型",
+          "value": "TFT",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-slt-a50-series/slt-a57/specifications"
+        },
+        {
+          "label": "显示屏尺寸",
+          "value": "7.5cm / 3\" 广域",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-slt-a50-series/slt-a57/specifications"
+        }
+      ]
+    },
+    {
+      "id": "recording",
+      "title": "影像记录",
+      "rows": [
+        {
+          "label": "记录格式",
+          "value": "JPEG (DCF Ver. 2.0, Exif Ver. 2.3, MPF Baseline 兼容), 3D still image MPO (MPF Extended stereovision 兼容), RAW (Sony ARW 2.3 格式), RAW & JPEG",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-slt-a50-series/slt-a57/specifications"
+        },
+        {
+          "label": "最高连拍速度",
+          "value": "最多 12 张／秒",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-slt-a50-series/slt-a57/specifications"
+        },
+        {
+          "label": "视频编码",
+          "value": "AVCHD Ver. 2.0 兼容 / MPEG-4 AVC (H.264)",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-slt-a50-series/slt-a57/specifications"
+        },
+        {
+          "label": "MP4 视频模式",
+          "value": "1440 x 1080(约25张／秒, 12Mbps(Average bit-rate)",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-slt-a50-series/slt-a57/specifications"
+        },
+        {
+          "label": "照片画质选项",
+          "value": "RAW, RAW+JPEG, JPEG 精细, JPEG 标准",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-slt-a50-series/slt-a57/specifications"
+        },
+        {
+          "label": "视频记录格式",
+          "value": "AVCHD / MP4",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-slt-a50-series/slt-a57/specifications"
+        },
+        {
+          "label": "存储介质",
+          "value": "Memory Stick PRO Duo™, Memory Stick PRO-HG Duo™, SD, SDHC, SDXC 存储卡s",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-slt-a50-series/slt-a57/specifications"
+        },
+        {
+          "label": "照片中尺寸",
+          "value": "3568 x 2368 (8.4M)",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-slt-a50-series/slt-a57/specifications"
+        },
+        {
+          "label": "音频记录格式",
+          "value": "Dolby Digital (AC-3) / MPEG-4 AAC-LC, 2ch",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-slt-a50-series/slt-a57/specifications"
+        },
+        {
+          "label": "AVCHD 视频模式",
+          "value": "1920 x 1080 (50p recording, 28 Mbps, 50i 24 Mbps, 50i 17 Mbps, 25p 24 Mbps, 25p 17 Mbps, 25p 12 Mbps)",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-slt-a50-series/slt-a57/specifications"
+        },
+        {
+          "label": "JPEG 大尺寸",
+          "value": "4912 x 3264 (16M)",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-slt-a50-series/slt-a57/specifications"
+        },
+        {
+          "label": "照片小尺寸",
+          "value": "2448 x 1624 (4.0M)",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-slt-a50-series/slt-a57/specifications"
+        }
+      ]
+    },
+    {
+      "id": "general",
+      "title": "一般规格",
+      "rows": [
+        {
+          "label": "工作温度（℃）",
+          "value": "0 - 40",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-slt-a50-series/slt-a57/specifications"
+        }
+      ]
+    },
+    {
+      "id": "power",
+      "title": "电源",
+      "rows": [
+        {
+          "label": "电池系统",
+          "value": "NP-FM500H",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-slt-a50-series/slt-a57/specifications"
+        },
+        {
+          "label": "仅机身重量（克）",
+          "value": "约 539",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-slt-a50-series/slt-a57/specifications"
+        },
+        {
+          "label": "电池型号",
+          "value": "NP-FM500H",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-slt-a50-series/slt-a57/specifications"
+        },
+        {
+          "label": "照片续航（CIPA）",
+          "value": "约 550 张(取景器) / 约 590 张(显示屏) (CIPA 标准)",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-slt-a50-series/slt-a57/specifications"
+        }
+      ]
+    },
+    {
+      "id": "body",
+      "title": "机身",
+      "rows": [
+        {
+          "label": "高度（毫米）",
+          "value": "97.5",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-slt-a50-series/slt-a57/specifications"
+        },
+        {
+          "label": "宽度（毫米）",
+          "value": "132.1",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-slt-a50-series/slt-a57/specifications"
+        },
+        {
+          "label": "深度（毫米）",
+          "value": "80.7",
+          "sourceUrl": "https://www.sony.co.uk/electronics/support/a-mount-body-slt-a50-series/slt-a57/specifications"
+        }
+      ]
+    }
+  ]
+}

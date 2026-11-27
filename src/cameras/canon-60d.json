@@ -1,0 +1,644 @@
+{
+  "id": "canon-60d",
+  "name": "Canon EOS 60D",
+  "brand": "canon",
+  "year": 2010,
+  "format": "APS-C",
+  "type": "单反相机",
+  "megapixels": 18.0,
+  "width": 144.5,
+  "height": 105.8,
+  "depth": 78.6,
+  "description": "Canon EOS 60D，APS-C可换镜头数码相机。",
+  "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html",
+  "verification": "verified",
+  "digital": true,
+  "specGroups": [
+    {
+      "id": "museum-1",
+      "title": "类型",
+      "rows": [
+        {
+          "label": "类型",
+          "value": "具有内置闪光灯的自动对焦/自动曝光单镜头反光式数码相机",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        },
+        {
+          "label": "记录媒体",
+          "value": "SD存储卡、SDHC存储卡、SDXC存储卡",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        },
+        {
+          "label": "图像感应器尺寸",
+          "value": "约22.3×14.9mm",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        },
+        {
+          "label": "兼容镜头",
+          "value": "佳能EF系列镜头（包括EF-S系列镜头）； （有效拍摄视角为镜头焦距的约1.6倍）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        },
+        {
+          "label": "镜头卡口",
+          "value": "佳能EF卡口",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-2",
+      "title": "图像感应器",
+      "rows": [
+        {
+          "label": "类型",
+          "value": "CMOS图像感应器",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        },
+        {
+          "label": "有效像素",
+          "value": "约1800万",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        },
+        {
+          "label": "长宽比",
+          "value": "3：2",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        },
+        {
+          "label": "除尘功能",
+          "value": "自动、手动、添加除尘数据",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-3",
+      "title": "记录系统",
+      "rows": [
+        {
+          "label": "记录格式",
+          "value": "相机文件系统设计规则2.0",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        },
+        {
+          "label": "图像类型",
+          "value": "JPEG、RAW（14位，佳能原创）； 可以同时记录RAW+JPEG",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        },
+        {
+          "label": "记录像素",
+          "value": "L（大）：约1790万像素（5184×3456）； M（中）：约800万像素（3456×2304）； S1（小1）：约450万像素（2592×1728）； S2（小2）：约250万像素（1920×1280）； S3（小3）：约35万像素（720×480）； RAW：约1790万像素（5184×3456）； M-RAW：约1010万像素（3888×2592）； S-RAW：约450万像素（2592×1728）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        },
+        {
+          "label": "创建/选择文件夹",
+          "value": "可以",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-4",
+      "title": "拍摄期间的图像处理",
+      "rows": [
+        {
+          "label": "照片风格",
+          "value": "标准、人像、风光、中性、可靠设置、单色、用户定义1～3",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        },
+        {
+          "label": "创意效果选择功能",
+          "value": "按选择的氛围效果拍摄，根据照明或场景类型拍摄",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        },
+        {
+          "label": "白平衡",
+          "value": "可使用自动、预设（日光、阴影、阴天、钨丝灯、白色荧光灯、闪光灯）、用户自定义、色温设置（约2500-10000K）、白平衡矫正、白平衡包围曝光 * 支持色温信息传输",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        },
+        {
+          "label": "降噪",
+          "value": "可应用于长时间曝光和高ISO感光度拍摄",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        },
+        {
+          "label": "自动图像亮度矫正",
+          "value": "自动亮度优化",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        },
+        {
+          "label": "高光色调 优先",
+          "value": "具备",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        },
+        {
+          "label": "镜头周边光亮校正",
+          "value": "具备",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-5",
+      "title": "取景器",
+      "rows": [
+        {
+          "label": "类型",
+          "value": "眼平五棱镜",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        },
+        {
+          "label": "视野率",
+          "value": "垂直／水平方向约为96％（眼点约为22mm）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        },
+        {
+          "label": "放大倍率",
+          "value": "约0.95倍（-1m-1、使用50mm镜头对无限远处对焦）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        },
+        {
+          "label": "眼点",
+          "value": "约22mm （自目镜透镜中央起,-1m-1时）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        },
+        {
+          "label": "屈光度调节范围",
+          "value": "约-3.0 ～ +1.0 m-1（dpt）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        },
+        {
+          "label": "对焦屏",
+          "value": "可更换（另售两种类型）、配备Ef-A",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        },
+        {
+          "label": "反光镜",
+          "value": "快回型",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        },
+        {
+          "label": "景深预览",
+          "value": "具备",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-6",
+      "title": "自动对焦",
+      "rows": [
+        {
+          "label": "类型",
+          "value": "TTL辅助影像重合、相位检测",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        },
+        {
+          "label": "自动对焦点",
+          "value": "9（全部为十字型）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        },
+        {
+          "label": "测光范围",
+          "value": "EV -0.5-18（常温、ISO 100）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        },
+        {
+          "label": "对焦模式",
+          "value": "单次自动对焦、人工智能伺服自动对焦、 人工智能自动对焦、手动对焦（MF）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        },
+        {
+          "label": "自动对焦辅助光",
+          "value": "由内置闪光灯发出的短促连续闪光",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-7",
+      "title": "曝光控制",
+      "rows": [
+        {
+          "label": "测光模式",
+          "value": "63区TTL全开光圈测光； ・评价测光（可与任意自动对焦点联动）； ・局部测光（取景器中央约6.5%的面积）； ・点测光（取景器中央约2.8%的面积）； ・中央重点平均测光",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        },
+        {
+          "label": "测光范围",
+          "value": "EV1～20（常温・使用EF 50mm f/1.4 USM镜头・ISO100）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        },
+        {
+          "label": "曝光控制",
+          "value": "程序自动曝光(全自动、闪光灯禁用、创意自动、人像、风光、微距、运动、夜景人像、程序)、快门优先自动曝光、光圈优先自动曝光、手动曝光、B门曝光",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        },
+        {
+          "label": "ISO感光度 (推荐曝光指数)",
+          "value": "基本拍摄区模式：ISO 100～3200 自动设置； 创意拍摄区模式：ISO 100 ～ 6400 手动设置(以1/3级为单位)、自动在ISO 100 ～ 6400之间设定、或ISO扩展至”H”（相当于ISO 12800）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        },
+        {
+          "label": "曝光补偿",
+          "value": "手动：±5级间以1/3或1/2级为单位调节； 自动包围曝光：±3级间以1/3或1/2级为单位调节（可与手动曝光补偿组合使用）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        },
+        {
+          "label": "自动曝光锁",
+          "value": "自动：在使用评价测光的单次自动对焦模式下合焦时应用； 手动：通过按自动曝光锁定按钮",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-8",
+      "title": "快门",
+      "rows": [
+        {
+          "label": "类型",
+          "value": "电子控制焦平面快门",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        },
+        {
+          "label": "快门速度",
+          "value": "1/8000～1/60秒(全自动模式)； 闪光灯闪光同步速度最高为1/250秒； 1/8000～30秒、B门（总快门速度范围）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-9",
+      "title": "闪光灯",
+      "rows": [
+        {
+          "label": "内置闪光灯",
+          "value": "可收回、自动弹起式闪光灯； 闪光指数：约13/43（ISO 100、以米为单位）； 闪光覆盖范围：约17mm镜头视角； 回电时间约3秒； 提供无线主控单元功能",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        },
+        {
+          "label": "外接闪光灯",
+          "value": "EX系列闪光灯（可通过相机设置功能）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        },
+        {
+          "label": "闪光测光",
+          "value": "E-TTL II自动闪光",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        },
+        {
+          "label": "闪光曝光补偿",
+          "value": "±3级间以1/3或1/2级为单位调节",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        },
+        {
+          "label": "闪光曝光锁",
+          "value": "具备",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        },
+        {
+          "label": "同步端子",
+          "value": "无",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-10",
+      "title": "驱动系统",
+      "rows": [
+        {
+          "label": "驱动模式",
+          "value": "单拍、高速连拍、低速连拍、约10秒自拍/遥控、约2秒自拍/遥控",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        },
+        {
+          "label": "连拍速度",
+          "value": "最快约5.3张/秒",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html",
+          "condition": "数字基于佳能测试标准(ISO 100、照片风格：标准)，使用4GB存储卡。"
+        },
+        {
+          "label": "最大连拍数量",
+          "value": "JPEG（大/精细）：约58张； RAW：约16张； RAW+JPEG（大/精细）：约7张 * 数字基于佳能测试标准(ISO 100、照片风格：标准)，使用4GB存储卡。",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-11",
+      "title": "电子水准仪",
+      "rows": [
+        {
+          "label": "液晶监视器上",
+          "value": "通过水准仪显示，可以1°为单位显示水平方向360°倾斜。",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        },
+        {
+          "label": "取景器内",
+          "value": "使用曝光等级标记，以1°为单位显示最大±9°的水平倾斜（竖拍时不显示）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-12",
+      "title": "实时显示拍摄",
+      "rows": [
+        {
+          "label": "长宽比设置",
+          "value": "3：2、4：3、16：9、1：1",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        },
+        {
+          "label": "对焦",
+          "value": "实时模式、面部优先实时模式（反差检测）； 快速模式（相位差检测）； 手动对焦（约能放大5倍/10倍）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        },
+        {
+          "label": "测光模式",
+          "value": "使用图像感应器进行评价测光",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        },
+        {
+          "label": "测光范围",
+          "value": "EV 0-20（常温、使用EF 50mm f/1.4 USM镜头、ISO 100）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        },
+        {
+          "label": "静音拍摄",
+          "value": "具备（模式1和2）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        },
+        {
+          "label": "显示网格线",
+          "value": "两种类型",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-13",
+      "title": "短片拍摄",
+      "rows": [
+        {
+          "label": "短片压缩格式",
+          "value": "MPEG4 AVC/H.264、可变（平均）比特率",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        },
+        {
+          "label": "音频记录格式",
+          "value": "线性PCM",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        },
+        {
+          "label": "记录格式",
+          "value": "MOV格式",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        },
+        {
+          "label": "记录尺寸/帧频",
+          "value": "1920×1080（全高清晰度）： 30p/25p/24p； 1280×720(高清晰度)： 60p/50p； 640×480(标清)： 60p/50p； 裁切640×480 : 60p/50p * 30p：29.97张/秒、25p：25.00张/秒、24p：23.976张/秒、60p：59.94张/秒、50p：50.00张/秒",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        },
+        {
+          "label": "文件尺寸",
+          "value": "1920×1080（30p/25p/24p）：约330MB/分； 1280×720（60p/50p）：约330MB/分； 640×480（60p/50p）：约165MB/分； 裁切640×480（60p/50p）：约165MB/分",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        },
+        {
+          "label": "对焦",
+          "value": "与实时显示拍摄的对焦相同",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        },
+        {
+          "label": "测光模式",
+          "value": "使用图像感应器进行中央重点平均测光和评价测光 * 根据对焦模式自动设定",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        },
+        {
+          "label": "测光范围",
+          "value": "EV 0-20（常温、使用EF 50mm f/1.4 USM镜头、ISO 100）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        },
+        {
+          "label": "曝光控制",
+          "value": "短片用程序自动曝光（可进行曝光补偿）和手动曝光",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        },
+        {
+          "label": "曝光补偿",
+          "value": "±3级间以1/3级为单位调节（静止图像：±5级）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        },
+        {
+          "label": "ISO感光度 （推荐曝光指数）",
+          "value": "自动在ISO100至6400的范围内设置； 手动曝光时，自动/手动设定ISO100 – 6400",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        },
+        {
+          "label": "录音",
+          "value": "内置单声道麦克风； 设有外接立体声麦克风端子； 可调节录音电平、具备风声抑制",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        },
+        {
+          "label": "显示网格线",
+          "value": "两种类型",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        },
+        {
+          "label": "短片编辑",
+          "value": "可在场景前后剪辑(以1秒为单位)",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-14",
+      "title": "液晶监视器",
+      "rows": [
+        {
+          "label": "类型",
+          "value": "TFT彩色液晶监视器",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        },
+        {
+          "label": "监视器尺寸和点数",
+          "value": "宽屏、约3.0″(3：2)、约104万点",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        },
+        {
+          "label": "视野率",
+          "value": "约100%",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        },
+        {
+          "label": "角度调节",
+          "value": "可能",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        },
+        {
+          "label": "亮度调节",
+          "value": "手动（7级）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-15",
+      "title": "图像回放",
+      "rows": [
+        {
+          "label": "图像显示格式",
+          "value": "单张图像、单张图像＋信息（基本信息、详细信息、柱状图）、4张图像索引、9张图像索引、可旋转图像",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        },
+        {
+          "label": "放大显示",
+          "value": "约1.5倍～10倍",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        },
+        {
+          "label": "图像浏览方法",
+          "value": "单张图像、跳转（按10或100张图像、拍摄日期、文件夹、短片、静止图像、评分）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        },
+        {
+          "label": "高光警告",
+          "value": "曝光过度的高光区域闪烁",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        },
+        {
+          "label": "幻灯片播放",
+          "value": "全部图像、以日期、以文件夹、短片、静止图像或评分； 可选择三种过渡效果",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        },
+        {
+          "label": "短片回放",
+          "value": "允许（液晶监视器、视频/音频输出、HDMI输出）； 内置扬声器",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-16",
+      "title": "图像的后期处理",
+      "rows": [
+        {
+          "label": "相机内的RAW图像处理",
+          "value": "亮度调节、白平衡、照片风格、自动亮度优化、高ISO感光度降噪功能、JPEG图像记录画质、色彩空间、周边光量校正、失真校正和色差校正",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        },
+        {
+          "label": "创意滤镜",
+          "value": "颗粒黑白、柔焦、玩具相机效果和微缩景观效果",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        },
+        {
+          "label": "调整尺寸",
+          "value": "可能",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        },
+        {
+          "label": "评分",
+          "value": "具备",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-19",
+      "title": "接口",
+      "rows": [
+        {
+          "label": "音频/视频输出/数字端子",
+          "value": "模拟视频（与NTSC/PAL兼容）/立体声音频输出； 用于计算机通信和直接打印（相当于Hi-Speed USB）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        },
+        {
+          "label": "HDMI迷你输出端子",
+          "value": "C型（自动切换分辨率）、CEC兼容",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        },
+        {
+          "label": "外接麦克风输入端子",
+          "value": "3.5毫米直径立体声微型插孔",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        },
+        {
+          "label": "遥控端子",
+          "value": "用于快门线RS-60E3",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        },
+        {
+          "label": "无线遥控",
+          "value": "支持遥控器RC-6／RC-1／RC-5",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        },
+        {
+          "label": "Eye-Fi卡",
+          "value": "兼容",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-20",
+      "title": "电源",
+      "rows": [
+        {
+          "label": "电池",
+          "value": "电池LP-E6 （一节） * 可以通过交流电适配器套装ACK-E6使用交流电； * 安装电池盒兼手柄BG-E9时，可以使用5号（AA/LR6）电池",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        },
+        {
+          "label": "电池信息",
+          "value": "显示剩余电量、快门释放次数和充电性能",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        },
+        {
+          "label": "电池拍摄能力 （基于CIPA测试标准）",
+          "value": "使用取景器拍摄： 常温（23℃）时约1100张、低温（0℃）时约1000张； 使用实时显示拍摄： 常温（23℃）时约320张、低温（0℃）时约280张",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        },
+        {
+          "label": "短片拍摄时间",
+          "value": "常温（23℃） 时约2小时； 低温（0℃）时约1小时40分钟； （使用充满电的电池LP-E6）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-21",
+      "title": "尺寸和重量",
+      "rows": [
+        {
+          "label": "尺寸 (基于CIPA测试标准)",
+          "value": "约144.5（宽）× 105.8（高）× 78.6（厚） mm",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        },
+        {
+          "label": "重量",
+          "value": "约755g（基于CIPA测试标准） ／约675g（仅机身）",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        }
+      ]
+    },
+    {
+      "id": "museum-22",
+      "title": "操作环境",
+      "rows": [
+        {
+          "label": "工作温度范围",
+          "value": "0°C～＋40°C",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        },
+        {
+          "label": "工作湿度范围",
+          "value": "85%或更小",
+          "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+        }
+      ]
+    }
+  ]
+}
