@@ -1,0 +1,301 @@
+{
+  "id": "canon-powershot-v1",
+  "name": "Canon PowerShot V1",
+  "brand": "canon",
+  "year": 2025,
+  "format": "1.4英寸",
+  "type": "固定镜头相机",
+  "megapixels": 22.3,
+  "width": 118.3,
+  "height": 68.0,
+  "depth": 52.5,
+  "description": "Canon PowerShot V1，1.4英寸数码固定镜头相机。",
+  "sourceUrl": "https://cam.start.canon/zh/C016/manual/html/UG-11_Reference_0080.html",
+  "verification": "verified",
+  "digital": true,
+  "specGroups": [
+    {
+      "id": "spec-1",
+      "title": "镜头",
+      "rows": [
+        {
+          "label": "实际焦距",
+          "value": "8.2–25.6 mm",
+          "sourceUrl": "https://cam.start.canon/zh/C016/manual/html/UG-11_Reference_0080.html"
+        },
+        {
+          "label": "静态照片等效焦距",
+          "value": "约16–50 mm",
+          "sourceUrl": "https://cam.start.canon/zh/C016/manual/html/UG-11_Reference_0080.html",
+          "condition": "静止图像无裁切；35mm等效。"
+        },
+        {
+          "label": "视频等效焦距",
+          "value": "约17–52 mm",
+          "sourceUrl": "https://cam.start.canon/zh/C016/manual/html/UG-11_Reference_0080.html",
+          "condition": "4K、16:9；35mm等效。"
+        },
+        {
+          "label": "最大光圈",
+          "value": "f/2.8–4.5",
+          "sourceUrl": "https://cam.start.canon/zh/C016/manual/html/UG-11_Reference_0080.html"
+        },
+        {
+          "label": "最小光圈",
+          "value": "广角及远摄均为f/11",
+          "sourceUrl": "https://cam.start.canon/zh/C016/manual/html/UG-11_Reference_0080.html"
+        },
+        {
+          "label": "光圈叶片",
+          "value": "9片",
+          "sourceUrl": "https://cam.start.canon/zh/C016/manual/html/UG-11_Reference_0080.html"
+        },
+        {
+          "label": "镜头结构",
+          "value": "8组9片",
+          "sourceUrl": "https://cam.start.canon/zh/C016/manual/html/UG-11_Reference_0080.html"
+        },
+        {
+          "label": "对焦范围",
+          "value": "广角0.05 m至无限远；远摄0.15 m至无限远",
+          "sourceUrl": "https://cam.start.canon/zh/C016/manual/html/UG-11_Reference_0080.html"
+        }
+      ]
+    },
+    {
+      "id": "spec-2",
+      "title": "传感器",
+      "rows": [
+        {
+          "label": "传感器类型",
+          "value": "1.4型CMOS，约18.4×12.3 mm",
+          "sourceUrl": "https://cam.start.canon/zh/C016/manual/html/UG-11_Reference_0080.html"
+        },
+        {
+          "label": "静态有效像素",
+          "value": "最高约2230万像素",
+          "sourceUrl": "https://cam.start.canon/zh/C016/manual/html/UG-11_Reference_0080.html",
+          "condition": "某些图像处理可能降低有效像素。"
+        },
+        {
+          "label": "视频有效像素",
+          "value": "最高约1870万像素",
+          "sourceUrl": "https://cam.start.canon/zh/C016/manual/html/UG-11_Reference_0080.html"
+        },
+        {
+          "label": "总像素",
+          "value": "约2390万像素",
+          "sourceUrl": "https://cam.start.canon/zh/C016/manual/html/UG-11_Reference_0080.html"
+        }
+      ]
+    },
+    {
+      "id": "spec-3",
+      "title": "记录与存储",
+      "rows": [
+        {
+          "label": "图像记录格式",
+          "value": "JPEG、HEIF、RAW、C-RAW、全像素双核RAW；RAW扩展名为.CR3",
+          "sourceUrl": "https://cam.start.canon/zh/C016/manual/html/UG-11_Reference_0080.html"
+        },
+        {
+          "label": "最大静态图像",
+          "value": "5760×3840，约2210万记录像素",
+          "sourceUrl": "https://cam.start.canon/zh/C016/manual/html/UG-11_Reference_0080.html",
+          "condition": "3:2；记录像素数量与传感器有效像素数量不同。"
+        },
+        {
+          "label": "记录标准",
+          "value": "DCF 2.0及Exif 2.31",
+          "sourceUrl": "https://cam.start.canon/zh/C016/manual/html/UG-11_Reference_0080.html"
+        },
+        {
+          "label": "存储卡",
+          "value": "SD／SDHC／SDXC；支持UHS-I、UHS-II",
+          "sourceUrl": "https://cam.start.canon/zh/C016/manual/html/UG-11_Reference_0080.html"
+        }
+      ]
+    },
+    {
+      "id": "spec-4",
+      "title": "自动对焦",
+      "rows": [
+        {
+          "label": "对焦系统",
+          "value": "全像素双核CMOS自动对焦",
+          "sourceUrl": "https://cam.start.canon/zh/C016/manual/html/UG-11_Reference_0080.html"
+        },
+        {
+          "label": "静态对焦亮度范围",
+          "value": "广角EV -4.0～20；远摄EV -2.0～20",
+          "sourceUrl": "https://cam.start.canon/zh/C016/manual/html/UG-11_Reference_0080.html",
+          "condition": "中央自动对焦点、单次自动对焦、室温、ISO 100。"
+        },
+        {
+          "label": "对焦操作",
+          "value": "单次自动对焦、人工智能自动对焦、伺服自动对焦；支持手动对焦",
+          "sourceUrl": "https://cam.start.canon/zh/C016/manual/html/UG-11_Reference_0080.html"
+        },
+        {
+          "label": "自动选择区域",
+          "value": "静态最多425区（25×17）；视频最多375区（25×15）",
+          "sourceUrl": "https://cam.start.canon/zh/C016/manual/html/UG-11_Reference_0080.html",
+          "condition": "区域水平与垂直约90%；数量随设置变化。"
+        },
+        {
+          "label": "可选对焦位置",
+          "value": "静态最多3431个；视频最多3139个",
+          "sourceUrl": "https://cam.start.canon/zh/C016/manual/html/UG-11_Reference_0080.html",
+          "condition": "单点自动对焦并使用十字键选择；位置数量不代表对焦性能。"
+        }
+      ]
+    },
+    {
+      "id": "spec-5",
+      "title": "曝光与驱动",
+      "rows": [
+        {
+          "label": "感光度",
+          "value": "自动ISO 100–32000；手动ISO 100至H（相当于51200）",
+          "sourceUrl": "https://www.canon-europe.com/cameras/powershot-v1/specifications/"
+        },
+        {
+          "label": "连续拍摄",
+          "value": "机械快门最高15张/秒；电子快门最高30张/秒",
+          "sourceUrl": "https://www.canon-europe.com/cameras/powershot-v1/specifications/",
+          "condition": "所列为最高连拍速度。"
+        }
+      ]
+    },
+    {
+      "id": "spec-6",
+      "title": "视频",
+      "rows": [
+        {
+          "label": "视频格式",
+          "value": "MP4；H.264／MPEG-4 AVC或H.265／HEVC",
+          "sourceUrl": "https://cam.start.canon/zh/C016/manual/html/UG-11_Reference_0080.html"
+        },
+        {
+          "label": "普通4K视频",
+          "value": "3840×2160；29.97／25.00／23.98 fps；IPB标准或IPB轻",
+          "sourceUrl": "https://cam.start.canon/zh/C016/manual/html/UG-11_Reference_0080.html"
+        },
+        {
+          "label": "高帧率4K视频",
+          "value": "3840×2160；59.94／50.00 fps",
+          "sourceUrl": "https://cam.start.canon/zh/C016/manual/html/UG-11_Reference_0080.html",
+          "condition": "采用裁切拍摄。"
+        },
+        {
+          "label": "普通全高清视频",
+          "value": "1920×1080；59.94／50.00／29.97／25.00／23.98 fps",
+          "sourceUrl": "https://cam.start.canon/zh/C016/manual/html/UG-11_Reference_0080.html"
+        },
+        {
+          "label": "全高清高帧率视频",
+          "value": "1920×1080；119.88／100.00 fps",
+          "sourceUrl": "https://cam.start.canon/zh/C016/manual/html/UG-11_Reference_0080.html",
+          "condition": "高帧频视频不记录音频。"
+        },
+        {
+          "label": "Canon Log",
+          "value": "支持Canon Log 3 10位，YCbCr 4:2:2",
+          "sourceUrl": "https://cam.start.canon/zh/C016/manual/html/UG-11_Reference_0080.html"
+        },
+        {
+          "label": "内置麦克风",
+          "value": "立体声",
+          "sourceUrl": "https://cam.start.canon/zh/C016/manual/html/UG-11_Reference_0080.html"
+        },
+        {
+          "label": "单段录制时间",
+          "value": "普通视频最长6小时；119.88／100.00 fps高帧频视频最长1小时30分钟",
+          "sourceUrl": "https://cam.start.canon/zh/C016/manual/html/UG-11_Reference_0080.html",
+          "condition": "过热、电源耗尽、错误或其他原因可能提前停止。"
+        }
+      ]
+    },
+    {
+      "id": "spec-7",
+      "title": "显示与连接",
+      "rows": [
+        {
+          "label": "显示屏",
+          "value": "约7.5 cm，3:2，TFT彩色液晶屏，约104万点",
+          "sourceUrl": "https://cam.start.canon/zh/C016/manual/html/UG-11_Reference_0080.html"
+        },
+        {
+          "label": "屏幕视角",
+          "value": "水平和垂直约170°",
+          "sourceUrl": "https://cam.start.canon/zh/C016/manual/html/UG-11_Reference_0080.html"
+        },
+        {
+          "label": "触摸屏",
+          "value": "电容式",
+          "sourceUrl": "https://cam.start.canon/zh/C016/manual/html/UG-11_Reference_0080.html"
+        },
+        {
+          "label": "显示覆盖范围",
+          "value": "垂直和水平约100%",
+          "sourceUrl": "https://cam.start.canon/zh/C016/manual/html/UG-11_Reference_0080.html",
+          "condition": "图像大小为L、3:2长宽比。"
+        },
+        {
+          "label": "HDMI接口",
+          "value": "HDMI输出端子Type D；不支持CEC",
+          "sourceUrl": "https://cam.start.canon/zh/C016/manual/html/UG-11_Reference_0080.html"
+        }
+      ]
+    },
+    {
+      "id": "spec-8",
+      "title": "无线连接",
+      "rows": [
+        {
+          "label": "Wi-Fi标准",
+          "value": "IEEE 802.11b/g/n；2.4 GHz",
+          "sourceUrl": "https://cam.start.canon/zh/C016/manual/html/UG-11_Reference_0080.html"
+        },
+        {
+          "label": "无线频道",
+          "value": "2412–2462 MHz，频道1–11",
+          "sourceUrl": "https://cam.start.canon/zh/C016/manual/html/UG-11_Reference_0080.html"
+        },
+        {
+          "label": "蓝牙",
+          "value": "Bluetooth 4.2，低功耗技术",
+          "sourceUrl": "https://cam.start.canon/zh/C016/manual/html/UG-11_Reference_0080.html"
+        }
+      ]
+    },
+    {
+      "id": "spec-9",
+      "title": "电源与机身",
+      "rows": [
+        {
+          "label": "电池",
+          "value": "一块LP-E17",
+          "sourceUrl": "https://www.canon-europe.com/cameras/powershot-v1/specifications/"
+        },
+        {
+          "label": "外形尺寸",
+          "value": "约118.3×68.0×52.5 mm",
+          "sourceUrl": "https://cam.start.canon/zh/C016/manual/html/UG-11_Reference_0080.html",
+          "condition": "CIPA准则。"
+        },
+        {
+          "label": "重量",
+          "value": "约379 g（仅机身）；约426 g（含电池及存储卡）",
+          "sourceUrl": "https://cam.start.canon/zh/C016/manual/html/UG-11_Reference_0080.html",
+          "condition": "不含靴盖或挡风罩。"
+        },
+        {
+          "label": "工作环境",
+          "value": "0–40℃；相对湿度10–90%",
+          "sourceUrl": "https://cam.start.canon/zh/C016/manual/html/UG-11_Reference_0080.html"
+        }
+      ]
+    }
+  ]
+}

@@ -1,3 +1,4 @@
+import { formatReleaseDate } from "./releaseDate";
 import { useState } from 'react';
 import { Columns2, ArrowUpRight } from 'lucide-react';
 import { cameras, brands, type Camera } from './data';
@@ -23,7 +24,7 @@ export default function ComparePage({ compared, compareIds, diff, setDiff, setSe
   const [copyStatus, setCopyStatus] = useState('');
   const update = (ids: string[]) => { setSelection(ids); window.location.hash = comparisonPath(ids); };
   const rows: [string, (camera: Camera) => string][] = [
-    ['品牌', c => c.brand], ['发布年份', c => val(c.year)], ['器材类型', c => c.type], ['画幅', c => c.format], ['有效像素', c => val(c.megapixels, ' MP')], ['宽度', c => val(c.width, ' mm')], ['高度', c => val(c.height, ' mm')], ['厚度', c => val(c.depth, ' mm')],
+    ['品牌', c => c.brand], ['发行／公布日期', c => [formatReleaseDate(c), c.releaseDate?.kind === 'announcement' ? '公布' : '', c.releaseDate?.region].filter(Boolean).join(' · ')], ['器材类型', c => c.type], ['画幅', c => c.format], ['有效像素', c => val(c.megapixels, ' MP')], ['宽度', c => val(c.width, ' mm')], ['高度', c => val(c.height, ' mm')], ['厚度', c => val(c.depth, ' mm')],
   ];
   const differs = (read: (camera: Camera) => string) => new Set(compared.map(read)).size > 1;
   const slots = Array.from({ length: MAX_COMPARISON }, (_, index) => compared[index]);

@@ -1,0 +1,379 @@
+{
+  "id": "sony-a7rvi",
+  "name": "Sony α7R VI",
+  "brand": "sony",
+  "year": 2026,
+  "format": "全画幅",
+  "type": "无反相机",
+  "megapixels": 66.8,
+  "width": 132.7,
+  "height": 96.9,
+  "depth": 82.9,
+  "description": "索尼 E 卡口全画幅无反相机，采用 Exmor RS CMOS 传感器，支持主体识别自动对焦与五轴机身防抖。",
+  "sourceUrl": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7rm6/specifications",
+  "verification": "verified",
+  "digital": true,
+  "specGroups": [
+    {
+      "id": "sensor",
+      "title": "传感器与卡口",
+      "rows": [
+        {
+          "label": "镜头卡口",
+          "value": "Sony E 卡口",
+          "sourceUrl": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7rm6/specifications"
+        },
+        {
+          "label": "传感器",
+          "value": "全画幅 Exmor RS CMOS，35.9 x 24.0 mm",
+          "sourceUrl": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7rm6/specifications"
+        },
+        {
+          "label": "照片有效像素",
+          "value": "最高约 66.8 百万像素；随镜头及相机设置变化",
+          "sourceUrl": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7rm6/specifications"
+        },
+        {
+          "label": "视频有效像素",
+          "value": "最高约 55.8 百万像素；随镜头及相机设置变化",
+          "sourceUrl": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7rm6/specifications"
+        },
+        {
+          "label": "总像素",
+          "value": "约 . 百万像素",
+          "sourceUrl": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7rm6/specifications"
+        },
+        {
+          "label": "除尘系统",
+          "value": "支持",
+          "sourceUrl": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7rm6/specifications"
+        },
+        {
+          "label": "白平衡色温范围",
+          "value": "2500–9900K",
+          "sourceUrl": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7rm6/specifications"
+        }
+      ]
+    },
+    {
+      "id": "still",
+      "title": "照片记录",
+      "rows": [
+        {
+          "label": "3:2 照片尺寸",
+          "value": "全画幅 大： 9984 x 6656 (66 M), 中： 6528 x 4352 (28 M), 小： 4992 x 3328 (17 M), APS-C 中： 6528 x 4352 (28 M), 小： 4992 x 3328 (17 M)",
+          "sourceUrl": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7rm6/specifications"
+        },
+        {
+          "label": "照片格式",
+          "value": "JPEG（DCF 2.0、Exif 2.32、MPF）、HEIF（MPEG-A MIAF）、RAW（Sony ARW 6.0）",
+          "sourceUrl": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7rm6/specifications"
+        },
+        {
+          "label": "14 位 RAW",
+          "value": "支持",
+          "sourceUrl": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7rm6/specifications"
+        }
+      ]
+    },
+    {
+      "id": "video",
+      "title": "视频记录",
+      "rows": [
+        {
+          "label": "视频编码",
+          "value": "XAVC S：MPEG-4 AVC/H.264；XAVC HS：MPEG-H HEVC/H.265",
+          "sourceUrl": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7rm6/specifications"
+        },
+        {
+          "label": "XAVC S-I 4K",
+          "value": "3840×2160，4:2:2 10bit；59.94p 600Mbps、50p 500Mbps、29.97p 300Mbps、25p 250Mbps、23.98p 240Mbps",
+          "sourceUrl": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7rm6/specifications"
+        },
+        {
+          "label": "基础音频记录",
+          "value": "LPCM 双声道，48kHz、16bit",
+          "sourceUrl": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7rm6/specifications"
+        },
+        {
+          "label": "代理视频记录",
+          "value": "支持",
+          "sourceUrl": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7rm6/specifications"
+        },
+        {
+          "label": "慢及快动作",
+          "value": "支持",
+          "sourceUrl": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7rm6/specifications"
+        },
+        {
+          "label": "时间码及用户位",
+          "value": "支持",
+          "sourceUrl": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7rm6/specifications"
+        },
+        {
+          "label": "XAVC HS 8K",
+          "value": "7680×4320；4:2:0 10bit 的 29.97p／25p／23.98p 可选 400／200Mbps；4:2:2 10bit 可选 520／260Mbps；视角缩小，APS-C S35 固定关闭，建议使用全画幅镜头",
+          "sourceUrl": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7rm6/specifications"
+        }
+      ]
+    },
+    {
+      "id": "storage",
+      "title": "存储",
+      "rows": [
+        {
+          "label": "存储卡插槽",
+          "value": "卡槽 1：SD（UHS-I/II）或 CFexpress Type A；卡槽 2：SD（UHS-I/II）或 CFexpress Type A",
+          "sourceUrl": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7rm6/specifications"
+        }
+      ]
+    },
+    {
+      "id": "focus",
+      "title": "自动对焦",
+      "rows": [
+        {
+          "label": "对焦系统",
+          "value": "快速混合 AF：相位检测与对比度检测",
+          "sourceUrl": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7rm6/specifications"
+        },
+        {
+          "label": "照片对焦点",
+          "value": "最多 759 个相位检测点",
+          "sourceUrl": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7rm6/specifications"
+        },
+        {
+          "label": "视频对焦点",
+          "value": "最多 759 个相位检测点",
+          "sourceUrl": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7rm6/specifications"
+        },
+        {
+          "label": "主体识别",
+          "value": "自动选择、人物、动物、鸟、昆虫、汽车、火车、飞机；照片及视频均支持",
+          "sourceUrl": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7rm6/specifications"
+        },
+        {
+          "label": "对焦检测范围",
+          "value": "EV−6–20（相当于 ISO100，安装 F1.2 镜头，AF-S）",
+          "sourceUrl": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7rm6/specifications"
+        },
+        {
+          "label": "对焦辅助灯",
+          "value": "内置 LED",
+          "sourceUrl": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7rm6/specifications"
+        },
+        {
+          "label": "明亮监控下对焦检测范围",
+          "value": "EV−11–20（ISO100、F1.2 镜头、AF-S，实时取景亮度设为更亮）",
+          "sourceUrl": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7rm6/specifications"
+        }
+      ]
+    },
+    {
+      "id": "exposure",
+      "title": "曝光与测光",
+      "rows": [
+        {
+          "label": "ISO 感光度",
+          "value": "照片 ISO100–32000，可扩展至 50–102400；视频 ISO100–32000 等效；自动 ISO100–12800，可设上下限；视频采用动态增强防抖时上限为 ISO25600",
+          "sourceUrl": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7rm6/specifications"
+        },
+        {
+          "label": "曝光补偿",
+          "value": "±5EV，1/3 或 1/2EV 步长",
+          "sourceUrl": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7rm6/specifications"
+        },
+        {
+          "label": "测光系统",
+          "value": "1200 区评价测光",
+          "sourceUrl": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7rm6/specifications"
+        },
+        {
+          "label": "测光范围",
+          "value": "EV−5–20（ISO100、F1.2 镜头）",
+          "sourceUrl": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7rm6/specifications"
+        }
+      ]
+    },
+    {
+      "id": "view",
+      "title": "取景与显示",
+      "rows": [
+        {
+          "label": "电子取景器",
+          "value": "0.64-型 (1.6 cm) 电子取景器 (Quad-XGA OLED)",
+          "sourceUrl": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7rm6/specifications"
+        },
+        {
+          "label": "取景器点数",
+          "value": "9 437 184 点",
+          "sourceUrl": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7rm6/specifications"
+        },
+        {
+          "label": "取景倍率",
+          "value": "约 0.90 倍（50mm 镜头对焦无限远，−1m⁻¹）",
+          "sourceUrl": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7rm6/specifications"
+        },
+        {
+          "label": "屈光度调节",
+          "value": "−4.0 至 +3.0m⁻¹",
+          "sourceUrl": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7rm6/specifications"
+        },
+        {
+          "label": "显示屏",
+          "value": "3.2 型 TFT",
+          "sourceUrl": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7rm6/specifications"
+        },
+        {
+          "label": "显示屏点数",
+          "value": "2,095,104 点",
+          "sourceUrl": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7rm6/specifications"
+        },
+        {
+          "label": "触摸屏",
+          "value": "支持",
+          "sourceUrl": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7rm6/specifications"
+        },
+        {
+          "label": "屏幕调整角度",
+          "value": "向上约 98°、向下约 40°、侧向约 180°、旋转约 270°",
+          "sourceUrl": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7rm6/specifications"
+        }
+      ]
+    },
+    {
+      "id": "shutter",
+      "title": "快门与防抖",
+      "rows": [
+        {
+          "label": "快门类型",
+          "value": "机械及电子快门",
+          "sourceUrl": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7rm6/specifications"
+        },
+        {
+          "label": "快门速度",
+          "value": "照片电子／机械快门 1/8000–30 秒，机械快门另有 B 门；视频 1/8000–1 秒",
+          "sourceUrl": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7rm6/specifications"
+        },
+        {
+          "label": "机身防抖",
+          "value": "传感器位移式五轴补偿；效果取决于镜头规格",
+          "sourceUrl": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7rm6/specifications"
+        },
+        {
+          "label": "防抖补偿效果",
+          "value": "中心 8.5 档、边缘 7.0 档；CIPA2024 标准，俯仰／偏航／滚转，FE 50mm F1.2 GM 镜头，关闭长曝光降噪",
+          "sourceUrl": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7rm6/specifications"
+        },
+        {
+          "label": "防抖模式",
+          "value": "照片：开／关；视频：动态增强／增强／标准／关",
+          "sourceUrl": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7rm6/specifications"
+        },
+        {
+          "label": "最高连拍",
+          "value": "Hi+：电子快门 30 张／秒，机械快门 10 张／秒；随拍摄条件及存储卡变化；AF-C 时速度还受镜头兼容性影响",
+          "sourceUrl": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7rm6/specifications"
+        }
+      ]
+    },
+    {
+      "id": "interface",
+      "title": "接口与连接",
+      "rows": [
+        {
+          "label": "麦克风接口",
+          "value": "3.5mm 立体声",
+          "sourceUrl": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7rm6/specifications"
+        },
+        {
+          "label": "耳机接口",
+          "value": "3.5mm 立体声",
+          "sourceUrl": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7rm6/specifications"
+        },
+        {
+          "label": "USB-C",
+          "value": "USB 3.2，10Gbps；另有 USB 2.0 480Mbps 的第二个 USB-C 端口",
+          "sourceUrl": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7rm6/specifications"
+        },
+        {
+          "label": "蓝牙",
+          "value": "5.3，2.4GHz",
+          "sourceUrl": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7rm6/specifications"
+        },
+        {
+          "label": "无线局域网",
+          "value": "IEEE 802.11a/b/g/n/ac/ax，2.4／5／6GHz；部分地区仅支持 2.4GHz 或 2.4／5GHz",
+          "sourceUrl": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7rm6/specifications"
+        },
+        {
+          "label": "电脑连接模式",
+          "value": "大容量存储／MTP",
+          "sourceUrl": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7rm6/specifications"
+        },
+        {
+          "label": "多功能热靴",
+          "value": "支持数字音频接口",
+          "sourceUrl": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7rm6/specifications"
+        }
+      ]
+    },
+    {
+      "id": "power",
+      "title": "电源与机身",
+      "rows": [
+        {
+          "label": "电池型号",
+          "value": "NP-SA100",
+          "sourceUrl": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7rm6/specifications"
+        },
+        {
+          "label": "照片续航（CIPA）",
+          "value": "取景器约 600 张，显示屏约 710 张",
+          "sourceUrl": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7rm6/specifications"
+        },
+        {
+          "label": "连续视频续航（CIPA）",
+          "value": "取景器约 215 分钟，显示屏约 215 分钟",
+          "sourceUrl": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7rm6/specifications"
+        },
+        {
+          "label": "USB 供电及机内充电",
+          "value": "支持 USB-C，与 USB Power Delivery 兼容",
+          "sourceUrl": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7rm6/specifications"
+        },
+        {
+          "label": "尺寸（宽×高×深）",
+          "value": "132.7×96.9×82.9mm",
+          "sourceUrl": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7rm6/specifications"
+        },
+        {
+          "label": "仅机身重量",
+          "value": "约 622g",
+          "sourceUrl": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7rm6/specifications"
+        },
+        {
+          "label": "重量（含电池及存储卡）",
+          "value": "约 713g",
+          "sourceUrl": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7rm6/specifications"
+        },
+        {
+          "label": "工作温度",
+          "value": "0–40℃",
+          "sourceUrl": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7rm6/specifications"
+        }
+      ]
+    },
+    {
+      "id": "release",
+      "title": "上市信息",
+      "rows": [
+        {
+          "label": "上市时间",
+          "value": "2026 年 6 月",
+          "sourceUrl": "https://www.sony.com/en/SonyInfo/IR/library/er/pdf/26q1_sonyspeech.pdf"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,332 @@
+{
+  "id": "nikon-d5000",
+  "name": "Nikon D5000",
+  "brand": "nikon",
+  "year": 2009,
+  "format": "APS-C",
+  "type": "单反相机",
+  "megapixels": 12.3,
+  "width": 127,
+  "height": 104,
+  "depth": 80,
+  "description": "Nikon D5000，尼康DX画幅F卡口数码单反相机，配备可翻转显示屏。",
+  "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d5000/spec.html",
+  "verification": "verified",
+  "digital": true,
+  "specGroups": [
+    {
+      "id": "g1",
+      "title": "基本与传感器",
+      "rows": [
+        {
+          "label": "相机类型",
+          "value": "可换镜头数码单反相机",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d5000/spec.html"
+        },
+        {
+          "label": "镜头卡口",
+          "value": "尼康F卡口，带AF触点",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d5000/spec.html"
+        },
+        {
+          "label": "画幅",
+          "value": "DX画幅；35mm等效视角约为镜头焦距的1.5倍",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d5000/spec.html"
+        },
+        {
+          "label": "有效像素",
+          "value": "1230万像素",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d5000/spec.html"
+        },
+        {
+          "label": "总像素",
+          "value": "1290万像素",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d5000/spec.html"
+        },
+        {
+          "label": "图像传感器",
+          "value": "23.6×15.8mm CMOS",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d5000/spec.html"
+        },
+        {
+          "label": "除尘系统",
+          "value": "传感器清洁、图像除尘参考数据获取",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d5000/spec.html"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "title": "照片与存储",
+      "rows": [
+        {
+          "label": "照片尺寸",
+          "value": "L：4288×2848；M：3216×2136；S：2144×1424像素",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d5000/spec.html"
+        },
+        {
+          "label": "画质格式",
+          "value": "RAW、JPEG；支持RAW+JPEG同时记录",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d5000/spec.html"
+        },
+        {
+          "label": "JPEG画质",
+          "value": "FINE、NORMAL、BASIC；压缩率约1/4、1/8、1/16",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d5000/spec.html"
+        },
+        {
+          "label": "存储介质",
+          "value": "SD、SDHC存储卡",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d5000/spec.html"
+        },
+        {
+          "label": "优化校准",
+          "value": "标准、自然、鲜艳、单色、人像、风景；可调整并注册自定义设置",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d5000/spec.html"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "title": "取景与显示",
+      "rows": [
+        {
+          "label": "取景器",
+          "value": "眼平五面镜光学取景器",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d5000/spec.html"
+        },
+        {
+          "label": "视野率",
+          "value": "上下左右约95%",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d5000/spec.html"
+        },
+        {
+          "label": "放大倍率",
+          "value": "约0.78倍（50mm f/1.4镜头、无限远、屈光度−1.0m⁻¹）",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d5000/spec.html"
+        },
+        {
+          "label": "眼点距离",
+          "value": "17.9mm（屈光度−1.0m⁻¹）",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d5000/spec.html"
+        },
+        {
+          "label": "屈光度调节",
+          "value": "−1.7～+0.7m⁻¹",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d5000/spec.html"
+        },
+        {
+          "label": "显示屏",
+          "value": "2.7英寸约23万点可翻转TFT液晶；视野率100%，亮度可调",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d5000/spec.html"
+        }
+      ]
+    },
+    {
+      "id": "g4",
+      "title": "快门与驱动",
+      "rows": [
+        {
+          "label": "快门类型",
+          "value": "电子控制纵走式焦平面快门",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d5000/spec.html"
+        },
+        {
+          "label": "快门速度",
+          "value": "1/4000～30秒；B门，T门需ML-L3遥控器",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d5000/spec.html"
+        },
+        {
+          "label": "闪光同步速度",
+          "value": "1/200秒及更慢",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d5000/spec.html"
+        },
+        {
+          "label": "连拍速度",
+          "value": "最高约4张/秒；条件：手动对焦、S/M模式、快门1/250秒或更快，其他默认",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d5000/spec.html"
+        },
+        {
+          "label": "自拍",
+          "value": "2、5、10、20秒；可设置拍摄1～9张",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d5000/spec.html"
+        }
+      ]
+    },
+    {
+      "id": "g5",
+      "title": "曝光与测光",
+      "rows": [
+        {
+          "label": "测光系统",
+          "value": "420像素RGB传感器，TTL全开光圈测光",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d5000/spec.html"
+        },
+        {
+          "label": "测光模式",
+          "value": "矩阵、中央重点、点测光",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d5000/spec.html"
+        },
+        {
+          "label": "测光范围",
+          "value": "矩阵/中央重点0～20EV；点测光2～20EV（ISO 100、f/1.4、20℃）",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d5000/spec.html"
+        },
+        {
+          "label": "曝光模式",
+          "value": "自动、场景模式、P程序自动、S快门优先、A光圈优先、M手动",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d5000/spec.html"
+        },
+        {
+          "label": "曝光补偿",
+          "value": "±5EV；1/3、1/2EV步长",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d5000/spec.html"
+        },
+        {
+          "label": "感光度",
+          "value": "ISO 200～3200；可扩展至等效ISO 100～6400；支持自动ISO",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d5000/spec.html"
+        },
+        {
+          "label": "白平衡",
+          "value": "自动、12种手动选项（可微调）、预设；支持白平衡包围",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d5000/spec.html"
+        }
+      ]
+    },
+    {
+      "id": "g6",
+      "title": "自动对焦",
+      "rows": [
+        {
+          "label": "取景器对焦",
+          "value": "TTL相位检测，Multi-CAM 1000模块",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d5000/spec.html"
+        },
+        {
+          "label": "对焦点",
+          "value": "11点，其中1个十字型",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d5000/spec.html"
+        },
+        {
+          "label": "AF检测范围",
+          "value": "−1～+19EV（ISO 100、20℃）",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d5000/spec.html"
+        },
+        {
+          "label": "对焦驱动",
+          "value": "AF-S、AF-C、AF-A，支持手动对焦",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d5000/spec.html"
+        },
+        {
+          "label": "对焦区域",
+          "value": "单点、动态区域、自动区域、11点3D跟踪",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d5000/spec.html"
+        },
+        {
+          "label": "实时取景对焦",
+          "value": "对比度AF；脸部识别、宽区域、标准区域、目标跟踪",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d5000/spec.html"
+        },
+        {
+          "label": "镜头自动对焦兼容性",
+          "value": "AF-S及AF-I镜头可自动对焦；无内置马达的AF镜头不能自动对焦",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d5000/spec.html"
+        }
+      ]
+    },
+    {
+      "id": "g7",
+      "title": "视频",
+      "rows": [
+        {
+          "label": "视频尺寸与帧率",
+          "value": "1280×720、640×424、320×216，均为24fps",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d5000/spec.html"
+        },
+        {
+          "label": "最长单段录制",
+          "value": "约5分钟（720p）；约20分钟（较低分辨率）",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d5000/spec.html"
+        },
+        {
+          "label": "文件与编码",
+          "value": "AVI，Motion-JPEG",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d5000/spec.html"
+        },
+        {
+          "label": "录音",
+          "value": "单声道",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d5000/spec.html"
+        }
+      ]
+    },
+    {
+      "id": "g8",
+      "title": "闪光与连接",
+      "rows": [
+        {
+          "label": "内置闪光灯",
+          "value": "弹出式；指数约17（ISO 200、米、20℃），手动全功率约18",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d5000/spec.html"
+        },
+        {
+          "label": "闪光补偿",
+          "value": "−3～+1EV；1/3、1/2EV步长",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d5000/spec.html"
+        },
+        {
+          "label": "USB",
+          "value": "Hi-Speed USB",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d5000/spec.html"
+        },
+        {
+          "label": "HDMI输出",
+          "value": "Type C；不能与机背屏同时回放",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d5000/spec.html"
+        },
+        {
+          "label": "附件端口",
+          "value": "支持MC-DC2遥控线和GP-1 GPS单元",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d5000/spec.html"
+        }
+      ]
+    },
+    {
+      "id": "g9",
+      "title": "机身与电源",
+      "rows": [
+        {
+          "label": "尺寸（宽×高×深）",
+          "value": "约127×104×80mm",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d5000/spec.html"
+        },
+        {
+          "label": "重量",
+          "value": "约560g（不含电池、SD卡和机身盖）",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d5000/spec.html"
+        },
+        {
+          "label": "电池",
+          "value": "EN-EL9a锂离子充电电池，使用1块",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d5000/spec.html"
+        },
+        {
+          "label": "三脚架接口",
+          "value": "1/4英寸（ISO 1222）",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d5000/spec.html"
+        },
+        {
+          "label": "工作温度",
+          "value": "0～40℃",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d5000/spec.html"
+        },
+        {
+          "label": "工作湿度",
+          "value": "85%以下，无凝露",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d5000/spec.html"
+        }
+      ]
+    }
+  ]
+}

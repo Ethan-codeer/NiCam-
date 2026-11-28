@@ -1,3 +1,4 @@
+import { formatReleaseDate, releaseDateLabel } from "./releaseDate";
 import { useEffect, useState } from "react";
 import {
   Aperture,
@@ -352,7 +353,7 @@ export default function App() {
           </div>
           <div>
             {intro(
-              `${c.brand.toUpperCase()} / ${c.year ?? "年份待核验"}`,
+              c.brand.toUpperCase(),
               c.name,
               c.description,
             )}
@@ -370,8 +371,12 @@ export default function App() {
                 <b>{c.type}</b>
               </div>
               <div>
-                <span>发布年份</span>
-                <b>{c.year ?? "—"}</b>
+                <span>{releaseDateLabel(c)}{c.releaseDate?.region && ` · ${c.releaseDate.region}`}</span>
+                <b>{c.releaseDate ? (
+                  <a className="camera-date-source" href={c.releaseDate.sourceUrl} target="_blank" rel="noreferrer" aria-label={`${formatReleaseDate(c)}，查看日期来源`}>
+                    <time dateTime={c.releaseDate.date}>{formatReleaseDate(c)}</time>
+                  </a>
+                ) : formatReleaseDate(c)}</b>
               </div>
             </div>
             <div className="actions">

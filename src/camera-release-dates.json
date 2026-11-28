@@ -1,0 +1,1022 @@
+{
+  "canon-10d": {
+    "date": "2003-03",
+    "kind": "release",
+    "sourceUrl": "https://global.canon/zh/c-museum/product/dslr783.html"
+  },
+  "canon-2000d": {
+    "date": "2018-03",
+    "kind": "release",
+    "sourceUrl": "https://global.canon/zh/c-museum/product/dslr873.html"
+  },
+  "canon-20d": {
+    "date": "2004-09",
+    "kind": "release",
+    "sourceUrl": "https://global.canon/zh/c-museum/product/dslr786.html"
+  },
+  "canon-250d": {
+    "date": "2019-04",
+    "kind": "release",
+    "sourceUrl": "https://global.canon/zh/c-museum/product/dslr883.html"
+  },
+  "canon-30d": {
+    "date": "2006-03",
+    "kind": "release",
+    "sourceUrl": "https://global.canon/zh/c-museum/product/dslr792.html"
+  },
+  "canon-40d": {
+    "date": "2007-09",
+    "kind": "release",
+    "sourceUrl": "https://global.canon/zh/c-museum/product/dslr795.html"
+  },
+  "canon-50d": {
+    "date": "2008-09",
+    "kind": "release",
+    "sourceUrl": "https://global.canon/zh/c-museum/product/dslr799.html"
+  },
+  "canon-5d": {
+    "date": "2005-10",
+    "kind": "release",
+    "sourceUrl": "https://global.canon/zh/c-museum/product/dslr791.html"
+  },
+  "canon-5d-mark-ii": {
+    "date": "2008-11",
+    "kind": "release",
+    "sourceUrl": "https://global.canon/zh/c-museum/product/dslr800.html"
+  },
+  "canon-5d-mark-iii": {
+    "date": "2012-03",
+    "kind": "release",
+    "sourceUrl": "https://global.canon/zh/c-museum/product/dslr808.html"
+  },
+  "canon-5d-mark-iv": {
+    "date": "2016-09",
+    "kind": "release",
+    "sourceUrl": "https://global.canon/zh/c-museum/product/dslr849.html"
+  },
+  "canon-60d": {
+    "date": "2010-09",
+    "kind": "release",
+    "sourceUrl": "https://global.canon/zh/c-museum/product/dslr805.html"
+  },
+  "canon-6d": {
+    "date": "2012-11",
+    "kind": "release",
+    "sourceUrl": "https://global.canon/zh/c-museum/product/dslr813.html"
+  },
+  "canon-6d-mark-ii": {
+    "date": "2017-08",
+    "kind": "release",
+    "sourceUrl": "https://global.canon/zh/c-museum/product/dslr866.html"
+  },
+  "canon-70d": {
+    "date": "2013-08",
+    "kind": "release",
+    "sourceUrl": "https://global.canon/zh/c-museum/product/dslr816.html"
+  },
+  "canon-7d": {
+    "date": "2009-10",
+    "kind": "release",
+    "sourceUrl": "https://global.canon/zh/c-museum/product/dslr802.html"
+  },
+  "canon-7d-mark-ii": {
+    "date": "2014-11",
+    "kind": "release",
+    "sourceUrl": "https://global.canon/zh/c-museum/product/dslr819.html"
+  },
+  "canon-80d": {
+    "date": "2016-03",
+    "kind": "release",
+    "sourceUrl": "https://global.canon/zh/c-museum/product/dslr844.html"
+  },
+  "canon-850d": {
+    "date": "2020-06",
+    "kind": "release",
+    "sourceUrl": "https://global.canon/zh/c-museum/product/dslr892.html"
+  },
+  "canon-90d": {
+    "date": "2019-09",
+    "kind": "release",
+    "sourceUrl": "https://global.canon/zh/c-museum/product/dslr887.html"
+  },
+  "canon-m": {
+    "date": "2012-09",
+    "kind": "release",
+    "sourceUrl": "https://global.canon/zh/c-museum/product/dslr812.html"
+  },
+  "canon-m2": {
+    "date": "2013-12",
+    "kind": "release",
+    "sourceUrl": "https://global.canon/zh/c-museum/product/dslr817.html"
+  },
+  "canon-m3": {
+    "date": "2015-03",
+    "kind": "release",
+    "sourceUrl": "https://global.canon/zh/c-museum/product/dslr820.html"
+  },
+  "canon-m5": {
+    "date": "2016-11",
+    "kind": "release",
+    "sourceUrl": "https://global.canon/zh/c-museum/product/dslr854.html"
+  },
+  "canon-m50": {
+    "date": "2018-03",
+    "kind": "release",
+    "sourceUrl": "https://global.canon/zh/c-museum/product/dslr874.html"
+  },
+  "canon-m6": {
+    "date": "2017-04",
+    "kind": "release",
+    "sourceUrl": "https://global.canon/zh/c-museum/product/dslr855.html"
+  },
+  "canon-powershot-v1": {
+    "date": "2025-04",
+    "kind": "release",
+    "sourceUrl": "https://global.canon/zh/c-museum/product/dcc914.html"
+  },
+  "canon-r": {
+    "date": "2018-10",
+    "kind": "release",
+    "sourceUrl": "https://global.canon/zh/c-museum/product/dslr877.html"
+  },
+  "canon-r1": {
+    "date": "2024-11",
+    "kind": "release",
+    "sourceUrl": "https://global.canon/zh/c-museum/product/dslr913.html"
+  },
+  "canon-r10": {
+    "date": "2022-07",
+    "kind": "release",
+    "sourceUrl": "https://global.canon/zh/c-museum/product/dslr902.html"
+  },
+  "canon-r100": {
+    "date": "2023-06",
+    "kind": "release",
+    "sourceUrl": "https://global.canon/zh/c-museum/product/dslr908.html"
+  },
+  "canon-r3": {
+    "date": "2021-11",
+    "kind": "release",
+    "sourceUrl": "https://global.canon/zh/c-museum/product/dslr899.html"
+  },
+  "canon-r5": {
+    "date": "2020-07",
+    "kind": "release",
+    "sourceUrl": "https://global.canon/zh/c-museum/product/dslr894.html"
+  },
+  "canon-r5-mark-ii": {
+    "date": "2024-08",
+    "kind": "release",
+    "sourceUrl": "https://global.canon/zh/c-museum/product/dslr910.html"
+  },
+  "canon-r50": {
+    "date": "2023-03",
+    "kind": "release",
+    "sourceUrl": "https://global.canon/zh/c-museum/product/dslr906.html"
+  },
+  "canon-r6": {
+    "date": "2020-08",
+    "kind": "release",
+    "sourceUrl": "https://global.canon/zh/c-museum/product/dslr895.html"
+  },
+  "canon-r6-mark-ii": {
+    "date": "2022-12",
+    "kind": "release",
+    "sourceUrl": "https://global.canon/zh/c-museum/product/dslr905.html"
+  },
+  "canon-r6-mark-iii": {
+    "date": "2025-11",
+    "kind": "release",
+    "sourceUrl": "https://personal.canon.jp/product/camera/comparison/result?comp_sp1=%7B29B6F28B-1CF1-4437-B058-76F8A8879B46%7D&comp_sp2=%7BF53A955C-7493-4C28-AC08-D399A1392079%7D&comp_sp3=%7BE8AB3E66-7C79-49AF-B1BF-7812E84FF3EE%7D",
+    "region": "日本"
+  },
+  "canon-r6-v": {
+    "date": "2026-06",
+    "kind": "release",
+    "sourceUrl": "https://personal.canon.jp/product/camera/comparison/result?comp_sp1=%7B29B6F28B-1CF1-4437-B058-76F8A8879B46%7D&comp_sp2=%7BF53A955C-7493-4C28-AC08-D399A1392079%7D&comp_sp3=%7BE8AB3E66-7C79-49AF-B1BF-7812E84FF3EE%7D",
+    "region": "日本"
+  },
+  "canon-r7": {
+    "date": "2022-06",
+    "kind": "release",
+    "sourceUrl": "https://global.canon/zh/c-museum/product/dslr901.html"
+  },
+  "canon-r8": {
+    "date": "2023-04",
+    "kind": "release",
+    "sourceUrl": "https://global.canon/zh/c-museum/product/dslr907.html"
+  },
+  "canon-r8-mark-ii": {
+    "date": "2026-10-29",
+    "kind": "release",
+    "sourceUrl": "https://personal.canon.jp/product/camera/eos/r8mk2",
+    "region": "日本"
+  },
+  "canon-rp": {
+    "date": "2019-03",
+    "kind": "release",
+    "sourceUrl": "https://global.canon/zh/c-museum/product/dslr880.html"
+  },
+  "fujifilm-x-h1": {
+    "date": "2018-03-01",
+    "kind": "release",
+    "sourceUrl": "https://thenewcamera.com/fuji-x-h1-camera-official-press-release-videos-and-more/",
+    "region": "US and Canada"
+  },
+  "fujifilm-x-h2": {
+    "date": "2022-09",
+    "kind": "release",
+    "sourceUrl": "https://www.globenewswire.com/news-release/2022/09/08/2512909/0/en/Fujifilm-Introduces-FUJIFILM-X-H2-mirrorless-digital-camera.html",
+    "region": "US"
+  },
+  "fujifilm-x-h2s": {
+    "date": "2022-07",
+    "kind": "release",
+    "sourceUrl": "https://www.fujifilm-x.com/nl-nl/news/fujifilm-announces-new-fujifilm-x-h2s/"
+  },
+  "fujifilm-x-pro1": {
+    "date": "2012-03",
+    "kind": "release",
+    "sourceUrl": "https://www.sansmirror.com/newsviews-2/newsviews/2012-newsviews/january-2012/fujifilm-joins-the-mirrorle.html",
+    "region": "US"
+  },
+  "fujifilm-x-pro2": {
+    "date": "2016-03",
+    "kind": "release",
+    "sourceUrl": "https://www.imaging-resource.com/cameras/fujifilm-x-pro2-review/",
+    "region": "US"
+  },
+  "fujifilm-x-pro3": {
+    "date": "2019-11-28",
+    "kind": "release",
+    "sourceUrl": "https://www.shutterbug.com/content/fujifilms-new-x-pro3-camera-here-and-we-test-it-out-hands-photos-and-test-shots"
+  },
+  "fujifilm-x-t1": {
+    "date": "2014-02-15",
+    "kind": "release",
+    "sourceUrl": "https://www.chem-t.com/fax/images/tmp_file1_1390887631.pdf",
+    "region": "Japan"
+  },
+  "fujifilm-x-t10": {
+    "date": "2015-06-18",
+    "kind": "release",
+    "sourceUrl": "https://digitalphotographylive.com/category/gears-data-base/fujifilm/fujifilm-x-cameras/"
+  },
+  "fujifilm-x-t2": {
+    "date": "2016-09-15",
+    "kind": "release",
+    "sourceUrl": "https://www.imaging-resource.com/cameras/fujifilm-x-t2-review/image/1025473/"
+  },
+  "fujifilm-x-t20": {
+    "date": "2017-02",
+    "kind": "release",
+    "sourceUrl": "https://www.dpreview.com/news/1772254431/fujifilm-x-t20-arrives-with-new-24mp-sensor-and-4k-video-capture/",
+    "region": "US"
+  },
+  "fujifilm-x-t3": {
+    "date": "2018-09-20",
+    "kind": "release",
+    "sourceUrl": "https://fujifilm-x.id/en/news/fujifilm-launches-fujifilm-x-t3"
+  },
+  "fujifilm-x-t30": {
+    "date": "2019-03-20",
+    "kind": "release",
+    "sourceUrl": "https://camera10.me/eq/fujifilm/camera/x-t30/spec/compare/1/",
+    "region": "Japan"
+  },
+  "fujifilm-x-t4": {
+    "date": "2020-04-28",
+    "kind": "release",
+    "sourceUrl": "https://fujiaddict.com/2020/03/26/delay-fujifilm-x-t4-black-coming-april-28-2020-and-silver-may-2020/",
+    "region": "Japan; black body"
+  },
+  "fujifilm-x-t5": {
+    "date": "2022-11-17",
+    "kind": "release",
+    "sourceUrl": "https://www.fujifilm-x.com/de-de/news/fujifilm-launches-fujifilm-x-t5/",
+    "region": "Germany"
+  },
+  "fujifilm-x100": {
+    "date": "2011-03-05",
+    "kind": "release",
+    "sourceUrl": "https://photosku.com/archives/2261/",
+    "region": "Japan"
+  },
+  "fujifilm-x100f": {
+    "date": "2017-02-23",
+    "kind": "release",
+    "sourceUrl": "https://photosku.com/archives/2261/",
+    "region": "Japan"
+  },
+  "fujifilm-x100s": {
+    "date": "2013-02-23",
+    "kind": "release",
+    "sourceUrl": "https://photosku.com/archives/2261/",
+    "region": "Japan"
+  },
+  "fujifilm-x100t": {
+    "date": "2014-11-15",
+    "kind": "release",
+    "sourceUrl": "https://photosku.com/archives/2261/",
+    "region": "Japan"
+  },
+  "fujifilm-x100v": {
+    "date": "2020-02",
+    "kind": "release",
+    "sourceUrl": "https://www.dpreview.com/news/3469646917/fujifilm-releases-x100v-with-new-sensor-new-lens-and-tilting-touchscreen/",
+    "region": "US"
+  },
+  "fujifilm-x100vi": {
+    "date": "2024-02-28",
+    "kind": "release",
+    "sourceUrl": "https://www.dpreview.com/articles/5691709034/can-t-find-a-fujifilm-x100v-what-are-the-alternatives/"
+  },
+  "hasselblad-x1d": {
+    "date": "2016-12-12",
+    "kind": "release",
+    "sourceUrl": "https://luminous-landscape.com/hasselblad-x1d-where-is-it/"
+  },
+  "hasselblad-x1d-ii": {
+    "date": "2019-07-15",
+    "kind": "release",
+    "sourceUrl": "https://www.imaging-resource.com/cameras/hasselblad-x1d-ii-review/"
+  },
+  "hasselblad-x2d": {
+    "date": "2022-09-15",
+    "kind": "release",
+    "sourceUrl": "https://cameratimes.org/hasselblad-x2d-100c-xcd-38mm-f-2-5-55mm-f-2-5-90mm-f-2-5-v-lenses-announced/"
+  },
+  "leica-m-typ-240": {
+    "date": "2013-03",
+    "kind": "release",
+    "sourceUrl": "https://sansmirror.com/cameras/older-mirrorless-camera/leica-m-and-t-cameras/leica-m.html"
+  },
+  "leica-m10": {
+    "date": "2017-01-19",
+    "kind": "release",
+    "sourceUrl": "https://leica-camera.com/sites/default/files/downloads/139058/Press%20Information_Leica%20M10.pdf"
+  },
+  "leica-q": {
+    "date": "2015-06-10",
+    "kind": "release",
+    "sourceUrl": "https://lhsa.squarespace.com/blog/ggijn85079hjwscgo6rxrx4s8llwnq"
+  },
+  "leica-q2": {
+    "date": "2019-03-07",
+    "kind": "release",
+    "sourceUrl": "https://lhsa.squarespace.com/blog/ggijn85079hjwscgo6rxrx4s8llwnq"
+  },
+  "leica-q3": {
+    "date": "2023-05-25",
+    "kind": "release",
+    "sourceUrl": "https://lhsa.squarespace.com/blog/ggijn85079hjwscgo6rxrx4s8llwnq"
+  },
+  "leica-sl": {
+    "date": "2015-11-16",
+    "kind": "release",
+    "sourceUrl": "https://www.dpreview.com/articles/0655212186/leica-introduces-sl-type-601-full-frame-mirrorless-camera/"
+  },
+  "leica-sl2": {
+    "date": "2019-11-21",
+    "kind": "release",
+    "sourceUrl": "https://www.ephotozine.com/article/leica-sl2-47mp-full-frame-mirrorless-camera-announced-with-better-ergonomics--34205",
+    "region": "UK"
+  },
+  "nikon-d3": {
+    "date": "2007-11-30",
+    "kind": "release",
+    "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d3/",
+    "region": "日本"
+  },
+  "nikon-d300": {
+    "date": "2007-11-23",
+    "kind": "release",
+    "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d300/",
+    "region": "日本"
+  },
+  "nikon-d300s": {
+    "date": "2009-08-28",
+    "kind": "release",
+    "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d300s/",
+    "region": "日本"
+  },
+  "nikon-d3100": {
+    "date": "2010-09-16",
+    "kind": "release",
+    "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d3100/",
+    "region": "日本"
+  },
+  "nikon-d3200": {
+    "date": "2012-05-24",
+    "kind": "release",
+    "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d3200/",
+    "region": "日本"
+  },
+  "nikon-d3300": {
+    "date": "2014-02-06",
+    "kind": "release",
+    "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d3300/",
+    "region": "日本"
+  },
+  "nikon-d3400": {
+    "date": "2016-09-16",
+    "kind": "release",
+    "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d3400/",
+    "region": "日本"
+  },
+  "nikon-d3500": {
+    "date": "2018-09-28",
+    "kind": "release",
+    "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d3500/",
+    "region": "日本"
+  },
+  "nikon-d3s": {
+    "date": "2009-11-27",
+    "kind": "release",
+    "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d3s/",
+    "region": "日本"
+  },
+  "nikon-d3x": {
+    "date": "2008-12-19",
+    "kind": "release",
+    "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d3x/",
+    "region": "日本"
+  },
+  "nikon-d4": {
+    "date": "2012-03-15",
+    "kind": "release",
+    "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d4/",
+    "region": "日本"
+  },
+  "nikon-d40": {
+    "date": "2006-12-01",
+    "kind": "release",
+    "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d40/",
+    "region": "日本"
+  },
+  "nikon-d40x": {
+    "date": "2007-03-29",
+    "kind": "release",
+    "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d40x/",
+    "region": "日本"
+  },
+  "nikon-d4s": {
+    "date": "2014-03-06",
+    "kind": "release",
+    "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d4s/",
+    "region": "日本"
+  },
+  "nikon-d5": {
+    "date": "2016-03-26",
+    "kind": "release",
+    "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d5/",
+    "region": "日本"
+  },
+  "nikon-d500": {
+    "date": "2016-04-28",
+    "kind": "release",
+    "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d500/",
+    "region": "日本"
+  },
+  "nikon-d5000": {
+    "date": "2009-05-01",
+    "kind": "release",
+    "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d5000/",
+    "region": "日本"
+  },
+  "nikon-d5100": {
+    "date": "2011-04-21",
+    "kind": "release",
+    "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d5100/",
+    "region": "日本"
+  },
+  "nikon-d5200": {
+    "date": "2012-12-15",
+    "kind": "release",
+    "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d5200/",
+    "region": "日本"
+  },
+  "nikon-d5300": {
+    "date": "2013-11-14",
+    "kind": "release",
+    "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d5300/",
+    "region": "日本"
+  },
+  "nikon-d5500": {
+    "date": "2015-02-05",
+    "kind": "release",
+    "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d5500/",
+    "region": "日本"
+  },
+  "nikon-d5600": {
+    "date": "2016-11-25",
+    "kind": "release",
+    "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d5600/",
+    "region": "日本"
+  },
+  "nikon-d6": {
+    "date": "2020-06-05",
+    "kind": "release",
+    "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d6/",
+    "region": "日本"
+  },
+  "nikon-d60": {
+    "date": "2008-02-22",
+    "kind": "release",
+    "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d60/",
+    "region": "日本"
+  },
+  "nikon-d600": {
+    "date": "2012-09-27",
+    "kind": "release",
+    "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d600/",
+    "region": "日本"
+  },
+  "nikon-d610": {
+    "date": "2013-10-19",
+    "kind": "release",
+    "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d610/",
+    "region": "日本"
+  },
+  "nikon-d70": {
+    "date": "2004-03-19",
+    "kind": "release",
+    "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d70/",
+    "region": "日本"
+  },
+  "nikon-d700": {
+    "date": "2008-07-25",
+    "kind": "release",
+    "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d700/",
+    "region": "日本"
+  },
+  "nikon-d7000": {
+    "date": "2010-10-29",
+    "kind": "release",
+    "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d7000/",
+    "region": "日本"
+  },
+  "nikon-d70s": {
+    "date": "2005-04-27",
+    "kind": "release",
+    "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d70s/",
+    "region": "日本"
+  },
+  "nikon-d7100": {
+    "date": "2013-03-14",
+    "kind": "release",
+    "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d7100/",
+    "region": "日本"
+  },
+  "nikon-d7200": {
+    "date": "2015-03-19",
+    "kind": "release",
+    "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d7200/",
+    "region": "日本"
+  },
+  "nikon-d750": {
+    "date": "2014-09-25",
+    "kind": "release",
+    "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d750/",
+    "region": "日本"
+  },
+  "nikon-d7500": {
+    "date": "2017-06-09",
+    "kind": "release",
+    "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d7500/",
+    "region": "日本"
+  },
+  "nikon-d780": {
+    "date": "2020-01-24",
+    "kind": "release",
+    "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d780/",
+    "region": "日本"
+  },
+  "nikon-d80": {
+    "date": "2006-09-01",
+    "kind": "release",
+    "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d80/",
+    "region": "日本"
+  },
+  "nikon-d800": {
+    "date": "2012-03-22",
+    "kind": "release",
+    "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d800d800e/",
+    "region": "日本"
+  },
+  "nikon-d810": {
+    "date": "2014-07-17",
+    "kind": "release",
+    "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d810/",
+    "region": "日本"
+  },
+  "nikon-d850": {
+    "date": "2017-09-08",
+    "kind": "release",
+    "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d850/",
+    "region": "日本"
+  },
+  "nikon-d90": {
+    "date": "2008-09-19",
+    "kind": "release",
+    "sourceUrl": "https://nij.nikon.com/products/lineup/slr/d90/",
+    "region": "日本"
+  },
+  "nikon-z30": {
+    "date": "2022-08-05",
+    "kind": "release",
+    "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z30/",
+    "region": "日本"
+  },
+  "nikon-z5": {
+    "date": "2020-08-28",
+    "kind": "release",
+    "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z5/",
+    "region": "日本"
+  },
+  "nikon-z50": {
+    "date": "2019-11-22",
+    "kind": "release",
+    "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z50/",
+    "region": "日本"
+  },
+  "nikon-z50ii": {
+    "date": "2024-12-13",
+    "kind": "release",
+    "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z50_2/",
+    "region": "日本"
+  },
+  "nikon-z5ii": {
+    "date": "2025-04-25",
+    "kind": "release",
+    "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z5_2/",
+    "region": "日本"
+  },
+  "nikon-z5iic": {
+    "date": "2026-10-23",
+    "kind": "release",
+    "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z5_2c/",
+    "region": "日本"
+  },
+  "nikon-z6": {
+    "date": "2018-11-23",
+    "kind": "release",
+    "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z6/",
+    "region": "日本"
+  },
+  "nikon-z6ii": {
+    "date": "2020-11-06",
+    "kind": "release",
+    "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z6_2/",
+    "region": "日本"
+  },
+  "nikon-z6iii": {
+    "date": "2024-07-12",
+    "kind": "release",
+    "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z6_3/",
+    "region": "日本"
+  },
+  "nikon-z7": {
+    "date": "2018-09-28",
+    "kind": "release",
+    "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z7/",
+    "region": "日本"
+  },
+  "nikon-z7ii": {
+    "date": "2020-12-11",
+    "kind": "release",
+    "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z7_2/",
+    "region": "日本"
+  },
+  "nikon-z8": {
+    "date": "2023-05-26",
+    "kind": "release",
+    "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z8/",
+    "region": "日本"
+  },
+  "nikon-z9": {
+    "date": "2021-12-24",
+    "kind": "release",
+    "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z9/",
+    "region": "日本"
+  },
+  "nikon-zf": {
+    "date": "2023-10-27",
+    "kind": "release",
+    "sourceUrl": "https://nij.nikon.com/shop/g/g4955478185192/",
+    "region": "日本"
+  },
+  "nikon-zfc": {
+    "date": "2021-07-23",
+    "kind": "release",
+    "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/zfc/",
+    "region": "日本"
+  },
+  "olympus-em1": {
+    "date": "2013-10",
+    "kind": "release",
+    "sourceUrl": "https://learnandsupport.getolympus.com/support/e-m1"
+  },
+  "olympus-em1-ii": {
+    "date": "2016-12",
+    "kind": "release",
+    "sourceUrl": "https://www.olympus-global.com/news/2016/nr161102em1mk2e.html"
+  },
+  "olympus-em5-ii": {
+    "date": "2015-02",
+    "kind": "release",
+    "sourceUrl": "https://learnandsupport.getolympus.com/support/e-m5-mark-ii"
+  },
+  "panasonic-g9": {
+    "date": "2018-01-25",
+    "kind": "release",
+    "sourceUrl": "https://news.panasonic.com/jp/press/jn171116-2",
+    "region": "Japan"
+  },
+  "panasonic-gh4": {
+    "date": "2014-04-30",
+    "kind": "release",
+    "sourceUrl": "https://www.imaging-resource.com/cameras/compare/panasonic-gh4/panasonic-gh5/"
+  },
+  "panasonic-gh5": {
+    "date": "2017-03-30",
+    "kind": "release",
+    "sourceUrl": "https://fstoppers.com/gear/panasonic-gh5-stock-and-shipping-today-171418"
+  },
+  "panasonic-s1": {
+    "date": "2019-03-18",
+    "kind": "release",
+    "sourceUrl": "https://www.ephotozine.com/article/panasonic-lumix-s1r--lumix-s1--preview-33181",
+    "region": "UK"
+  },
+  "panasonic-s5": {
+    "date": "2020-09",
+    "kind": "release",
+    "sourceUrl": "https://na.panasonic.com/news/new-hybrid-full-frame-mirrorless-camera-the-lumix-s5",
+    "region": "US"
+  },
+  "pentax-k1": {
+    "date": "2016-04",
+    "kind": "release",
+    "sourceUrl": "https://us.ricoh-imaging.com/ricoh-defines-full-frame-benchmark-with-new-pentax-full-frame-dslr-offering/",
+    "region": "US"
+  },
+  "ricoh-gr-iii": {
+    "date": "2019-03",
+    "kind": "release",
+    "sourceUrl": "https://us.ricoh-imaging.com/ricoh-launches-ricoh-gr-iii-high-end-compact-digital-camera/",
+    "region": "US"
+  },
+  "sony-a1": {
+    "date": "2021-03-19",
+    "kind": "release",
+    "sourceUrl": "https://www.sony.jp/CorporateCruise/Press/202101/21-0127/",
+    "region": "日本"
+  },
+  "sony-a33": {
+    "date": "2010-09-10",
+    "kind": "release",
+    "sourceUrl": "https://www.sony.jp/CorporateCruise/Press/201008/10-0824/",
+    "region": "日本"
+  },
+  "sony-a55": {
+    "date": "2010-09-10",
+    "kind": "release",
+    "sourceUrl": "https://www.sony.jp/CorporateCruise/Press/201008/10-0824/",
+    "region": "日本"
+  },
+  "sony-a57": {
+    "date": "2012-04-27",
+    "kind": "release",
+    "sourceUrl": "https://www.sony.jp/CorporateCruise/Press/201203/12-0321/",
+    "region": "日本"
+  },
+  "sony-a58": {
+    "date": "2013-08-09",
+    "kind": "release",
+    "sourceUrl": "https://www.sony.jp/CorporateCruise/Press/201307/13-0725/",
+    "region": "日本"
+  },
+  "sony-a6000": {
+    "date": "2014-03-14",
+    "kind": "release",
+    "sourceUrl": "https://www.sony.jp/CorporateCruise/Press/201402/14-0213/",
+    "region": "日本"
+  },
+  "sony-a6300": {
+    "date": "2016-03-11",
+    "kind": "release",
+    "sourceUrl": "https://www.sony.jp/CorporateCruise/Press/201602/16-0219B/",
+    "region": "日本"
+  },
+  "sony-a6400": {
+    "date": "2019-02-22",
+    "kind": "release",
+    "sourceUrl": "https://www.sony.jp/CorporateCruise/Press/201901/19-0116/",
+    "region": "日本"
+  },
+  "sony-a65": {
+    "date": "2012-01-27",
+    "kind": "release",
+    "sourceUrl": "https://www.sony.jp/CorporateCruise/Press/201108/11-0824B/",
+    "region": "日本"
+  },
+  "sony-a6500": {
+    "date": "2016-12-02",
+    "kind": "release",
+    "sourceUrl": "https://www.sony.jp/CorporateCruise/Press/201610/16-1028/",
+    "region": "日本"
+  },
+  "sony-a6600": {
+    "date": "2019-11-01",
+    "kind": "release",
+    "sourceUrl": "https://www.sony.jp/CorporateCruise/Press/201908/19-0829/",
+    "region": "日本"
+  },
+  "sony-a6700": {
+    "date": "2023-07-28",
+    "kind": "release",
+    "sourceUrl": "https://www.sony.jp/CorporateCruise/Press/202307/23-0712/",
+    "region": "日本"
+  },
+  "sony-a7": {
+    "date": "2013-11-15",
+    "kind": "release",
+    "sourceUrl": "https://www.sony.jp/CorporateCruise/Press/201310/13-1016/",
+    "region": "日本"
+  },
+  "sony-a77": {
+    "date": "2011-10-14",
+    "kind": "release",
+    "sourceUrl": "https://www.sony.jp/CorporateCruise/Press/201108/11-0824B/",
+    "region": "日本"
+  },
+  "sony-a77ii": {
+    "date": "2014-06-06",
+    "kind": "release",
+    "sourceUrl": "https://www.sony.jp/CorporateCruise/Press/201405/14-0516C/",
+    "region": "日本"
+  },
+  "sony-a7c": {
+    "date": "2020-10-23",
+    "kind": "release",
+    "sourceUrl": "https://www.sony.jp/CorporateCruise/Press/202009/20-0915/",
+    "region": "日本"
+  },
+  "sony-a7ii": {
+    "date": "2014-12-05",
+    "kind": "release",
+    "sourceUrl": "https://www.sony.jp/CorporateCruise/Press/201411/14-1120/",
+    "region": "日本"
+  },
+  "sony-a7iii": {
+    "date": "2018-03-23",
+    "kind": "release",
+    "sourceUrl": "https://www.sony.jp/CorporateCruise/Press/201802/18-0227/",
+    "region": "日本"
+  },
+  "sony-a7iv": {
+    "date": "2021-12-17",
+    "kind": "release",
+    "sourceUrl": "https://www.sony.jp/CorporateCruise/Press/202112/21-1202/",
+    "region": "日本"
+  },
+  "sony-a7r": {
+    "date": "2013-11-15",
+    "kind": "release",
+    "sourceUrl": "https://www.sony.jp/CorporateCruise/Press/201310/13-1016/",
+    "region": "日本"
+  },
+  "sony-a7rii": {
+    "date": "2015-08-07",
+    "kind": "release",
+    "sourceUrl": "https://www.sony.jp/CorporateCruise/Press/201506/15-0626B/",
+    "region": "日本"
+  },
+  "sony-a7riii": {
+    "date": "2017-11-25",
+    "kind": "release",
+    "sourceUrl": "https://www.sony.jp/CorporateCruise/Press/201710/17-1025/",
+    "region": "日本"
+  },
+  "sony-a7riv": {
+    "date": "2019-09-06",
+    "kind": "release",
+    "sourceUrl": "https://www.sony.jp/CorporateCruise/Press/201907/19-0717/",
+    "region": "日本"
+  },
+  "sony-a7rv": {
+    "date": "2022-11-25",
+    "kind": "release",
+    "sourceUrl": "https://www.sony.jp/CorporateCruise/Press/202210/22-1026B/",
+    "region": "日本"
+  },
+  "sony-a7rvi": {
+    "date": "2026-06-05",
+    "kind": "release",
+    "sourceUrl": "https://www.sony.jp/CorporateCruise/Press/202605/26-0513B/",
+    "region": "日本"
+  },
+  "sony-a7s": {
+    "date": "2014-06-20",
+    "kind": "release",
+    "sourceUrl": "https://www.sony.jp/CorporateCruise/Press/201405/14-0516B/",
+    "region": "日本"
+  },
+  "sony-a7sii": {
+    "date": "2015-10-16",
+    "kind": "release",
+    "sourceUrl": "https://www.sony.jp/CorporateCruise/Press/201509/15-0918/",
+    "region": "日本"
+  },
+  "sony-a7siii": {
+    "date": "2020-10-09",
+    "kind": "release",
+    "sourceUrl": "https://www.sony.jp/CorporateCruise/Press/202007/20-0729/",
+    "region": "日本"
+  },
+  "sony-a7v": {
+    "date": "2025-12-19",
+    "kind": "release",
+    "sourceUrl": "https://www.sony.jp/CorporateCruise/Press/202512/25-1202/",
+    "region": "日本"
+  },
+  "sony-a9": {
+    "date": "2017-05-26",
+    "kind": "release",
+    "sourceUrl": "https://www.sony.jp/CorporateCruise/Press/201704/17-0421/",
+    "region": "日本"
+  },
+  "sony-a99": {
+    "date": "2012-10-26",
+    "kind": "release",
+    "sourceUrl": "https://www.sony.jp/CorporateCruise/Press/201209/12-0912B/",
+    "region": "日本"
+  },
+  "sony-a99ii": {
+    "date": "2016-11-25",
+    "kind": "release",
+    "sourceUrl": "https://www.sony.jp/CorporateCruise/Press/201610/16-1007/",
+    "region": "日本"
+  },
+  "sony-a9ii": {
+    "date": "2019-11-01",
+    "kind": "release",
+    "sourceUrl": "https://www.sony.jp/CorporateCruise/Press/201910/19-1004/",
+    "region": "日本"
+  },
+  "sony-a9iii": {
+    "date": "2024-01-26",
+    "kind": "release",
+    "sourceUrl": "https://www.sony.jp/professional/creators-cloud/c3-portal/applicable-products/",
+    "region": "日本"
+  },
+  "sony-nex6": {
+    "date": "2012-11-16",
+    "kind": "release",
+    "sourceUrl": "https://www.sony.jp/CorporateCruise/Press/201210/12-1030/",
+    "region": "日本"
+  },
+  "sony-nex7": {
+    "date": "2012-01-27",
+    "kind": "release",
+    "sourceUrl": "https://www.sony.jp/CorporateCruise/Press/201108/11-0824C/",
+    "region": "日本"
+  },
+  "sony-rx1": {
+    "date": "2012-11-16",
+    "kind": "release",
+    "sourceUrl": "https://www.sony.jp/CorporateCruise/Press/201209/12-0912C/",
+    "region": "日本"
+  },
+  "sony-rx10": {
+    "date": "2013-11-15",
+    "kind": "release",
+    "sourceUrl": "https://www.sony.jp/CorporateCruise/Press/201310/13-1016C/",
+    "region": "日本"
+  },
+  "sony-rx100": {
+    "date": "2012-06-15",
+    "kind": "release",
+    "sourceUrl": "https://www.sony.jp/CorporateCruise/Press/201206/12-0606/",
+    "region": "日本"
+  },
+  "sony-rx100ii": {
+    "date": "2013-07-05",
+    "kind": "release",
+    "sourceUrl": "https://www.sony.jp/CorporateCruise/Press/201306/13-0627/",
+    "region": "日本"
+  },
+  "sony-rx100iii": {
+    "date": "2014-05-30",
+    "kind": "release",
+    "sourceUrl": "https://www.sony.jp/CorporateCruise/Press/201405/14-0516/",
+    "region": "日本"
+  },
+  "sony-rx100iv": {
+    "date": "2015-07-31",
+    "kind": "release",
+    "sourceUrl": "https://www.sony.jp/CorporateCruise/Press/201506/15-0626/",
+    "region": "日本"
+  }
+}

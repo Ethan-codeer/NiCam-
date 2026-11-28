@@ -2,7 +2,7 @@
 
 Explore Beyond the Lens.
 
-摄影百科、原理实验室与品牌博物馆。当前正式目录：**169款数码相机、逐款真实照片、中文分组参数**，另有20篇知识条目与三个互动实验。
+摄影百科、原理实验室与品牌博物馆。当前正式目录：**180款数码相机、逐款真实照片、中文分组参数**，另有20篇知识条目与三个互动实验。
 
 React / TypeScript / Vite，hash路由支持静态托管。
 
@@ -15,6 +15,7 @@ npm run build
 
 构建输出dist。部署使用ChatGPT Sites，沿用.openai/hosting.json的站点标识和原有访问范围。
 
+- [近期发布机型](docs/UPDATE-RECENT-CAMERAS.md)
 - [三品牌扩充与覆盖清单](docs/UPDATE-PRIORITY-BRANDS.md)
 - [此前更新](docs/UPDATE-110.md)
 - [此前范围、来源与限制](docs/RELEASE-DIGITAL-100.md)

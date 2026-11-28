@@ -1,11 +1,12 @@
 import digitalCameras from "./digital-cameras.json";
 import expandedBrands from "./expanded-brands.json";
+import type { ReleaseDate } from "./releaseDate";
 export type SpecRow = { label: string; value: string; sourceUrl: string; condition?: string; originalValue?: string };
 export type SpecGroup = { id: string; title: string; rows: SpecRow[] };
 export type Camera = {
   id: string; name: string; brand: string; year: number | null; format: string; type: string;
   megapixels: number | null; width: number | null; height: number | null; depth: number | null;
-  description: string; sourceUrl: string; verification: 'verified' | 'pending'; digital?: boolean; specGroups?: SpecGroup[];
+  description: string; sourceUrl: string; verification: 'verified' | 'pending'; digital?: boolean; specGroups?: SpecGroup[]; releaseDate?: ReleaseDate;
 };
 export type Brand = { id: string; name: string; description: string; timeline: { year: number; event: string }[]; sourceUrl: string };
 export type Article = { id: string; title: string; english: string; summary: string; body: string[]; relatedCameraIds: string[]; lab: string | null; sourceUrl: string };

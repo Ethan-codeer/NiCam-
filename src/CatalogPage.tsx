@@ -1,3 +1,4 @@
+import { compareReleaseDates } from "./releaseDate";
 import { useState } from "react";
 import {
   Camera as CameraIcon,
@@ -60,9 +61,7 @@ export default function CatalogPage({
   filtered = [...filtered].sort((a, b) => {
     if (sort === "name") return a.name.localeCompare(b.name);
     if (sort === "mp") return (b.megapixels ?? -1) - (a.megapixels ?? -1);
-    if (a.year === null) return b.year === null ? 0 : 1;
-    if (b.year === null) return -1;
-    return sort === "old" ? a.year - b.year : b.year - a.year;
+    return compareReleaseDates(a, b, sort === "old");
   });
   return (
     <>

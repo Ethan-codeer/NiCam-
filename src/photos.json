@@ -1770,5 +1770,126 @@
     "width": 1280,
     "height": 960,
     "modifications": "尺寸适配、WebP 编码"
+  },
+  "nikon-d5000": {
+    "src": "/cameras/nikon-d5000.webp",
+    "author": "Alessandro Pace",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nikon_D5000_body_(front).jpg",
+    "width": 960,
+    "height": 638,
+    "modifications": "尺寸适配、WebP 编码",
+    "note": ""
+  },
+  "nikon-z50ii": {
+    "src": "/cameras/nikon-z50ii.webp",
+    "author": "昼落ち",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nikon_Z50II_28_nov_2024a.jpg",
+    "width": 960,
+    "height": 895,
+    "modifications": "尺寸适配、WebP 编码",
+    "note": ""
+  },
+  "nikon-z5ii": {
+    "src": "/cameras/nikon-z5ii.webp",
+    "author": "TTTNIS",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nikon_Z5II_01.jpg",
+    "width": 960,
+    "height": 721,
+    "modifications": "尺寸适配、WebP 编码",
+    "note": ""
+  },
+  "nikon-z5iic": {
+    "src": "/cameras/nikon-z5iic.webp",
+    "author": "昼落ち",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nikon_Z5IIC_11_oct_2026f.jpg",
+    "width": 960,
+    "height": 971,
+    "modifications": "尺寸适配、WebP 编码",
+    "note": ""
+  },
+  "nikon-z6iii": {
+    "src": "/cameras/nikon-z6iii.webp",
+    "author": "昼落ち",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nikon_Z6III_13_jul_2024a.jpg",
+    "width": 960,
+    "height": 987,
+    "modifications": "尺寸适配、WebP 编码",
+    "note": ""
+  },
+  "canon-powershot-v1": {
+    "src": "/cameras/canon-powershot-v1.webp",
+    "author": "Kyu3a",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Canon_PowerShot_V1.jpg",
+    "width": 1280,
+    "height": 960,
+    "modifications": "尺寸适配、WebP 编码",
+    "note": ""
+  },
+  "canon-r6-v": {
+    "src": "/cameras/canon-r6-v.webp",
+    "author": "TurnOnTheNight",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Canon_EOS_R6_V_with_RF_20-50mm_F4L_IS_USM_PZ_20260516100633.jpg",
+    "width": 1280,
+    "height": 853,
+    "modifications": "裁切突出机身、尺寸适配、WebP 编码",
+    "note": ""
+  },
+  "canon-r8-mark-ii": {
+    "src": "/cameras/canon-r8-mark-ii.webp",
+    "author": "昼落ち",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Canon_EOS_R8_Mark_II_11_oct_2026b.jpg",
+    "width": 1280,
+    "height": 1003,
+    "modifications": "尺寸适配、WebP 编码",
+    "note": ""
+  },
+  "sony-a7rvi": {
+    "author": "TurnOnTheNight",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sony_A7R6_at_2026_China_P%26E_20260516124005.jpg",
+    "src": "/cameras/sony-a7rvi.webp",
+    "width": 1280,
+    "height": 853,
+    "modifications": "尺寸适配、WebP 编码",
+    "note": "准确型号的真实机身实拍"
+  },
+  "sony-a7v": {
+    "author": "Zachariah Chou",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sony_%CE%B17_V.jpg",
+    "src": "/cameras/sony-a7v.webp",
+    "width": 1280,
+    "height": 960,
+    "modifications": "尺寸适配、WebP 编码",
+    "note": "准确型号的真实机身实拍"
+  },
+  "sony-a9iii": {
+    "author": "昼落ち",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sony_ILCE-9M3_9_mar_2024a.jpg",
+    "src": "/cameras/sony-a9iii.webp",
+    "width": 1280,
+    "height": 1109,
+    "modifications": "尺寸适配、WebP 编码",
+    "note": "准确型号的真实机身实拍"
   }
 }

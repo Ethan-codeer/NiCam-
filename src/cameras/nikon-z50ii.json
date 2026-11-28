@@ -1,0 +1,392 @@
+{
+  "id": "nikon-z50ii",
+  "name": "Nikon Z50II",
+  "brand": "nikon",
+  "year": 2024,
+  "format": "APS-C",
+  "type": "无反相机",
+  "megapixels": 20.88,
+  "width": 127.0,
+  "height": 96.8,
+  "depth": 66.5,
+  "description": "Nikon Z50II，尼康DX画幅Z卡口无反相机。",
+  "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z50_2/spec.html",
+  "verification": "verified",
+  "digital": true,
+  "specGroups": [
+    {
+      "id": "g1",
+      "title": "基本与传感器",
+      "rows": [
+        {
+          "label": "相机类型",
+          "value": "可换镜头数码无反相机",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z50_2/spec.html"
+        },
+        {
+          "label": "镜头卡口",
+          "value": "尼康Z卡口",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z50_2/spec.html"
+        },
+        {
+          "label": "发布年份",
+          "value": "2024年",
+          "sourceUrl": "https://www.nikon.com/company/news/2024/1107_imaging_01/"
+        },
+        {
+          "label": "画幅",
+          "value": "APS-C / DX画幅",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z50_2/spec.html"
+        },
+        {
+          "label": "有效像素",
+          "value": "2088万像素",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z50_2/spec.html"
+        },
+        {
+          "label": "总像素",
+          "value": "2151万像素",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z50_2/spec.html"
+        },
+        {
+          "label": "图像传感器",
+          "value": "23.5×15.7mm CMOS",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z50_2/spec.html"
+        },
+        {
+          "label": "兼容镜头",
+          "value": "Z卡口NIKKOR；F卡口NIKKOR需转接环，部分功能受限",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z50_2/spec.html"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "title": "照片与存储",
+      "rows": [
+        {
+          "label": "大尺寸照片",
+          "value": "5568×3712像素（DX画幅）",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z50_2/spec.html"
+        },
+        {
+          "label": "中尺寸照片",
+          "value": "4176×2784像素（DX画幅）",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z50_2/spec.html"
+        },
+        {
+          "label": "小尺寸照片",
+          "value": "2784×1856像素（DX画幅）",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z50_2/spec.html"
+        },
+        {
+          "label": "RAW记录",
+          "value": "14位NEF；无损压缩、高效率★、高效率",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z50_2/spec.html"
+        },
+        {
+          "label": "照片格式",
+          "value": "JPEG、HEIF；可同时记录RAW+JPEG或RAW+HEIF",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z50_2/spec.html"
+        },
+        {
+          "label": "JPEG/HEIF画质",
+          "value": "FINE、NORMAL、BASIC；压缩率约1/4、1/8、1/16",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z50_2/spec.html"
+        },
+        {
+          "label": "存储介质",
+          "value": "SD、SDHC、SDXC；SDHC/SDXC支持UHS-II",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z50_2/spec.html"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "title": "取景与显示",
+      "rows": [
+        {
+          "label": "电子取景器",
+          "value": "0.39英寸OLED，约236万点",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z50_2/spec.html"
+        },
+        {
+          "label": "取景器视野率",
+          "value": "上下左右约100%",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z50_2/spec.html"
+        },
+        {
+          "label": "取景器放大倍率",
+          "value": "约1.02倍（50mm镜头、无限远、屈光度−1.0m⁻¹）",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z50_2/spec.html"
+        },
+        {
+          "label": "眼点距离",
+          "value": "5mm（屈光度−1.0m⁻¹）",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z50_2/spec.html"
+        },
+        {
+          "label": "屈光度调节",
+          "value": "-3～+3m⁻¹",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z50_2/spec.html"
+        },
+        {
+          "label": "眼感应器",
+          "value": "自动切换取景器与机背屏显示",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z50_2/spec.html"
+        },
+        {
+          "label": "显示屏",
+          "value": "3.2英寸可翻转TFT触摸屏，约104万点",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z50_2/spec.html"
+        },
+        {
+          "label": "屏幕可视角度",
+          "value": "170°；视野率约100%",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z50_2/spec.html"
+        },
+        {
+          "label": "显示调节",
+          "value": "可调亮度和自定义色彩",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z50_2/spec.html"
+        }
+      ]
+    },
+    {
+      "id": "g4",
+      "title": "快门、防抖与驱动",
+      "rows": [
+        {
+          "label": "快门类型",
+          "value": "机械焦平面快门、电子前帘、电子快门",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z50_2/spec.html"
+        },
+        {
+          "label": "快门速度",
+          "value": "1/4000～30秒；M档可延长至900秒，支持B门、T门",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z50_2/spec.html"
+        },
+        {
+          "label": "闪光同步速度",
+          "value": "1/250秒或更慢；1/200～1/250秒闪光指数下降，支持自动FP高速同步至1/4000秒",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z50_2/spec.html"
+        },
+        {
+          "label": "连拍速度",
+          "value": "低速约1～5张/秒；高速约5.6张/秒（静音且不含RAW时约9.7张/秒）；扩展高速约11张/秒，静音约15张/秒。均为尼康测试条件下的最高速度。",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z50_2/spec.html"
+        },
+        {
+          "label": "高速帧捕捉+",
+          "value": "C15约15张/秒、C30约30张/秒；尼康测试条件下的最高速度，支持预拍摄",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z50_2/spec.html"
+        },
+        {
+          "label": "自拍",
+          "value": "2、5、10、20秒；1～9张，间隔0.5、1、2、3秒",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z50_2/spec.html"
+        },
+        {
+          "label": "镜头防抖",
+          "value": "VR镜头提供镜片位移式防抖",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z50_2/spec.html"
+        }
+      ]
+    },
+    {
+      "id": "g5",
+      "title": "测光与曝光",
+      "rows": [
+        {
+          "label": "测光方式",
+          "value": "图像传感器TTL测光",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z50_2/spec.html"
+        },
+        {
+          "label": "测光模式",
+          "value": "矩阵、中央重点、点测光、亮部重点",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z50_2/spec.html"
+        },
+        {
+          "label": "测光范围",
+          "value": "-4～17EV（ISO 100、f/2.0镜头、20℃）",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z50_2/spec.html"
+        },
+        {
+          "label": "曝光模式",
+          "value": "自动、P程序自动、S快门优先、A光圈优先、M手动；场景模式",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z50_2/spec.html"
+        },
+        {
+          "label": "照片曝光补偿",
+          "value": "±5EV，1/3或1/2EV步长",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z50_2/spec.html"
+        },
+        {
+          "label": "照片感光度",
+          "value": "ISO 100～51200；可扩展至等效204800；HLG模式ISO 400～51200；支持自动ISO",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z50_2/spec.html"
+        },
+        {
+          "label": "白平衡",
+          "value": "自动、自然光自动、晴天、阴天、阴影、白炽灯、荧光灯、闪光、色温、预设手动；支持微调",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z50_2/spec.html"
+        },
+        {
+          "label": "包围拍摄",
+          "value": "曝光、闪光、白平衡、动态D-Lighting包围",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z50_2/spec.html"
+        }
+      ]
+    },
+    {
+      "id": "g6",
+      "title": "自动对焦",
+      "rows": [
+        {
+          "label": "对焦系统",
+          "value": "相位检测与对比度检测混合AF",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z50_2/spec.html"
+        },
+        {
+          "label": "对焦点",
+          "value": "209点（单点AF）、231点（自动区域AF），照片DX画幅",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z50_2/spec.html"
+        },
+        {
+          "label": "AF检测范围",
+          "value": "-9～19EV；照片AF-S、ISO 100、f/1.2镜头、20℃",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z50_2/spec.html"
+        },
+        {
+          "label": "对焦驱动",
+          "value": "AF-S、AF-C；视频支持AF-F；支持手动对焦；照片支持AF-A",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z50_2/spec.html"
+        },
+        {
+          "label": "AF区域",
+          "value": "针点、单点、动态区域、宽区域、自动区域；照片支持3D跟踪，视频支持目标跟踪",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z50_2/spec.html"
+        }
+      ]
+    },
+    {
+      "id": "g7",
+      "title": "视频与音频",
+      "rows": [
+        {
+          "label": "视频尺寸与帧率",
+          "value": "4K UHD（3840×2160）60/50/30/25/24p；1080p 120/100/60/50/30/25/24p",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z50_2/spec.html"
+        },
+        {
+          "label": "实际帧率",
+          "value": "120p=119.88fps、60p=59.94fps、30p=29.97fps、24p=23.976fps；100p/50p/25p为整数帧率",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z50_2/spec.html"
+        },
+        {
+          "label": "视频编码",
+          "value": "H.265/HEVC（8bit/10bit）、H.264/AVC（8bit）",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z50_2/spec.html"
+        },
+        {
+          "label": "视频文件格式",
+          "value": "MOV、MP4",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z50_2/spec.html"
+        },
+        {
+          "label": "最长单段录制",
+          "value": "125分钟（实际受温度、电源、存储容量等条件限制）",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z50_2/spec.html"
+        },
+        {
+          "label": "录音格式",
+          "value": "MOV：48kHz 24位线性PCM；MP4：48kHz 16位AAC",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z50_2/spec.html"
+        },
+        {
+          "label": "麦克风",
+          "value": "内置立体声麦克风；可外接麦克风，输入灵敏度可调",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z50_2/spec.html"
+        },
+        {
+          "label": "视频感光度",
+          "value": "M档ISO 100～25600；HLG最低ISO 400；N-Log常规最低ISO 800，提供低于800的Lo扩展",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z50_2/spec.html"
+        }
+      ]
+    },
+    {
+      "id": "g8",
+      "title": "接口与无线",
+      "rows": [
+        {
+          "label": "USB",
+          "value": "USB Type-C，SuperSpeed USB",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z50_2/spec.html"
+        },
+        {
+          "label": "HDMI",
+          "value": "Type D",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z50_2/spec.html"
+        },
+        {
+          "label": "麦克风接口",
+          "value": "3.5mm立体声，支持插入供电",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z50_2/spec.html"
+        },
+        {
+          "label": "耳机接口",
+          "value": "3.5mm立体声；可与MC-DC3遥控线共用，自动切换功能",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z50_2/spec.html"
+        },
+        {
+          "label": "Wi-Fi",
+          "value": "IEEE 802.11b/g/n/a/ac，2.4GHz与5GHz频段",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z50_2/spec.html"
+        },
+        {
+          "label": "Bluetooth",
+          "value": "Bluetooth 5.0",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z50_2/spec.html"
+        }
+      ]
+    },
+    {
+      "id": "g9",
+      "title": "机身与电源",
+      "rows": [
+        {
+          "label": "尺寸（宽×高×深）",
+          "value": "约127×96.8×66.5mm",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z50_2/spec.html"
+        },
+        {
+          "label": "重量",
+          "value": "约550g（含电池和存储卡），仅机身约495g",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z50_2/spec.html"
+        },
+        {
+          "label": "电池",
+          "value": "EN-EL25a；兼容EN-EL25，但续航减少；使用1块",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z50_2/spec.html"
+        },
+        {
+          "label": "三脚架接口",
+          "value": "1/4英寸（ISO 1222）",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z50_2/spec.html"
+        },
+        {
+          "label": "工作温度",
+          "value": "0～40℃",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z50_2/spec.html"
+        },
+        {
+          "label": "工作湿度",
+          "value": "85%以下，无凝露",
+          "sourceUrl": "https://nij.nikon.com/products/lineup/mirrorless/z50_2/spec.html"
+        }
+      ]
+    }
+  ]
+}

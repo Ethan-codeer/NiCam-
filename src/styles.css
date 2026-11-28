@@ -761,6 +761,10 @@ section {
   font-size: 13px;
   font-weight: 500;
 }
+.camera-date-source {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
 .chapter-nav {
   display: flex;
   gap: 30px;
