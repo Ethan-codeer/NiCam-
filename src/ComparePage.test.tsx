@@ -24,7 +24,7 @@ describe('comparison presentation', () => {
     const markup = render([first, second], true);
     expect(markup).toContain('<th>有效像素</th>');
     expect(markup).not.toContain('<th>品牌</th>');
-    expect(markup).not.toContain('<th>宽度</th>');
+    expect(markup).toContain('<th>宽度</th>');
     expect(markup).toContain('<th>资料来源</th>');
   });
 

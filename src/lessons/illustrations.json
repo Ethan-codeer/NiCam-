@@ -1,0 +1,507 @@
+{
+  "exposure": {
+    "panels": [
+      {
+        "src": "/lessons/exposure-dark.webp",
+        "credit": {
+          "author": "Nenad Stojkovic",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fruit_with_flowers_on_wooden_table_in_nature._Top_view.jpg"
+        }
+      },
+      {
+        "src": "/lessons/still-reference.webp",
+        "credit": {
+          "author": "Nenad Stojkovic",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fruit_with_flowers_on_wooden_table_in_nature._Top_view.jpg"
+        }
+      },
+      {
+        "src": "/lessons/exposure-bright.webp",
+        "credit": {
+          "author": "Nenad Stojkovic",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fruit_with_flowers_on_wooden_table_in_nature._Top_view.jpg"
+        }
+      }
+    ],
+    "method": "原图经不同幅度的亮度调整"
+  },
+  "aperture": {
+    "panels": [
+      {
+        "src": "/lessons/aperture-shallow.webp",
+        "credit": {
+          "author": "Ruggero Turra",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Depth_of_field_flowers.JPG"
+        }
+      },
+      {
+        "src": "/lessons/aperture-deep.webp",
+        "credit": {
+          "author": "Ruggero Turra",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Depth_of_field_flowers.JPG"
+        }
+      }
+    ],
+    "method": "同一场景的实拍图，按原图来源保留对应的光圈信息"
+  },
+  "shutter": {
+    "panels": [
+      {
+        "src": "/lessons/motion-clear.webp",
+        "credit": {
+          "author": "futureshape",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bicycle_panning.jpg"
+        }
+      },
+      {
+        "src": "/lessons/motion-trail.webp",
+        "credit": {
+          "author": "futureshape",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bicycle_panning.jpg"
+        }
+      }
+    ],
+    "method": "原始照片和横向位移叠加，拖影为模拟"
+  },
+  "iso": {
+    "panels": [
+      {
+        "src": "/lessons/texture-clean.webp",
+        "credit": {
+          "author": "Nenad Stojkovic",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fruit_with_flowers_on_wooden_table_in_nature._Top_view.jpg"
+        }
+      },
+      {
+        "src": "/lessons/texture-noise.webp",
+        "credit": {
+          "author": "Nenad Stojkovic",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fruit_with_flowers_on_wooden_table_in_nature._Top_view.jpg"
+        }
+      }
+    ],
+    "method": "同一局部加入模拟颗粒及颜色噪声，保持大体亮度"
+  },
+  "white-balance": {
+    "panels": [
+      {
+        "src": "/lessons/wb-cool.webp",
+        "credit": {
+          "author": "Nenad Stojkovic",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fruit_with_flowers_on_wooden_table_in_nature._Top_view.jpg"
+        }
+      },
+      {
+        "src": "/lessons/still-reference.webp",
+        "credit": {
+          "author": "Nenad Stojkovic",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fruit_with_flowers_on_wooden_table_in_nature._Top_view.jpg"
+        }
+      },
+      {
+        "src": "/lessons/wb-warm.webp",
+        "credit": {
+          "author": "Nenad Stojkovic",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fruit_with_flowers_on_wooden_table_in_nature._Top_view.jpg"
+        }
+      }
+    ],
+    "method": "同一实拍照片改变 RGB 通道增益，色温效果为示意"
+  },
+  "focal-length": {
+    "panels": [
+      {
+        "src": "/lessons/landscape-full.webp",
+        "credit": {
+          "author": "Dllu",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tunnel_view_at_Yosemite_dllu.jpg"
+        }
+      },
+      {
+        "src": "/lessons/landscape-tight.webp",
+        "credit": {
+          "author": "Dllu",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tunnel_view_at_Yosemite_dllu.jpg"
+        }
+      }
+    ],
+    "method": "机位不变的中心裁切演示视角"
+  },
+  "crop-factor": {
+    "panels": [
+      {
+        "src": "/lessons/landscape-full.webp",
+        "credit": {
+          "author": "Dllu",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tunnel_view_at_Yosemite_dllu.jpg"
+        }
+      },
+      {
+        "src": "/lessons/landscape-15.webp",
+        "credit": {
+          "author": "Dllu",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tunnel_view_at_Yosemite_dllu.jpg"
+        }
+      }
+    ],
+    "method": "中心裁切保留原图宽、高各约三分之二"
+  },
+  "autofocus": {
+    "panels": [
+      {
+        "src": "/lessons/still-reference.webp",
+        "credit": {
+          "author": "Nenad Stojkovic",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fruit_with_flowers_on_wooden_table_in_nature._Top_view.jpg"
+        }
+      },
+      {
+        "src": "/lessons/motion-clear.webp",
+        "credit": {
+          "author": "futureshape",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bicycle_panning.jpg"
+        }
+      }
+    ],
+    "method": "两张实拍照片提供静物和移动主体的练习场景"
+  },
+  "stabilization": {
+    "panels": [
+      {
+        "src": "/lessons/window-reference.webp",
+        "credit": {
+          "author": "aismallard",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Empty_apartment_room_with_corner_windows.jpg"
+        }
+      },
+      {
+        "src": "/lessons/window-shake.webp",
+        "credit": {
+          "author": "aismallard",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Empty_apartment_room_with_corner_windows.jpg"
+        }
+      }
+    ],
+    "method": "整个画面的多方向位移叠加模拟手抖"
+  },
+  "metering": {
+    "panels": [
+      {
+        "src": "/lessons/window-reference.webp",
+        "credit": {
+          "author": "aismallard",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Empty_apartment_room_with_corner_windows.jpg"
+        }
+      },
+      {
+        "src": "/lessons/window-clipped.webp",
+        "credit": {
+          "author": "aismallard",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Empty_apartment_room_with_corner_windows.jpg"
+        }
+      }
+    ],
+    "method": "同一实拍图改变亮度，室内变亮同时窗户更容易过曝"
+  },
+  "raw-jpeg": {
+    "panels": [
+      {
+        "src": "/lessons/still-reference.webp",
+        "credit": {
+          "author": "Nenad Stojkovic",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fruit_with_flowers_on_wooden_table_in_nature._Top_view.jpg"
+        }
+      },
+      {
+        "src": "/lessons/still-edit.webp",
+        "credit": {
+          "author": "Nenad Stojkovic",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fruit_with_flowers_on_wooden_table_in_nature._Top_view.jpg"
+        }
+      }
+    ],
+    "method": "同一实拍图片的亮度、对比度与饱和度调整"
+  },
+  "histogram": {
+    "panels": [
+      {
+        "src": "/lessons/histogram-dark.webp",
+        "credit": {
+          "author": "Nenad Stojkovic",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fruit_with_flowers_on_wooden_table_in_nature._Top_view.jpg"
+        }
+      },
+      {
+        "src": "/lessons/histogram-neutral.webp",
+        "credit": {
+          "author": "Nenad Stojkovic",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fruit_with_flowers_on_wooden_table_in_nature._Top_view.jpg"
+        }
+      }
+    ],
+    "method": "直方图取图中像素的亮度近似值，两幅图使用相同横纵尺度"
+  },
+  "dynamic-range": {
+    "panels": [
+      {
+        "src": "/lessons/window-reference.webp",
+        "credit": {
+          "author": "aismallard",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Empty_apartment_room_with_corner_windows.jpg"
+        }
+      },
+      {
+        "src": "/lessons/window-shadow.webp",
+        "credit": {
+          "author": "aismallard",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Empty_apartment_room_with_corner_windows.jpg"
+        }
+      },
+      {
+        "src": "/lessons/window-clipped.webp",
+        "credit": {
+          "author": "aismallard",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Empty_apartment_room_with_corner_windows.jpg"
+        }
+      }
+    ],
+    "method": "以原图、阴影提亮和整体强提亮说明亮暗取舍"
+  },
+  "color": {
+    "panels": [
+      {
+        "src": "/lessons/landscape-warm.webp",
+        "credit": {
+          "author": "Dllu",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tunnel_view_at_Yosemite_dllu.jpg"
+        }
+      },
+      {
+        "src": "/lessons/landscape-cool.webp",
+        "credit": {
+          "author": "Dllu",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tunnel_view_at_Yosemite_dllu.jpg"
+        }
+      }
+    ],
+    "method": "同一照片的冷暖调色示意"
+  },
+  "contact-sheet": {
+    "panels": [
+      {
+        "src": "/lessons/street-full.webp",
+        "credit": {
+          "author": "Billie Grace Ward from New York, USA",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Street_Photography_-_Crosswalk_with_Empanadas_truck_-_New_York_City_March_2018.jpg"
+        }
+      },
+      {
+        "src": "/lessons/street-near.webp",
+        "credit": {
+          "author": "Billie Grace Ward from New York, USA",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Street_Photography_-_Crosswalk_with_Empanadas_truck_-_New_York_City_March_2018.jpg"
+        }
+      },
+      {
+        "src": "/lessons/street-focus.webp",
+        "credit": {
+          "author": "Billie Grace Ward from New York, USA",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Street_Photography_-_Crosswalk_with_Empanadas_truck_-_New_York_City_March_2018.jpg"
+        }
+      },
+      {
+        "src": "/lessons/street-context.webp",
+        "credit": {
+          "author": "Billie Grace Ward from New York, USA",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Street_Photography_-_Crosswalk_with_Empanadas_truck_-_New_York_City_March_2018.jpg"
+        }
+      }
+    ],
+    "method": "以同一街景的取景裁切做接触表练习"
+  },
+  "composition": {
+    "panels": [
+      {
+        "src": "/lessons/street-full.webp",
+        "credit": {
+          "author": "Billie Grace Ward from New York, USA",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Street_Photography_-_Crosswalk_with_Empanadas_truck_-_New_York_City_March_2018.jpg"
+        }
+      },
+      {
+        "src": "/lessons/street-focus.webp",
+        "credit": {
+          "author": "Billie Grace Ward from New York, USA",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Street_Photography_-_Crosswalk_with_Empanadas_truck_-_New_York_City_March_2018.jpg"
+        }
+      }
+    ],
+    "method": "比较整幅原图与重新裁切的版本"
+  },
+  "street": {
+    "panels": [
+      {
+        "src": "/lessons/street-full.webp",
+        "credit": {
+          "author": "Billie Grace Ward from New York, USA",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Street_Photography_-_Crosswalk_with_Empanadas_truck_-_New_York_City_March_2018.jpg"
+        }
+      },
+      {
+        "src": "/lessons/street-focus.webp",
+        "credit": {
+          "author": "Billie Grace Ward from New York, USA",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Street_Photography_-_Crosswalk_with_Empanadas_truck_-_New_York_City_March_2018.jpg"
+        }
+      }
+    ],
+    "method": "同一张照片的宽取景与局部"
+  },
+  "portrait": {
+    "panels": [
+      {
+        "src": "/lessons/portrait-context.webp",
+        "credit": {
+          "author": "Christian Ericksen",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Guitar_Luthier_in_Workshop.jpg"
+        }
+      },
+      {
+        "src": "/lessons/portrait-detail.webp",
+        "credit": {
+          "author": "Christian Ericksen",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Guitar_Luthier_in_Workshop.jpg"
+        }
+      }
+    ],
+    "method": "比较同一人像的完整场景与局部裁切"
+  },
+  "landscape": {
+    "panels": [
+      {
+        "src": "/lessons/landscape-full.webp",
+        "credit": {
+          "author": "Dllu",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tunnel_view_at_Yosemite_dllu.jpg"
+        }
+      }
+    ],
+    "method": "风景实拍原图经缩放"
+  },
+  "camera-choice": {
+    "panels": [
+      {
+        "src": "/cameras/sony-rx100.webp",
+        "credit": {
+          "author": "Hiroshi UZU",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sony_Cyber-shot_DSC-RX100_02.jpg"
+        }
+      },
+      {
+        "src": "/cameras/fujifilm-x-t5.webp",
+        "credit": {
+          "author": "昼落ち",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fujifilm_X-T5_4_nov_2022a.jpg"
+        }
+      },
+      {
+        "src": "/cameras/nikon-d5000.webp",
+        "credit": {
+          "author": "Alessandro Pace",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nikon_D5000_body_(front).jpg"
+        }
+      }
+    ],
+    "method": "机型照片来自 NiCam! 器材库"
+  }
+}

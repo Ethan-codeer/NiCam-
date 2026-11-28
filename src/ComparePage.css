@@ -18,3 +18,44 @@
   .compare-picker input, .compare-picker select, .compare-share input { font-size: 16px; }
   .compare-tray > div { overflow: visible; }
 }
+.compare-specifications { margin-top: 44px; }
+.compare-spec-heading { display: flex; justify-content: space-between; align-items: center; gap: 20px; }
+.compare-spec-heading h2 { margin-top: 10px; }
+.compare-spec-heading > span { flex-shrink: 0; font-size: 12px; color: #6b7065; }
+.compare-spec-search { display: flex; align-items: center; gap: 18px; font-size: 13px; margin: 24px 0 14px; }
+.compare-spec-search input { flex: 1; min-width: 0; max-width: 560px; min-height: 44px; border: 1px solid #d8d9cf; padding: 10px 12px; background: #fff; font: inherit; }
+.compare-spec-jumps { display: flex; gap: 8px; flex-wrap: wrap; margin: 0 0 28px; }
+.compare-spec-jumps a { border: 1px solid #d8d9cf; padding: 9px 12px; display: inline-flex; align-items: center; min-height: 44px; gap: 9px; font-size: 12px; }
+.compare-spec-jumps small { color: #76776f; }
+.compare-spec-group { margin: 30px 0; scroll-margin-top: 24px; }
+.compare-spec-group > h3 { display: flex; align-items: center; gap: 15px; font-size: 20px; margin-bottom: 14px; }
+.compare-spec-group > h3 span { font-size: 12px; color: #76776f; font-weight: 400; }
+.compare-spec-scroll { overflow: auto; max-height: min(76vh, 850px); border: 1px solid #deded5; isolation: isolate; }
+.compare-spec-scroll:focus-visible { outline: 2px solid #78634c; outline-offset: 3px; }
+.compare-spec-table { width: 100%; table-layout: fixed; border-collapse: separate; border-spacing: 0; min-width: 850px; font-size: 13px; line-height: 1.8; }
+.compare-spec-table th, .compare-spec-table td { padding: 17px 18px; vertical-align: top; border-bottom: 1px solid #deded5; border-right: 1px solid #deded5; overflow-wrap: anywhere; text-align: left; }
+.compare-spec-table tr > :first-child { position: sticky; left: 0; width: 155px; z-index: 1; background: #f3f3ec; font-weight: 500; }
+.compare-spec-table thead th { position: sticky; top: 0; z-index: 2; background: #eaece2; font-size: 14px; }
+.compare-spec-table thead th:first-child { z-index: 3; background: #eaece2; }
+.compare-spec-table td { background: #fbfbf7; }
+.compare-spec-table tr.different td { background: #f7f4eb; }
+.compare-spec-value { white-space: pre-line; }
+.compare-spec-condition { border-top: 1px dashed #d9d6c9; padding-top: 10px; margin: 12px 0 0; font-size: 12px; color: #676a61; white-space: pre-line; }
+.compare-spec-condition b { display: block; margin-bottom: 3px; color: #4f554b; font-weight: 500; }
+.compare-spec-origin { margin-top: 12px; font-size: 11px; color: #777b70; }
+.compare-spec-origin summary { cursor: pointer; min-height: 32px; padding: 5px 0; }
+.compare-spec-origin p { margin: 6px 0; }
+.compare-spec-origin .source { font-size: 11px; }
+.compare-spec-missing { color: #929589; }
+.compare-spec-empty { padding: 32px; border: 1px solid #deded5; }
+.compare-visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+@media (max-width: 720px) {
+  .compare-spec-heading { display: block; }
+  .compare-spec-search { display: block; }
+  .compare-spec-search input { display: block; width: 100%; margin-top: 9px; font-size: 16px; }
+  .compare-spec-jumps { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 8px; }
+  .compare-spec-jumps a { flex-shrink: 0; }
+  .compare-spec-table { min-width: 850px; }
+  .compare-spec-table tr > :first-child { width: 115px; }
+  .compare-spec-table th, .compare-spec-table td { padding: 12px; }
+}

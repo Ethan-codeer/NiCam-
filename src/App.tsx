@@ -28,6 +28,7 @@ import ComparePage from "./ComparePage";
 import { normalizeCompareIds, toggleComparison } from "./compareSelection";
 import SearchDialog from "./SearchDialog";
 import SpecificationSheet from "./SpecificationSheet";
+import LessonContent, { articleCategory, artwork, readingMinutes } from "./LessonContent";
 const paths = [
   ["首页", "/", Home],
   ["器材百科", "/catalog", CameraIcon],
@@ -483,11 +484,10 @@ export default function App() {
       />
     );
   else if (path === "/knowledge") {
-    const cats = ["全部", "摄影基础", "光学原理", "器材指南", "影像故事"];
-    const categorise = (i: number) => cats[1 + (i % 4)];
+    const cats = ["全部", "摄影基础", "光学原理", "器材指南", "拍摄实践"];
     const shown = articles.filter(
-      (_, i) =>
-        knowledgeCategory === "全部" || categorise(i) === knowledgeCategory,
+      (article) =>
+        knowledgeCategory === "全部" || articleCategory(article.id) === knowledgeCategory,
     );
     content = (
       <>
@@ -510,13 +510,11 @@ export default function App() {
         <div className="article-grid">
           {shown.map((a) => (
             <a className="article-card" key={a.id} href={"#/article/" + a.id}>
-              <div className="article-art">
-                <Aperture size={76} strokeWidth={0.7} />
-                <span>{a.english}</span>
+              <div className="article-art lesson-cover">
+                <img src={artwork[a.id]?.panels[0]?.src} alt="" loading="lazy" decoding="async" />
               </div>
               <div className="eyebrow">
-                {categorise(articles.indexOf(a))} / 约{" "}
-                {Math.max(3, a.body.length * 2)} 分钟
+                {articleCategory(a.id)} / 约 {readingMinutes(a)} 分钟
               </div>
               <h2>{a.title}</h2>
               <p>{a.summary}</p>
@@ -537,18 +535,7 @@ export default function App() {
         </a>
         <article className="reading article-reading">
           {intro(a.english, a.title, a.summary)}
-          {a.body.map((p, i) => (
-            <div key={i}>
-              <h2>
-                {
-                  ["从直觉开始", "看见原理", "在拍摄中实践", "进一步思考"][
-                    i % 4
-                  ]
-                }
-              </h2>
-              <p>{p}</p>
-            </div>
-          ))}
+          <LessonContent article={a} />
           {source(a.sourceUrl)}
           {a.lab && (
             <a className="button dark" href={"#/labs/" + a.lab}>

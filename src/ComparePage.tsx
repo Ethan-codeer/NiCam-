@@ -5,6 +5,7 @@ import { cameras, brands, type Camera } from './data';
 import { CameraArt } from './CameraArt';
 import { comparisonPath, MAX_COMPARISON } from './compareSelection';
 import './ComparePage.css';
+import { areEqualComparisonValues, buildSpecificationComparison, filterSpecificationComparison, isEqualSpecificationRow } from './comparisonModel';
 const val = (value: number | null, unit = '') => value === null ? '—' : `${value}${unit}`;
 
 function CameraPicker({ index, current, selectedIds, onSelect }: { index: number; current?: Camera; selectedIds: string[]; onSelect: (id: string) => void }) {
@@ -22,20 +23,25 @@ function CameraPicker({ index, current, selectedIds, onSelect }: { index: number
 
 export default function ComparePage({ compared, compareIds, diff, setDiff, setSelection }: { compared: Camera[]; compareIds: string[]; diff: boolean; setDiff: (value: boolean) => void; setSelection: (value: string[]) => void }) {
   const [copyStatus, setCopyStatus] = useState('');
+  const [specQuery, setSpecQuery] = useState('');
+  const specificationGroups = buildSpecificationComparison(compared);
+  const visibleGroups = filterSpecificationComparison(specificationGroups, specQuery, diff);
+  const totalSpecs = specificationGroups.reduce((total, group) => total + group.rows.length, 0);
+  const visibleSpecs = visibleGroups.reduce((total, group) => total + group.rows.length, 0);
   const update = (ids: string[]) => { setSelection(ids); window.location.hash = comparisonPath(ids); };
   const rows: [string, (camera: Camera) => string][] = [
     ['品牌', c => c.brand], ['发行／公布日期', c => [formatReleaseDate(c), c.releaseDate?.kind === 'announcement' ? '公布' : '', c.releaseDate?.region].filter(Boolean).join(' · ')], ['器材类型', c => c.type], ['画幅', c => c.format], ['有效像素', c => val(c.megapixels, ' MP')], ['宽度', c => val(c.width, ' mm')], ['高度', c => val(c.height, ' mm')], ['厚度', c => val(c.depth, ' mm')],
   ];
-  const differs = (read: (camera: Camera) => string) => new Set(compared.map(read)).size > 1;
+  const differs = (read: (camera: Camera) => string) => compared.length > 1 && !areEqualComparisonValues(compared.map(read));
   const slots = Array.from({ length: MAX_COMPARISON }, (_, index) => compared[index]);
   const maxWidth = Math.max(160, ...compared.map(camera => camera.width ?? 0));
   const maxHeight = Math.max(130, ...compared.map(camera => camera.height ?? 0));
   const scale = Math.min(180 / maxWidth, 130 / maxHeight);
   const shareUrl = typeof window === 'undefined' ? `#${comparisonPath(compareIds)}` : `${window.location.href.split('#')[0]}#${comparisonPath(compareIds)}`;
   return <>
-    <div className="page-intro"><span className="eyebrow">SIDE BY SIDE / 器材对比</span><h1>不同器材，同一把标尺。</h1><p>从全部器材中选择最多三台相机，比较画幅、参数与机身尺寸。</p></div>
+    <div className="page-intro"><span className="eyebrow">SIDE BY SIDE / 器材对比</span><h1>不同器材，同一把标尺。</h1><p>从全部器材中选择最多三台相机，比较画幅、全部详细参数与机身尺寸。</p></div>
     <div className="compare-control">
-      <label><input type="checkbox" checked={diff} onChange={event => setDiff(event.target.checked)} /> 仅看差异</label>
+      <label><input type="checkbox" checked={diff} onChange={event => setDiff(event.target.checked)} /> 隐藏相同项</label>
       <span>{compared.length} / 3 台</span>
       <button onClick={() => update([])}>清空对比</button>
       <button disabled={!compared.length} onClick={async () => { try { await navigator.clipboard.writeText(shareUrl); setCopyStatus('对比链接已复制'); } catch { setCopyStatus('请复制下方对比链接'); } }}>复制对比链接</button>
@@ -61,6 +67,25 @@ export default function ComparePage({ compared, compareIds, diff, setDiff, setSe
         {rows.filter(([, read]) => !diff || compared.length < 2 || differs(read)).map(([label, read]) => <tr key={label} className={differs(read) ? 'different' : ''}><th>{label}</th>{compared.map(camera => <td key={camera.id}>{read(camera)}</td>)}</tr>)}
         <tr><th>资料来源</th>{compared.map(camera => <td key={camera.id}><a className="source" href={camera.sourceUrl} target="_blank" rel="noreferrer">延伸阅读 / 参考来源 <ArrowUpRight size={13} /></a></td>)}</tr>
       </tbody></table></div>
+      <section className="compare-specifications" aria-labelledby="compare-spec-title">
+        <div className="compare-spec-heading"><div><span className="eyebrow">COMPLETE SPECIFICATIONS / 完整参数</span><h2 id="compare-spec-title">逐项对照，查看全部细节。</h2></div><span role="status">显示 {visibleSpecs} / {totalSpecs} 项</span></div>
+        <p className="note">相同含义的参数按统一栏目排列；原始栏目、名称、测试条件及来源保留在各单元格中。未提供的项目标为「未提供」，不等同于不支持。隐藏相同项会保留缺失或未知的项目。</p>
+        <label className="compare-spec-search">筛选详细参数<input type="search" value={specQuery} onChange={event => setSpecQuery(event.target.value)} placeholder="搜索参数、数值或测试条件" /></label>
+        <nav className="compare-spec-jumps" aria-label="参数分组导航">{visibleGroups.map((group, index) => <a key={group.key} href={`#compare-spec-${index}`} onClick={event => { event.preventDefault(); document.getElementById(`compare-spec-${index}`)?.scrollIntoView({ behavior: 'smooth', block: 'start' }); }}>{group.title}<small>{group.rows.length}</small></a>)}</nav>
+        {!visibleGroups.length && <p className="compare-spec-empty">{totalSpecs ? '没有符合当前筛选条件的参数。可修改搜索或关闭「隐藏相同项」。' : '所选器材暂未提供详细参数。'}</p>}
+        {visibleGroups.map((group, index) => <section className="compare-spec-group" id={`compare-spec-${index}`} key={group.key} aria-labelledby={`compare-spec-heading-${index}`}>
+          <h3 id={`compare-spec-heading-${index}`}>{group.title}<span>{group.rows.length} 项</span></h3>
+          <div className="compare-spec-scroll" role="region" aria-label={`${group.title}参数对比，可横向滚动`} tabIndex={0}>
+            <table className="compare-spec-table"><caption className="compare-visually-hidden">{group.title}：{compared.map(camera => camera.name).join('、')}</caption><thead><tr><th scope="col">参数</th>{compared.map(camera => <th scope="col" key={camera.id}><a href={`#/camera/${camera.id}`}>{camera.name}</a></th>)}</tr></thead><tbody>
+              {group.rows.map(row => <tr key={row.key} className={isEqualSpecificationRow(row) ? 'equal' : 'different'}><th scope="row">{row.label}</th>{row.cells.map((cell, cameraIndex) => <td key={compared[cameraIndex].id}>{cell ? <>
+                <div className="compare-spec-value">{cell.value}</div>
+                {cell.condition && <p className="compare-spec-condition"><b>适用条件</b>{cell.condition}</p>}
+                <details className="compare-spec-origin"><summary>原始栏目与来源</summary><p>{cell.originalGroup} / {cell.originalLabel}</p><a className="source" href={cell.sourceUrl || compared[cameraIndex].sourceUrl} target="_blank" rel="noreferrer">{compared[cameraIndex].name} · 参数来源 <ArrowUpRight size={13} /></a></details>
+              </> : <span className="compare-spec-missing">未提供</span>}</td>)}</tr>)}
+            </tbody></table>
+          </div>
+        </section>)}
+      </section>
     </>}
   </>;
 }
