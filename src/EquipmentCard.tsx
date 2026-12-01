@@ -1,5 +1,7 @@
 import { Bookmark } from "lucide-react";
-import type { Camera } from "./data";
+import { equipmentUrl, type Equipment } from "./data";
+import { referencePrice } from "./referencePrice";
+import LensLabels from "./LensLabels";
 import { CameraArt } from "./CameraArt";
 const val = (v: number | null, unit = "") => (v === null ? "—" : `${v}${unit}`);
 export default function EquipmentCard({
@@ -9,12 +11,13 @@ export default function EquipmentCard({
   toggleSaved,
   toggleCompare,
 }: {
-  c: Camera;
+  c: Equipment;
   saved: string[];
   selection: string[];
   toggleSaved: (id: string) => void;
   toggleCompare: (id: string) => void;
 }) {
+  const price = referencePrice(c.id);
   return (
     <article className="equipment-card">
       <div className="object-image">
@@ -29,7 +32,7 @@ export default function EquipmentCard({
           />
         </button>
         <CameraArt camera={c} />
-        <a className="art-link" href={"#/camera/" + c.id} aria-label={`查看 ${c.name} 器材档案`} />
+        <a className="art-link" href={equipmentUrl(c)} aria-label={`查看 ${c.name} 器材档案`} />
       </div>
       <div className="card-copy">
         {c.verification === "pending" && (
@@ -39,13 +42,17 @@ export default function EquipmentCard({
           {c.brand} <span> / {c.year ?? "—"}</span>
         </span>
         <h3>
-          <a href={"#/camera/" + c.id}>{c.name}</a>
+          <a href={equipmentUrl(c)}>{c.name}</a>
         </h3>
         <p>{c.description}</p>
         <div className="spec-chips">
           <span>{c.format}</span>
-          <span>{val(c.megapixels, " MP")}</span>
+          {"mount" in c
+            ? <><span>{c.mount}</span><span>{c.aperture}</span></>
+            : <span>{val(c.megapixels, " MP")}</span>}
         </div>
+        {"mount" in c && <LensLabels lens={c} />}
+        <div className="equipment-price" title={price.detail || undefined}>人民币参考价 <strong>{price.label}</strong></div>
         <button
           className={
             "compare-add " + (selection.includes(c.id) ? "active" : "")
@@ -53,7 +60,7 @@ export default function EquipmentCard({
           disabled={!selection.includes(c.id) && selection.length >= 3}
           onClick={() => toggleCompare(c.id)}
         >
-          {selection.includes(c.id) ? "✓ 已加入对比" : selection.length >= 3 ? "对比已满（最多 3 台）" : "+ 加入对比"}
+          {selection.includes(c.id) ? "✓ 已加入对比" : selection.length >= 3 ? "对比已满（最多 3 件）" : "+ 加入对比"}
         </button>
       </div>
     </article>

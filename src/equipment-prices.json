@@ -1,0 +1,6442 @@
+{
+  "canon-10d": {
+    "amount": 1499,
+    "currency": "USD",
+    "basis": "Imaging Resource 当年报道的美国机身售价",
+    "sourceUrl": "https://www.imaging-resource.com/ir-archive/news-archive/digital-slr-prices-continue-to-plunge/"
+  },
+  "canon-2000d": {
+    "amount": 147,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 239,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/canon-eos-2000d"
+  },
+  "canon-20d": {
+    "amount": 34,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 57,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/canon-eos-20d"
+  },
+  "canon-250d": {
+    "amount": 449,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 489,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/canon-eos-rebel-sl3"
+  },
+  "canon-30d": {
+    "amount": 49,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 59,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/canon-eos-30d"
+  },
+  "canon-40d": {
+    "amount": 23,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 77,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/canon-eos-40d"
+  },
+  "canon-50d": {
+    "amount": 43,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 110,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/canon-eos-50d"
+  },
+  "canon-5d": {
+    "amount": 119,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 314,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/canon-eos-5d"
+  },
+  "canon-5d-mark-ii": {
+    "amount": 117,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 294,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/canon-eos-5d-mark-ii"
+  },
+  "canon-5d-mark-iii": {
+    "amount": 224,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 529,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/canon-eos-5d-mark-iii"
+  },
+  "canon-5d-mark-iv": {
+    "amount": 574,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 1019,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/canon-eos-5d-mark-iv"
+  },
+  "canon-60d": {
+    "amount": 105,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 184,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/canon-eos-60d"
+  },
+  "canon-6d": {
+    "amount": 140,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 374,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/canon-eos-6d"
+  },
+  "canon-6d-mark-ii": {
+    "amount": 234,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 654,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/canon-eos-6d-mark-ii"
+  },
+  "canon-70d": {
+    "amount": 83,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 379,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/canon-eos-70d"
+  },
+  "canon-7d": {
+    "amount": 62,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 219,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/canon-eos-7d"
+  },
+  "canon-7d-mark-ii": {
+    "amount": 304,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 614,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/canon-eos-7d-mark-ii"
+  },
+  "canon-80d": {
+    "amount": 264,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 539,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/canon-eos-80d"
+  },
+  "canon-850d": {
+    "amount": 489,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 629,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/canon-eos-rebel-t8i"
+  },
+  "canon-90d": {
+    "amount": 469,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 889,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/canon-eos-90d"
+  },
+  "canon-lens-cesl439": {
+    "amount": 3900000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/cesl439.html"
+  },
+  "canon-lens-cesl440": {
+    "amount": 4100000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/cesl440.html"
+  },
+  "canon-lens-cesl441": {
+    "amount": 460000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/cesl441.html"
+  },
+  "canon-lens-cesl442": {
+    "amount": 440000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/cesl442.html"
+  },
+  "canon-lens-cesl443": {
+    "amount": 440000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/cesl443.html"
+  },
+  "canon-lens-cesl444": {
+    "amount": 1960000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/cesl444.html"
+  },
+  "canon-lens-cesl445": {
+    "amount": 1960000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/cesl445.html"
+  },
+  "canon-lens-cesl446": {
+    "amount": 440000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/cesl446.html"
+  },
+  "canon-lens-cesl447": {
+    "amount": 440000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/cesl447.html"
+  },
+  "canon-lens-cesl448": {
+    "amount": 440000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/cesl448.html"
+  },
+  "canon-lens-cesl449": {
+    "amount": 3400000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/cesl449.html"
+  },
+  "canon-lens-cesl450": {
+    "amount": 8100000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/cesl450.html"
+  },
+  "canon-lens-cesl455": {
+    "amount": 700000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/cesl455.html"
+  },
+  "canon-lens-ef259": {
+    "amount": 21000,
+    "basis": "佳能日本首发价 (w/case)",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef259.html"
+  },
+  "canon-lens-ef260": {
+    "amount": 44700,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef260.html"
+  },
+  "canon-lens-ef261": {
+    "amount": 34700,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef261.html"
+  },
+  "canon-lens-ef262": {
+    "amount": 58400,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef262.html"
+  },
+  "canon-lens-ef263": {
+    "amount": 104000,
+    "basis": "佳能日本首发价 (w/case, built-in hood)",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef263.html"
+  },
+  "canon-lens-ef264": {
+    "amount": 35200,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef264.html"
+  },
+  "canon-lens-ef265": {
+    "amount": 56600,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef265.html"
+  },
+  "canon-lens-ef266": {
+    "amount": 93800,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef266.html"
+  },
+  "canon-lens-ef268": {
+    "amount": 47500,
+    "basis": "佳能日本首发价 (w/case)",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef268.html"
+  },
+  "canon-lens-ef269": {
+    "amount": 43000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef269.html"
+  },
+  "canon-lens-ef270": {
+    "amount": 470000,
+    "basis": "佳能日本首发价 (w/case and hood)",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef270.html"
+  },
+  "canon-lens-ef271": {
+    "amount": 38300,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef271.html"
+  },
+  "canon-lens-ef272": {
+    "amount": 72100,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef272.html"
+  },
+  "canon-lens-ef273": {
+    "amount": 39200,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef273.html"
+  },
+  "canon-lens-ef274": {
+    "amount": 71200,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef274.html"
+  },
+  "canon-lens-ef275": {
+    "amount": 105500,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef275.html"
+  },
+  "canon-lens-ef276": {
+    "amount": 27400,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef276.html"
+  },
+  "canon-lens-ef278": {
+    "amount": 923000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef278.html"
+  },
+  "canon-lens-ef279": {
+    "amount": 456000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef279.html"
+  },
+  "canon-lens-ef280": {
+    "amount": 43800,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef280.html"
+  },
+  "canon-lens-ef281": {
+    "amount": 32900,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef281.html"
+  },
+  "canon-lens-ef282": {
+    "amount": 160700,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef282.html"
+  },
+  "canon-lens-ef283": {
+    "amount": 358700,
+    "basis": "佳能日本首发价 (w/case and hood)",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef283.html"
+  },
+  "canon-lens-ef284": {
+    "amount": 170700,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef284.html"
+  },
+  "canon-lens-ef285": {
+    "amount": 160200,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef285.html"
+  },
+  "canon-lens-ef286": {
+    "amount": 190700,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef286.html"
+  },
+  "canon-lens-ef287": {
+    "amount": 50000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef287.html"
+  },
+  "canon-lens-ef288": {
+    "amount": 26000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef288.html"
+  },
+  "canon-lens-ef289": {
+    "amount": 72200,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef289.html"
+  },
+  "canon-lens-ef290": {
+    "amount": 52800,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef290.html"
+  },
+  "canon-lens-ef291": {
+    "amount": 50000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef291.html"
+  },
+  "canon-lens-ef292": {
+    "amount": 22000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef292.html"
+  },
+  "canon-lens-ef293": {
+    "amount": 38300,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef293.html"
+  },
+  "canon-lens-ef294": {
+    "amount": 32800,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef294.html"
+  },
+  "canon-lens-ef295": {
+    "amount": 12000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef295.html"
+  },
+  "canon-lens-ef296": {
+    "amount": 37000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef296.html"
+  },
+  "canon-lens-ef297": {
+    "amount": 173000,
+    "basis": "佳能日本首发价 (w/case and hood)",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef297.html"
+  },
+  "canon-lens-ef298": {
+    "amount": 163000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef298.html"
+  },
+  "canon-lens-ef299": {
+    "amount": 174800,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef299.html"
+  },
+  "canon-lens-ef300": {
+    "amount": 32000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef300.html"
+  },
+  "canon-lens-ef301": {
+    "amount": 870000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef301.html"
+  },
+  "canon-lens-ef302": {
+    "amount": 65000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef302.html"
+  },
+  "canon-lens-ef303": {
+    "amount": 42000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef303.html"
+  },
+  "canon-lens-ef304": {
+    "amount": 99800,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef304.html"
+  },
+  "canon-lens-ef305": {
+    "amount": 149000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef305.html"
+  },
+  "canon-lens-ef306": {
+    "amount": 298000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef306.html"
+  },
+  "canon-lens-ef307": {
+    "amount": 750000,
+    "basis": "佳能日本首发价 (w/case)",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef307.html"
+  },
+  "canon-lens-ef308": {
+    "amount": 26000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef308.html"
+  },
+  "canon-lens-ef309": {
+    "amount": 36000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef309.html"
+  },
+  "canon-lens-ef310": {
+    "amount": 41000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef310.html"
+  },
+  "canon-lens-ef311": {
+    "amount": 34000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef311.html"
+  },
+  "canon-lens-ef312": {
+    "amount": 75000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef312.html"
+  },
+  "canon-lens-ef313": {
+    "amount": 58000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef313.html"
+  },
+  "canon-lens-ef314": {
+    "amount": 52000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef314.html"
+  },
+  "canon-lens-ef315": {
+    "amount": 290000,
+    "basis": "佳能日本首发价 (w/case and hood)",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef315.html"
+  },
+  "canon-lens-ef316": {
+    "amount": 77000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef316.html"
+  },
+  "canon-lens-ef317": {
+    "amount": 185000,
+    "basis": "佳能日本首发价 (w/case)",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef317.html"
+  },
+  "canon-lens-ef318": {
+    "amount": 49000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef318.html"
+  },
+  "canon-lens-ef319": {
+    "amount": 9800000,
+    "basis": "佳能日本首发价 (w/case and hood)",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef319.html"
+  },
+  "canon-lens-ef320": {
+    "amount": 50,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 59,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/canon-ef-35-80mm-f-4-5-6-ii"
+  },
+  "canon-lens-ef321": {
+    "amount": 30000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef321.html"
+  },
+  "canon-lens-ef322": {
+    "amount": 180000,
+    "basis": "佳能日本首发价 (w/case and hood)",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef322.html"
+  },
+  "canon-lens-ef324": {
+    "amount": 38,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 57,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/canon-ef-35-80mm-f-4-5-6-iii"
+  },
+  "canon-lens-ef325": {
+    "amount": 198000,
+    "basis": "佳能日本首发价 (w/case and hood)",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef325.html"
+  },
+  "canon-lens-ef326": {
+    "amount": 43800,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef326.html"
+  },
+  "canon-lens-ef327": {
+    "amount": 49,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 75,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/canon-ef-80-200mm-f-4-5-5-6-ii"
+  },
+  "canon-lens-ef328": {
+    "amount": 56,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 67,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/canon-ef-75-300mm-f-4-5-6-ii"
+  },
+  "canon-lens-ef329": {
+    "amount": 30000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef329.html"
+  },
+  "canon-lens-ef330": {
+    "amount": 88000,
+    "basis": "佳能日本首发价 (w/case)",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef330.html"
+  },
+  "canon-lens-ef331": {
+    "amount": 70000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef331.html"
+  },
+  "canon-lens-ef332": {
+    "amount": 980000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef332.html"
+  },
+  "canon-lens-ef333": {
+    "amount": 115000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef333.html"
+  },
+  "canon-lens-ef334": {
+    "amount": 220000,
+    "basis": "佳能日本首发价 (w/case and hood)",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef334.html"
+  },
+  "canon-lens-ef335": {
+    "amount": 128000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef335.html"
+  },
+  "canon-lens-ef336": {
+    "amount": 210000,
+    "basis": "佳能日本首发价 (w/case and hood)",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef336.html"
+  },
+  "canon-lens-ef337": {
+    "amount": 58000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef337.html"
+  },
+  "canon-lens-ef338": {
+    "amount": 70,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/canon-ef-28-80mm-f-3-5-5-6"
+  },
+  "canon-lens-ef339": {
+    "amount": 30000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef339.html"
+  },
+  "canon-lens-ef340": {
+    "amount": 198000,
+    "basis": "佳能日本首发价 (w/case, built-in hood)",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef340.html"
+  },
+  "canon-lens-ef341": {
+    "amount": 210000,
+    "basis": "佳能日本首发价 (w/case and hood)",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef341.html"
+  },
+  "canon-lens-ef342": {
+    "amount": 78000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef342.html"
+  },
+  "canon-lens-ef343": {
+    "amount": 40000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef343.html"
+  },
+  "canon-lens-ef344": {
+    "amount": 30000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef344.html"
+  },
+  "canon-lens-ef345": {
+    "amount": 260000,
+    "basis": "佳能日本首发价 (w/case, hood and tripod collar)",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef345.html"
+  },
+  "canon-lens-ef346": {
+    "amount": 205000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef346.html"
+  },
+  "canon-lens-ef347": {
+    "amount": 41,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 56,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/canon-ef-28-80mm-f-3-5-5-6-ii"
+  },
+  "canon-lens-ef348": {
+    "amount": 26000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef348.html"
+  },
+  "canon-lens-ef349": {
+    "amount": 38,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 85,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/canon-ef-75-300mm-f-4-5-6-iii"
+  },
+  "canon-lens-ef350": {
+    "amount": 43800,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef350.html"
+  },
+  "canon-lens-ef351": {
+    "amount": 980000,
+    "basis": "佳能日本首发价 (w/case and hood)",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef351.html"
+  },
+  "canon-lens-ef352": {
+    "amount": 690000,
+    "basis": "佳能日本首发价 (w/case and hood)",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef352.html"
+  },
+  "canon-lens-ef353": {
+    "amount": 138000,
+    "basis": "佳能日本首发价 (w/case and hood)",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef353.html"
+  },
+  "canon-lens-ef354": {
+    "amount": 1140000,
+    "basis": "佳能日本首发价 (w/case and hood)",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef354.html"
+  },
+  "canon-lens-ef355": {
+    "amount": 1290000,
+    "basis": "佳能日本首发价 (w/case and hood)",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef355.html"
+  },
+  "canon-lens-ef356": {
+    "amount": 118000,
+    "basis": "佳能日本首发价 (w/case and hood)",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef356.html"
+  },
+  "canon-lens-ef357": {
+    "amount": 82000,
+    "basis": "佳能日本首发价 (w/case and hood)",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef357.html"
+  },
+  "canon-lens-ef359": {
+    "amount": 28000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef359.html"
+  },
+  "canon-lens-ef361": {
+    "amount": 72000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef361.html"
+  },
+  "canon-lens-ef362": {
+    "amount": 45000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef362.html"
+  },
+  "canon-lens-ef365": {
+    "amount": 280000,
+    "basis": "佳能日本首发价 (w/case and hood)",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef365.html"
+  },
+  "canon-lens-ef366": {
+    "amount": 770000,
+    "basis": "佳能日本首发价 (w/case)",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef366.html"
+  },
+  "canon-lens-ef367": {
+    "amount": 230000,
+    "basis": "佳能日本首发价 (w/case and hood)",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef367.html"
+  },
+  "canon-lens-ef369": {
+    "amount": 30000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef369.html"
+  },
+  "canon-lens-ef371": {
+    "amount": 40000,
+    "basis": "佳能日本首发价 (w/case and hood)",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef371.html"
+  },
+  "canon-lens-ef372": {
+    "amount": 220000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef372.html"
+  },
+  "canon-lens-ef373": {
+    "amount": 120000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef373.html"
+  },
+  "canon-lens-ef375": {
+    "amount": 40000,
+    "basis": "佳能日本首发价 (w/case)",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef375.html"
+  },
+  "canon-lens-ef376": {
+    "amount": 40000,
+    "basis": "佳能日本首发价 (w/case)",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef376.html"
+  },
+  "canon-lens-ef377": {
+    "amount": 330000,
+    "basis": "佳能日本首发价 (w/case and hood)",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef377.html"
+  },
+  "canon-lens-ef378": {
+    "amount": 174000,
+    "basis": "佳能日本首发价 (w/case and hood)",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef378.html"
+  },
+  "canon-lens-ef379": {
+    "amount": 87000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef379.html"
+  },
+  "canon-lens-ef380": {
+    "amount": 33,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 41,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/canon-ef-s-18-55mm-f-3-5-5-6"
+  },
+  "canon-lens-ef381": {
+    "amount": 30000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef381.html"
+  },
+  "canon-lens-ef383": {
+    "amount": 98000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef383.html"
+  },
+  "canon-lens-ef384": {
+    "amount": 31,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 38,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/canon-ef-s-18-55mm-f-3-5-5-6-ii"
+  },
+  "canon-lens-ef385": {
+    "amount": 30000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef385.html"
+  },
+  "canon-lens-ef386": {
+    "amount": 57000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef386.html"
+  },
+  "canon-lens-ef387": {
+    "amount": 145000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef387.html"
+  },
+  "canon-lens-ef388": {
+    "amount": 88000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef388.html"
+  },
+  "canon-lens-ef389": {
+    "amount": 235000,
+    "basis": "佳能日本首发价 (w/case, built-in hood)",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef389.html"
+  },
+  "canon-lens-ef390": {
+    "amount": 143000,
+    "basis": "佳能日本首发价 (w/case, built-in hood)",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef390.html"
+  },
+  "canon-lens-ef391": {
+    "amount": 158000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef391.html"
+  },
+  "canon-lens-ef392": {
+    "amount": 185000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef392.html"
+  },
+  "canon-lens-ef393": {
+    "amount": 230000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef393.html"
+  },
+  "canon-lens-ef394": {
+    "amount": 33000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef394.html"
+  },
+  "canon-lens-ef395": {
+    "amount": 307000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef395.html"
+  },
+  "canon-lens-ef396": {
+    "amount": 45000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef396.html"
+  },
+  "canon-lens-ef397": {
+    "amount": 850000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef397.html"
+  },
+  "canon-lens-ef398": {
+    "amount": 1750000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef398.html"
+  },
+  "canon-lens-ef399": {
+    "amount": 89000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef399.html"
+  },
+  "canon-lens-ef400": {
+    "amount": 235000,
+    "basis": "佳能日本首发价 (w/case and hood)",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef400.html"
+  },
+  "canon-lens-ef401": {
+    "amount": 295000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef401.html"
+  },
+  "canon-lens-ef402": {
+    "amount": 250000,
+    "basis": "佳能日本首发价 (w/case and hood)",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef402.html"
+  },
+  "canon-lens-ef403": {
+    "amount": 105000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef403.html"
+  },
+  "canon-lens-ef404": {
+    "amount": 65000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef404.html"
+  },
+  "canon-lens-ef405": {
+    "amount": 120000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef405.html"
+  },
+  "canon-lens-ef406": {
+    "amount": 300000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef406.html"
+  },
+  "canon-lens-ef407": {
+    "amount": 158000,
+    "basis": "佳能日本首发价 (w/case and hood)",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef407.html"
+  },
+  "canon-lens-ef411": {
+    "amount": 33000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef411.html"
+  },
+  "canon-lens-ef412": {
+    "amount": 1080000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef412.html"
+  },
+  "canon-lens-ef413": {
+    "amount": 1370000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef413.html"
+  },
+  "canon-lens-ef414": {
+    "amount": 45000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef414.html"
+  },
+  "canon-lens-ef415": {
+    "amount": 150000,
+    "basis": "佳能日本首发价 (w/case and hood)",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef415.html"
+  },
+  "canon-lens-ef416": {
+    "amount": 1250000,
+    "basis": "佳能日本首发价 (w/case and hood)",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef416.html"
+  },
+  "canon-lens-ef417": {
+    "amount": 750000,
+    "basis": "佳能日本首发价 (w/case and hood)",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef417.html"
+  },
+  "canon-lens-ef418": {
+    "amount": 68000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef418.html"
+  },
+  "canon-lens-ef419": {
+    "amount": 23000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef419.html"
+  },
+  "canon-lens-ef420": {
+    "amount": 80000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef420.html"
+  },
+  "canon-lens-ef421": {
+    "amount": 76000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef421.html"
+  },
+  "canon-lens-ef422": {
+    "amount": 35000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef422.html"
+  },
+  "canon-lens-ef423": {
+    "amount": 30000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef423.html"
+  },
+  "canon-lens-ef424": {
+    "amount": 230000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef424.html"
+  },
+  "canon-lens-ef425": {
+    "amount": 154000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef425.html"
+  },
+  "canon-lens-ef426": {
+    "amount": 83000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef426.html"
+  },
+  "canon-lens-ef427": {
+    "amount": 36000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef427.html"
+  },
+  "canon-lens-ef428": {
+    "amount": 1330000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef428.html"
+  },
+  "canon-lens-ef429": {
+    "amount": 50000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef429.html"
+  },
+  "canon-lens-ef430": {
+    "amount": 50000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef430.html"
+  },
+  "canon-lens-ef431": {
+    "amount": 46000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef431.html"
+  },
+  "canon-lens-ef432": {
+    "amount": 154000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef432.html"
+  },
+  "canon-lens-ef433": {
+    "amount": 49000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef433.html"
+  },
+  "canon-lens-ef434": {
+    "amount": 23000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef434.html"
+  },
+  "canon-lens-ef435": {
+    "amount": 899000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef435.html"
+  },
+  "canon-lens-ef436": {
+    "amount": 70000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef436.html"
+  },
+  "canon-lens-ef437": {
+    "amount": 300000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef437.html"
+  },
+  "canon-lens-ef438": {
+    "amount": 450000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef438.html"
+  },
+  "canon-lens-ef451": {
+    "amount": 19500,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef451.html"
+  },
+  "canon-lens-ef452": {
+    "amount": 285000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef452.html"
+  },
+  "canon-lens-ef453": {
+    "amount": 35000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef453.html"
+  },
+  "canon-lens-ef454": {
+    "amount": 83000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef454.html"
+  },
+  "canon-lens-ef456": {
+    "amount": 45000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef456.html"
+  },
+  "canon-lens-ef457": {
+    "amount": 155000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef457.html"
+  },
+  "canon-lens-ef458": {
+    "amount": 299000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef458.html"
+  },
+  "canon-lens-ef459": {
+    "amount": 72000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef459.html"
+  },
+  "canon-lens-ef460": {
+    "amount": 55000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef460.html"
+  },
+  "canon-lens-ef462": {
+    "amount": 68000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef462.html"
+  },
+  "canon-lens-ef463": {
+    "amount": 315000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef463.html"
+  },
+  "canon-lens-ef464": {
+    "amount": 315000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef464.html"
+  },
+  "canon-lens-ef465": {
+    "amount": 315000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef465.html"
+  },
+  "canon-lens-ef466": {
+    "amount": 200000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef466.html"
+  },
+  "canon-lens-ef467": {
+    "amount": 185000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef467.html"
+  },
+  "canon-lens-ef469": {
+    "amount": 300000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef469.html"
+  },
+  "canon-lens-ef470": {
+    "amount": 72000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef470.html"
+  },
+  "canon-lens-ef474": {
+    "amount": 1680000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef474.html"
+  },
+  "canon-lens-ef475": {
+    "amount": 1820000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef475.html"
+  },
+  "canon-lens-ef499": {
+    "amount": 36000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/ef499.html"
+  },
+  "canon-lens-fd126": {
+    "amount": 73000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fd126.html"
+  },
+  "canon-lens-fd127": {
+    "amount": 74500,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fd127.html"
+  },
+  "canon-lens-fd128": {
+    "amount": 65200,
+    "basis": "佳能日本首发价 (w/case)",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fd128.html"
+  },
+  "canon-lens-fd129": {
+    "amount": 50000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fd129.html"
+  },
+  "canon-lens-fd130": {
+    "amount": 51500,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fd130.html"
+  },
+  "canon-lens-fd131": {
+    "amount": 47200,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fd131.html"
+  },
+  "canon-lens-fd132": {
+    "amount": 180000,
+    "basis": "佳能日本首发价 (w/case)",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fd132.html"
+  },
+  "canon-lens-fd133": {
+    "amount": 30000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fd133.html"
+  },
+  "canon-lens-fd134": {
+    "amount": 33000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fd134.html"
+  },
+  "canon-lens-fd135": {
+    "amount": 62000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fd135.html"
+  },
+  "canon-lens-fd137": {
+    "amount": 24000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fd137.html"
+  },
+  "canon-lens-fd138": {
+    "amount": 26000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fd138.html"
+  },
+  "canon-lens-fd139": {
+    "amount": 32000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fd139.html"
+  },
+  "canon-lens-fd140": {
+    "amount": 32000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fd140.html"
+  },
+  "canon-lens-fd141": {
+    "amount": 32000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fd141.html"
+  },
+  "canon-lens-fd142": {
+    "amount": 32500,
+    "basis": "佳能日本首发价 (w/case)",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fd142.html"
+  },
+  "canon-lens-fd143": {
+    "amount": 39500,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fd143.html"
+  },
+  "canon-lens-fd144": {
+    "amount": 96500,
+    "basis": "佳能日本首发价 (w/case, hood, and tripod adapter)",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fd144.html"
+  },
+  "canon-lens-fd145": {
+    "amount": 18900,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fd145.html"
+  },
+  "canon-lens-fd146": {
+    "amount": 19500,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fd146.html"
+  },
+  "canon-lens-fd147": {
+    "amount": 23000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fd147.html"
+  },
+  "canon-lens-fd148": {
+    "amount": 23000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fd148.html"
+  },
+  "canon-lens-fd149": {
+    "amount": 22000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fd149.html"
+  },
+  "canon-lens-fd150": {
+    "amount": 25500,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fd150.html"
+  },
+  "canon-lens-fd151": {
+    "amount": 32000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fd151.html"
+  },
+  "canon-lens-fd152": {
+    "amount": 14800,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fd152.html"
+  },
+  "canon-lens-fd153": {
+    "amount": 14800,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fd153.html"
+  },
+  "canon-lens-fd154": {
+    "amount": 16500,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fd154.html"
+  },
+  "canon-lens-fd155": {
+    "amount": 21000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fd155.html"
+  },
+  "canon-lens-fd156": {
+    "amount": 40000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fd156.html"
+  },
+  "canon-lens-fd157": {
+    "amount": 39000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fd157.html"
+  },
+  "canon-lens-fd158": {
+    "amount": 145000,
+    "basis": "佳能日本首发价 (w/case and hood)",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fd158.html"
+  },
+  "canon-lens-fd159": {
+    "amount": 50000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fd159.html"
+  },
+  "canon-lens-fd160": {
+    "amount": 147000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fd160.html"
+  },
+  "canon-lens-fd161": {
+    "amount": 80000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fd161.html"
+  },
+  "canon-lens-fd162": {
+    "amount": 110000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fd162.html"
+  },
+  "canon-lens-fd163": {
+    "amount": 44000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fd163.html"
+  },
+  "canon-lens-fd164": {
+    "amount": 27000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fd164.html"
+  },
+  "canon-lens-fd165": {
+    "amount": 31000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fd165.html"
+  },
+  "canon-lens-fd166": {
+    "amount": 75000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fd166.html"
+  },
+  "canon-lens-fd167": {
+    "amount": 29000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fd167.html"
+  },
+  "canon-lens-fd168": {
+    "amount": 30500,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fd168.html"
+  },
+  "canon-lens-fd169": {
+    "amount": 19900,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fd169.html"
+  },
+  "canon-lens-fd170": {
+    "amount": 22900,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fd170.html"
+  },
+  "canon-lens-fd171": {
+    "amount": 29000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fd171.html"
+  },
+  "canon-lens-fd172": {
+    "amount": 90000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fd172.html"
+  },
+  "canon-lens-fd173": {
+    "amount": 28000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fd173.html"
+  },
+  "canon-lens-fd174": {
+    "amount": 31500,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fd174.html"
+  },
+  "canon-lens-fd175": {
+    "amount": 420000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fd175.html"
+  },
+  "canon-lens-fd176": {
+    "amount": 88000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fd176.html"
+  },
+  "canon-lens-fd177": {
+    "amount": 176000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fd177.html"
+  },
+  "canon-lens-fd178": {
+    "amount": 45000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fd178.html"
+  },
+  "canon-lens-fd179": {
+    "amount": 47100,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fd179.html"
+  },
+  "canon-lens-fd180": {
+    "amount": 46000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fd180.html"
+  },
+  "canon-lens-fd181": {
+    "amount": 195000,
+    "basis": "佳能日本首发价 (w/case)",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fd181.html"
+  },
+  "canon-lens-fd182": {
+    "amount": 440000,
+    "basis": "佳能日本首发价 (w/case and tripod holder)",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fd182.html"
+  },
+  "canon-lens-fd183": {
+    "amount": 85000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fd183.html"
+  },
+  "canon-lens-fd184": {
+    "amount": 365000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fd184.html"
+  },
+  "canon-lens-fd185": {
+    "amount": 415000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fd185.html"
+  },
+  "canon-lens-fd186": {
+    "amount": 495000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fd186.html"
+  },
+  "canon-lens-fd187": {
+    "amount": 124000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fd187.html"
+  },
+  "canon-lens-fd188": {
+    "amount": 105000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fd188.html"
+  },
+  "canon-lens-fd189": {
+    "amount": 100000,
+    "basis": "佳能日本首发价 (w/case and rubber hood)",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fd189.html"
+  },
+  "canon-lens-fd190": {
+    "amount": 100000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fd190.html"
+  },
+  "canon-lens-fd191": {
+    "amount": 160000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fd191.html"
+  },
+  "canon-lens-fd192": {
+    "amount": 34900,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fd192.html"
+  },
+  "canon-lens-fd193": {
+    "amount": 37000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fd193.html"
+  },
+  "canon-lens-fl100": {
+    "amount": 21800,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fl100.html"
+  },
+  "canon-lens-fl101": {
+    "amount": 21800,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fl101.html"
+  },
+  "canon-lens-fl102": {
+    "amount": 14800,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fl102.html"
+  },
+  "canon-lens-fl103": {
+    "amount": 12800,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fl103.html"
+  },
+  "canon-lens-fl104": {
+    "amount": 28900,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fl104.html"
+  },
+  "canon-lens-fl105": {
+    "amount": 36300,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fl105.html"
+  },
+  "canon-lens-fl106": {
+    "amount": 33800,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fl106.html"
+  },
+  "canon-lens-fl107": {
+    "amount": 33800,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fl107.html"
+  },
+  "canon-lens-fl108": {
+    "amount": 24500,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fl108.html"
+  },
+  "canon-lens-fl109": {
+    "amount": 16500,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fl109.html"
+  },
+  "canon-lens-fl110": {
+    "amount": 15500,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fl110.html"
+  },
+  "canon-lens-fl111": {
+    "amount": 24500,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fl111.html"
+  },
+  "canon-lens-fl112": {
+    "amount": 16900,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fl112.html"
+  },
+  "canon-lens-fl113": {
+    "amount": 29500,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fl113.html"
+  },
+  "canon-lens-fl114": {
+    "amount": 29500,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fl114.html"
+  },
+  "canon-lens-fl115": {
+    "amount": 19900,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fl115.html"
+  },
+  "canon-lens-fl116": {
+    "amount": 390000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fl116.html"
+  },
+  "canon-lens-fl117": {
+    "amount": 100000,
+    "basis": "佳能日本首发价 (w/case)",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fl117.html"
+  },
+  "canon-lens-fl118": {
+    "amount": 65000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fl118.html"
+  },
+  "canon-lens-fl119": {
+    "amount": 192000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fl119.html"
+  },
+  "canon-lens-fl120": {
+    "amount": 100000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fl120.html"
+  },
+  "canon-lens-fl121": {
+    "amount": 110000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fl121.html"
+  },
+  "canon-lens-fl122": {
+    "amount": 160000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fl122.html"
+  },
+  "canon-lens-fl123": {
+    "amount": 49000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fl123.html"
+  },
+  "canon-lens-fl124": {
+    "amount": 99500,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fl124.html"
+  },
+  "canon-lens-fl125": {
+    "amount": 29900,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fl125.html"
+  },
+  "canon-lens-fl93": {
+    "amount": 45000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fl93.html"
+  },
+  "canon-lens-fl94": {
+    "amount": 45000,
+    "basis": "佳能日本首发价 (w/case)",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fl94.html"
+  },
+  "canon-lens-fl95": {
+    "amount": 23900,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fl95.html"
+  },
+  "canon-lens-fl96": {
+    "amount": 20700,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fl96.html"
+  },
+  "canon-lens-fl97": {
+    "amount": 13900,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fl97.html"
+  },
+  "canon-lens-fl98": {
+    "amount": 16500,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fl98.html"
+  },
+  "canon-lens-fl99": {
+    "amount": 21800,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/fl99.html"
+  },
+  "canon-lens-nfd194": {
+    "amount": 90000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/nfd194.html"
+  },
+  "canon-lens-nfd195": {
+    "amount": 297800,
+    "basis": "佳能日本首发价 (w/case)",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/nfd195.html"
+  },
+  "canon-lens-nfd196": {
+    "amount": 80000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/nfd196.html"
+  },
+  "canon-lens-nfd197": {
+    "amount": 67500,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/nfd197.html"
+  },
+  "canon-lens-nfd198": {
+    "amount": 59000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/nfd198.html"
+  },
+  "canon-lens-nfd199": {
+    "amount": 180000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/nfd199.html"
+  },
+  "canon-lens-nfd200": {
+    "amount": 71000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/nfd200.html"
+  },
+  "canon-lens-nfd201": {
+    "amount": 40000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/nfd201.html"
+  },
+  "canon-lens-nfd202": {
+    "amount": 64500,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/nfd202.html"
+  },
+  "canon-lens-nfd203": {
+    "amount": 35000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/nfd203.html"
+  },
+  "canon-lens-nfd204": {
+    "amount": 39500,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/nfd204.html"
+  },
+  "canon-lens-nfd205": {
+    "amount": 24000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/nfd205.html"
+  },
+  "canon-lens-nfd207": {
+    "amount": 52000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/nfd207.html"
+  },
+  "canon-lens-nfd208": {
+    "amount": 90000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/nfd208.html"
+  },
+  "canon-lens-nfd209": {
+    "amount": 32000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/nfd209.html"
+  },
+  "canon-lens-nfd210": {
+    "amount": 22000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/nfd210.html"
+  },
+  "canon-lens-nfd211": {
+    "amount": 17000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/nfd211.html"
+  },
+  "canon-lens-nfd212": {
+    "amount": 44500,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/nfd212.html"
+  },
+  "canon-lens-nfd213": {
+    "amount": 113000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/nfd213.html"
+  },
+  "canon-lens-nfd214": {
+    "amount": 43000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/nfd214.html"
+  },
+  "canon-lens-nfd215": {
+    "amount": 115000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/nfd215.html"
+  },
+  "canon-lens-nfd216": {
+    "amount": 63500,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/nfd216.html"
+  },
+  "canon-lens-nfd217": {
+    "amount": 34500,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/nfd217.html"
+  },
+  "canon-lens-nfd218": {
+    "amount": 75000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/nfd218.html"
+  },
+  "canon-lens-nfd219": {
+    "amount": 76800,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/nfd219.html"
+  },
+  "canon-lens-nfd220": {
+    "amount": 35000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/nfd220.html"
+  },
+  "canon-lens-nfd221": {
+    "amount": 28500,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/nfd221.html"
+  },
+  "canon-lens-nfd222": {
+    "amount": 513000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/nfd222.html"
+  },
+  "canon-lens-nfd224": {
+    "amount": 39000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/nfd224.html"
+  },
+  "canon-lens-nfd225": {
+    "amount": 106500,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/nfd225.html"
+  },
+  "canon-lens-nfd226": {
+    "amount": 470000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/nfd226.html"
+  },
+  "canon-lens-nfd227": {
+    "amount": 89000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/nfd227.html"
+  },
+  "canon-lens-nfd228": {
+    "amount": 186500,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/nfd228.html"
+  },
+  "canon-lens-nfd229": {
+    "amount": 47000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/nfd229.html"
+  },
+  "canon-lens-nfd230": {
+    "amount": 740000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/nfd230.html"
+  },
+  "canon-lens-nfd231": {
+    "amount": 205000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/nfd231.html"
+  },
+  "canon-lens-nfd232": {
+    "amount": 460000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/nfd232.html"
+  },
+  "canon-lens-nfd233": {
+    "amount": 82000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/nfd233.html"
+  },
+  "canon-lens-nfd234": {
+    "amount": 360000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/nfd234.html"
+  },
+  "canon-lens-nfd235": {
+    "amount": 510000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/nfd235.html"
+  },
+  "canon-lens-nfd236": {
+    "amount": 190000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/nfd236.html"
+  },
+  "canon-lens-nfd237": {
+    "amount": 122000,
+    "basis": "佳能日本首发价 (w/case and hood)",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/nfd237.html"
+  },
+  "canon-lens-nfd238": {
+    "amount": 103500,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/nfd238.html"
+  },
+  "canon-lens-nfd239": {
+    "amount": 35600,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/nfd239.html"
+  },
+  "canon-lens-nfd240": {
+    "amount": 87900,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/nfd240.html"
+  },
+  "canon-lens-nfd241": {
+    "amount": 108000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/nfd241.html"
+  },
+  "canon-lens-nfd242": {
+    "amount": 31900,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/nfd242.html"
+  },
+  "canon-lens-nfd243": {
+    "amount": 45000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/nfd243.html"
+  },
+  "canon-lens-nfd244": {
+    "amount": 89500,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/nfd244.html"
+  },
+  "canon-lens-nfd245": {
+    "amount": 59000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/nfd245.html"
+  },
+  "canon-lens-nfd246": {
+    "amount": 43800,
+    "basis": "佳能日本首发价 (w/case)",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/nfd246.html"
+  },
+  "canon-lens-nfd247": {
+    "amount": 98500,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/nfd247.html"
+  },
+  "canon-lens-nfd248": {
+    "amount": 295000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/nfd248.html"
+  },
+  "canon-lens-nfd249": {
+    "amount": 45000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/nfd249.html"
+  },
+  "canon-lens-nfd250": {
+    "amount": 59000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/nfd250.html"
+  },
+  "canon-lens-nfd251": {
+    "amount": 44700,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/nfd251.html"
+  },
+  "canon-lens-nfd252": {
+    "amount": 100000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/nfd252.html"
+  },
+  "canon-lens-nfd253": {
+    "amount": 88000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/nfd253.html"
+  },
+  "canon-lens-nfd254": {
+    "amount": 170000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/nfd254.html"
+  },
+  "canon-lens-nfd255": {
+    "amount": 43000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/nfd255.html"
+  },
+  "canon-lens-nfd256": {
+    "amount": 59000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/nfd256.html"
+  },
+  "canon-lens-nfd257": {
+    "amount": 95000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/nfd257.html"
+  },
+  "canon-lens-nfd258": {
+    "amount": 880000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/nfd258.html"
+  },
+  "canon-lens-r72": {
+    "amount": 29900,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/r72.html"
+  },
+  "canon-lens-r73": {
+    "amount": 18500,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/r73.html"
+  },
+  "canon-lens-r74": {
+    "amount": 18500,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/r74.html"
+  },
+  "canon-lens-r75": {
+    "amount": 18500,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/r75.html"
+  },
+  "canon-lens-r76": {
+    "amount": 39000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/r76.html"
+  },
+  "canon-lens-r77": {
+    "amount": 35000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/r77.html"
+  },
+  "canon-lens-r78": {
+    "amount": 28000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/r78.html"
+  },
+  "canon-lens-r79": {
+    "amount": 35000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/r79.html"
+  },
+  "canon-lens-r80": {
+    "amount": 17000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/r80.html"
+  },
+  "canon-lens-r81": {
+    "amount": 17000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/r81.html"
+  },
+  "canon-lens-r82": {
+    "amount": 33000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/r82.html"
+  },
+  "canon-lens-r83": {
+    "amount": 23000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/r83.html"
+  },
+  "canon-lens-r84": {
+    "amount": 23000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/r84.html"
+  },
+  "canon-lens-r85": {
+    "amount": 38000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/r85.html"
+  },
+  "canon-lens-r86": {
+    "amount": 73500,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/r86.html"
+  },
+  "canon-lens-r87": {
+    "amount": 10900,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/r87.html"
+  },
+  "canon-lens-r88": {
+    "amount": 124900,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/r88.html"
+  },
+  "canon-lens-r89": {
+    "amount": 134900,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/r89.html"
+  },
+  "canon-lens-r90": {
+    "amount": 130000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/r90.html"
+  },
+  "canon-lens-r91": {
+    "amount": 400000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/r91.html"
+  },
+  "canon-lens-r92": {
+    "amount": 49000,
+    "basis": "佳能日本首发价 (w/case and hood)",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/r92.html"
+  },
+  "canon-lens-rf-canon-rf14mm-f-1-4-l-vcm": {
+    "amount": 2599,
+    "basis": "佳能美国官网挂牌价",
+    "currency": "USD",
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.usa.canon.com/shop/p/rf14mm-f1-4-l-vcm"
+  },
+  "canon-lens-rf-canon-rf20-50mm-f-4-0-l-is-usm-pz": {
+    "amount": 1299,
+    "currency": "USD",
+    "basis": "佳能美国官网挂牌价",
+    "sourceUrl": "https://www.usa.canon.com/shop/p/rf20-50mm-f4-l-is-usm-pz-lens",
+    "observedOn": "2026-12-01"
+  },
+  "canon-lens-rf-canon-rf45mm-f-1-2-stm": {
+    "amount": 314,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 374,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/canon-rf-45mm-f-1-2-stm"
+  },
+  "canon-lens-rf-canon-rf7-14mm-f-2-8-3-5-l-is-stm-fisheye": {
+    "amount": 11399,
+    "currency": "CNY",
+    "basis": "佳能中国商城会员价",
+    "sourceUrl": "https://shop.canon.com.cn/prodetails?product_id=3852",
+    "observedOn": "2026-12-01"
+  },
+  "canon-lens-rf-canon-rf85mm-f-1-4-l-vcm": {
+    "amount": 11949,
+    "currency": "CNY",
+    "basis": "佳能中国商城会员价",
+    "sourceUrl": "https://shop.canon.com.cn/prodetails?product_id=3872",
+    "observedOn": "2026-12-01"
+  },
+  "canon-lens-rf471": {
+    "amount": 155000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/rf471.html"
+  },
+  "canon-lens-rf472": {
+    "amount": 325000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/rf472.html"
+  },
+  "canon-lens-rf473": {
+    "amount": 75000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/rf473.html"
+  },
+  "canon-lens-rf476": {
+    "amount": 420000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/rf476.html"
+  },
+  "canon-lens-rf482": {
+    "amount": 1979,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 2399,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/canon-rf-85mm-f-1-2-l-usm"
+  },
+  "canon-lens-rf483": {
+    "amount": 709,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 769,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/canon-rf-24-240mm-f-4-6-3-is-usm"
+  },
+  "canon-lens-rf484": {
+    "amount": 1609,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 1799,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/canon-rf-15-35mm-f2-8-l-is-usm"
+  },
+  "canon-lens-rf485": {
+    "amount": 1949,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 2259,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/canon-rf-24-70mm-f-2-8-l-is-usm"
+  },
+  "canon-lens-rf486": {
+    "amount": 18999,
+    "currency": "CNY",
+    "basis": "佳能中国商城建议零售价",
+    "sourceUrl": "https://shop.canon.com.cn/prodetails?product_id=2040",
+    "observedOn": "2026-12-01"
+  },
+  "canon-lens-rf488": {
+    "amount": 1819,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 2489,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/canon-rf-85mm-f-1-2-l-usm-ds"
+  },
+  "canon-lens-rf490": {
+    "amount": 254,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 289,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/canon-rf-24-105mm-f-4-7-1-is-stm"
+  },
+  "canon-lens-rf492": {
+    "amount": 449,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 569,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/canon-rf-600mm-f-11-is-stm"
+  },
+  "canon-lens-rf493": {
+    "amount": 509,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 619,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/canon-rf-800mm-f-11-is-stm"
+  },
+  "canon-lens-rf496": {
+    "amount": 4599,
+    "currency": "CNY",
+    "basis": "佳能中国商城会员价",
+    "sourceUrl": "https://shop.canon.com.cn/prodetails?product_id=2520",
+    "observedOn": "2026-12-01"
+  },
+  "canon-lens-rf497": {
+    "amount": 1349,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 2459,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/canon-rf-100-500mm-f-4-5-7-1l-is-usm"
+  },
+  "canon-lens-rf498": {
+    "amount": 1649,
+    "currency": "CNY",
+    "basis": "佳能中国商城建议零售价",
+    "sourceUrl": "https://shop.canon.com.cn/prodetails?product_id=2581",
+    "observedOn": "2026-12-01"
+  },
+  "canon-lens-rf501": {
+    "amount": 1259,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 1379,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/canon-rf-70-200mm-f-4-l-is-usm"
+  },
+  "canon-lens-rf506": {
+    "amount": 89999,
+    "currency": "CNY",
+    "basis": "佳能中国商城建议零售价",
+    "sourceUrl": "https://shop.canon.com.cn/prodetails?product_id=2806",
+    "observedOn": "2026-12-01"
+  },
+  "canon-lens-rf507": {
+    "amount": 99999,
+    "currency": "CNY",
+    "basis": "佳能中国商城建议零售价",
+    "sourceUrl": "https://shop.canon.com.cn/prodetails?product_id=2805",
+    "observedOn": "2026-12-01"
+  },
+  "canon-lens-rf508": {
+    "amount": 10499,
+    "currency": "CNY",
+    "basis": "佳能中国商城建议零售价",
+    "sourceUrl": "https://shop.canon.com.cn/prodetails?product_id=2807",
+    "observedOn": "2026-12-01"
+  },
+  "canon-lens-rf509": {
+    "amount": 1089,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 1179,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/canon-rf-14-35mm-f-4-l-is-usm"
+  },
+  "canon-lens-rf510": {
+    "amount": 114,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 249,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/canon-rf-16mm-f-2-8-stm"
+  },
+  "canon-lens-rf511": {
+    "amount": 5499,
+    "currency": "CNY",
+    "basis": "佳能中国商城会员价",
+    "sourceUrl": "https://shop.canon.com.cn/prodetails?product_id=2886",
+    "observedOn": "2026-12-01"
+  },
+  "canon-lens-rf514": {
+    "amount": 48,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 58,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/canon-rf-s-18-45mm-f2f45-63-is-stm"
+  },
+  "canon-lens-rf515": {
+    "amount": 3499,
+    "currency": "CNY",
+    "basis": "佳能中国商城会员价",
+    "sourceUrl": "https://shop.canon.com.cn/prodetails?product_id=3012",
+    "observedOn": "2026-12-01"
+  },
+  "canon-lens-rf518": {
+    "amount": 4099,
+    "currency": "CNY",
+    "basis": "佳能中国商城会员价",
+    "sourceUrl": "https://shop.canon.com.cn/prodetails?product_id=3039",
+    "observedOn": "2026-12-01"
+  },
+  "canon-lens-rf519": {
+    "amount": 469,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 504,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/canon-rf-24mm-f2f18-macro-is-stm"
+  },
+  "canon-lens-rf521": {
+    "amount": 15999,
+    "currency": "CNY",
+    "basis": "佳能中国商城会员价",
+    "sourceUrl": "https://shop.canon.com.cn/prodetails?product_id=3121",
+    "observedOn": "2026-12-01"
+  },
+  "canon-lens-rf522": {
+    "amount": 234,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/canon-rf-s-55-210mm-f2f5-71-is-stm"
+  },
+  "canon-lens-rf523": {
+    "amount": 2299,
+    "currency": "CNY",
+    "basis": "佳能中国商城会员价",
+    "sourceUrl": "https://shop.canon.com.cn/prodetails?product_id=3158",
+    "observedOn": "2026-12-01"
+  },
+  "canon-lens-rf526": {
+    "amount": 234,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 274,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/canon-rf-28mm-f2f28-stm"
+  },
+  "canon-lens-rf528": {
+    "amount": 1959,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 2059,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/canon-rf-10-20mm-f-4-l-is-stm"
+  },
+  "canon-lens-rf529": {
+    "amount": 214,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 269,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/canon-rf-s-10-18mm-f-45-63-is-stm"
+  },
+  "canon-lens-rf530": {
+    "amount": 1789,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 1979,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/canon-rf-200-800mm-f-63-9-is-usm"
+  },
+  "canon-lens-rf540": {
+    "amount": 1289,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 1399,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/canon-rf-35mm-f-14l-vcm"
+  },
+  "canon-lens-rf544": {
+    "amount": 2839,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 2919,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/canon-rf-70-200mm-f-2-8-l-is-usm-z"
+  },
+  "canon-lens-rf548": {
+    "amount": 1559,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 1619,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/canon-rf-20mm-f-14-l-vcm"
+  },
+  "canon-lens-rf549": {
+    "amount": 1499,
+    "currency": "CNY",
+    "basis": "佳能中国商城会员价",
+    "sourceUrl": "https://shop.canon.com.cn/prodetails?product_id=3542",
+    "observedOn": "2026-12-01"
+  },
+  "canon-lens-s13": {
+    "amount": 27000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/s13.html"
+  },
+  "canon-lens-s14": {
+    "amount": 21000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/s14.html"
+  },
+  "canon-lens-s15": {
+    "amount": 20720,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/s15.html"
+  },
+  "canon-lens-s17": {
+    "amount": 36500,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/s17.html"
+  },
+  "canon-lens-s18": {
+    "amount": 26000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/s18.html"
+  },
+  "canon-lens-s19": {
+    "amount": 29500,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/s19.html"
+  },
+  "canon-lens-s20": {
+    "amount": 25000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/s20.html"
+  },
+  "canon-lens-s22": {
+    "amount": 13000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/s22.html"
+  },
+  "canon-lens-s24": {
+    "amount": 29500,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/s24.html"
+  },
+  "canon-lens-s25": {
+    "amount": 34520,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/s25.html"
+  },
+  "canon-lens-s26": {
+    "amount": 35000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/s26.html"
+  },
+  "canon-lens-s27": {
+    "amount": 22000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/s27.html"
+  },
+  "canon-lens-s28": {
+    "amount": 17720,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/s28.html"
+  },
+  "canon-lens-s29": {
+    "amount": 18200,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/s29.html"
+  },
+  "canon-lens-s30": {
+    "amount": 27000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/s30.html"
+  },
+  "canon-lens-s31": {
+    "amount": 23320,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/s31.html"
+  },
+  "canon-lens-s33": {
+    "amount": 160000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/s33.html"
+  },
+  "canon-lens-s34": {
+    "amount": 40100,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/s34.html"
+  },
+  "canon-lens-s35": {
+    "amount": 32500,
+    "basis": "佳能日本首发价 (w/case)",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/s35.html"
+  },
+  "canon-lens-s36": {
+    "amount": 33000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/s36.html"
+  },
+  "canon-lens-s37": {
+    "amount": 25300,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/s37.html"
+  },
+  "canon-lens-s38": {
+    "amount": 35000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/s38.html"
+  },
+  "canon-lens-s39": {
+    "amount": 32000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/s39.html"
+  },
+  "canon-lens-s40": {
+    "amount": 19000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/s40.html"
+  },
+  "canon-lens-s41": {
+    "amount": 19000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/s41.html"
+  },
+  "canon-lens-s42": {
+    "amount": 19500,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/s42.html"
+  },
+  "canon-lens-s43": {
+    "amount": 57000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/s43.html"
+  },
+  "canon-lens-s44": {
+    "amount": 60000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/s44.html"
+  },
+  "canon-lens-s45": {
+    "amount": 25000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/s45.html"
+  },
+  "canon-lens-s46": {
+    "amount": 18500,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/s46.html"
+  },
+  "canon-lens-s47": {
+    "amount": 27000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/s47.html"
+  },
+  "canon-lens-s48": {
+    "amount": 20000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/s48.html"
+  },
+  "canon-lens-s49": {
+    "amount": 12000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/s49.html"
+  },
+  "canon-lens-s50": {
+    "amount": 16000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/s50.html"
+  },
+  "canon-lens-s51": {
+    "amount": 16000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/s51.html"
+  },
+  "canon-lens-s52": {
+    "amount": 10000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/s52.html"
+  },
+  "canon-lens-s53": {
+    "amount": 52000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/s53.html"
+  },
+  "canon-lens-s54": {
+    "amount": 31000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/s54.html"
+  },
+  "canon-lens-s55": {
+    "amount": 29500,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/s55.html"
+  },
+  "canon-lens-s56": {
+    "amount": 33000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/s56.html"
+  },
+  "canon-lens-s57": {
+    "amount": 22000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/s57.html"
+  },
+  "canon-lens-s58": {
+    "amount": 17000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/s58.html"
+  },
+  "canon-lens-s59": {
+    "amount": 53000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/s59.html"
+  },
+  "canon-lens-s60": {
+    "amount": 27000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/s60.html"
+  },
+  "canon-lens-s61": {
+    "amount": 23000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/s61.html"
+  },
+  "canon-lens-s62": {
+    "amount": 75000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/s62.html"
+  },
+  "canon-lens-s63": {
+    "amount": 73000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/s63.html"
+  },
+  "canon-lens-s65": {
+    "amount": 139000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/s65.html"
+  },
+  "canon-lens-s66": {
+    "amount": 130000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/s66.html"
+  },
+  "canon-lens-s67": {
+    "amount": 150000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/s67.html"
+  },
+  "canon-lens-s68": {
+    "amount": 146000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/s68.html"
+  },
+  "canon-lens-s69": {
+    "amount": 156000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/s69.html"
+  },
+  "canon-lens-s70": {
+    "amount": 155000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/s70.html"
+  },
+  "canon-lens-s71": {
+    "amount": 151000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/s71.html"
+  },
+  "canon-lens-sp1": {
+    "amount": 7500,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/sp1.html"
+  },
+  "canon-lens-sp10": {
+    "amount": 30000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/sp10.html"
+  },
+  "canon-lens-sp11": {
+    "amount": 43000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/sp11.html"
+  },
+  "canon-lens-sp12": {
+    "amount": 68000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/sp12.html"
+  },
+  "canon-lens-sp2": {
+    "amount": 8000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/sp2.html"
+  },
+  "canon-lens-sp3": {
+    "amount": 8000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/sp3.html"
+  },
+  "canon-lens-sp5": {
+    "amount": 11000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/sp5.html"
+  },
+  "canon-lens-sp6": {
+    "amount": 18900,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/sp6.html"
+  },
+  "canon-lens-sp7": {
+    "amount": 18900,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/sp7.html"
+  },
+  "canon-lens-sp8": {
+    "amount": 21000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/sp8.html"
+  },
+  "canon-lens-sp9": {
+    "amount": 26000,
+    "basis": "佳能日本首发价",
+    "currency": "JPY",
+    "sourceUrl": "https://global.canon/en/c-museum/product/sp9.html"
+  },
+  "canon-m": {
+    "amount": 189,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 264,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/canon-eos-m"
+  },
+  "canon-m2": {
+    "amount": 224,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 274,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/canon-eos-m2"
+  },
+  "canon-m3": {
+    "amount": 279,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 324,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/canon-eos-m3"
+  },
+  "canon-m5": {
+    "amount": 259,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 404,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/canon-eos-m5"
+  },
+  "canon-m50": {
+    "amount": 149,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 339,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/canon-eos-m50"
+  },
+  "canon-m6": {
+    "amount": 334,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 399,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/canon-eos-m6"
+  },
+  "canon-powershot-v1": {
+    "amount": 649,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 704,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/canon-powershot-v1"
+  },
+  "canon-r": {
+    "amount": 669,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 789,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/canon-eos-r"
+  },
+  "canon-r1": {
+    "amount": 5159,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 5499,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/canon-eos-r1"
+  },
+  "canon-r10": {
+    "amount": 779,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 939,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/canon-eos-r10"
+  },
+  "canon-r100": {
+    "amount": 304,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 344,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/canon-eos-r100"
+  },
+  "canon-r3": {
+    "amount": 2949,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 3749,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/canon-eos-r3"
+  },
+  "canon-r5": {
+    "amount": 1819,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 2309,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/canon-eos-r5"
+  },
+  "canon-r5-mark-ii": {
+    "amount": 3259,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 3559,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/canon-eos-r5-mark-ii"
+  },
+  "canon-r50": {
+    "amount": 619,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 664,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/canon-eos-r50"
+  },
+  "canon-r6": {
+    "amount": 734,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 1439,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/canon-eos-r6"
+  },
+  "canon-r6-mark-ii": {
+    "amount": 1559,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 1879,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/canon-eos-r6-mark-ii"
+  },
+  "canon-r6-mark-iii": {
+    "amount": 18549,
+    "currency": "CNY",
+    "basis": "佳能中国商城机身建议零售价",
+    "sourceUrl": "https://shop.canon.com.cn/prodetails?product_id=3755",
+    "observedOn": "2026-12-01"
+  },
+  "canon-r6-v": {
+    "amount": 13999,
+    "currency": "CNY",
+    "basis": "佳能中国商城机身建议零售价",
+    "sourceUrl": "https://shop.canon.com.cn/prodetails?product_id=3922",
+    "observedOn": "2026-12-01"
+  },
+  "canon-r7": {
+    "amount": 1089,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 1389,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/canon-eos-r7"
+  },
+  "canon-r8": {
+    "amount": 1089,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 1179,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/canon-eos-r8"
+  },
+  "canon-r8-mark-ii": {
+    "amount": 1789,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 1869,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/canon-eos-r8-mark-ii"
+  },
+  "canon-rp": {
+    "amount": 419,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 584,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/canon-eos-rp"
+  },
+  "fujifilm-x-h1": {
+    "amount": 644,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 679,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/fujifilm-x-h1"
+  },
+  "fujifilm-x-h2": {
+    "amount": 1379,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 1789,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/fujifilm-x-h2"
+  },
+  "fujifilm-x-h2s": {
+    "amount": 1719,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 2099,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/fujifilm-x-h2s"
+  },
+  "fujifilm-x-pro1": {
+    "amount": 494,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 589,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/fujifilm-x-pro-1"
+  },
+  "fujifilm-x-pro2": {
+    "amount": 1109,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 1149,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/fujifilm-x-pro-2"
+  },
+  "fujifilm-x-pro3": {
+    "amount": 1099,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 1589,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/fujifilm-x-pro-3"
+  },
+  "fujifilm-x-t1": {
+    "amount": 394,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 509,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/fujifilm-x-t1"
+  },
+  "fujifilm-x-t10": {
+    "amount": 359,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 474,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/fujifilm-x-t10"
+  },
+  "fujifilm-x-t2": {
+    "amount": 444,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 629,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/fujifilm-x-t2"
+  },
+  "fujifilm-x-t20": {
+    "amount": 499,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 629,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/fujifilm-x-t20"
+  },
+  "fujifilm-x-t3": {
+    "amount": 584,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 849,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/fujifilm-x-t3"
+  },
+  "fujifilm-x-t30": {
+    "amount": 664,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 814,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/fujifilm-x-t30"
+  },
+  "fujifilm-x-t4": {
+    "amount": 1029,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 1169,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/fujifilm-x-t4"
+  },
+  "fujifilm-x-t5": {
+    "amount": 1329,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 1529,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/fujifilm-x-t5"
+  },
+  "fujifilm-x100": {
+    "amount": 504,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 774,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/fujifilm-x100"
+  },
+  "fujifilm-x100f": {
+    "amount": 874,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 1409,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/fujifilm-x100f"
+  },
+  "fujifilm-x100s": {
+    "amount": 439,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 779,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/fujifilm-x100s"
+  },
+  "fujifilm-x100t": {
+    "amount": 729,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 904,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/fujifilm-x100t-black"
+  },
+  "fujifilm-x100v": {
+    "amount": 1229,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 1609,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/fujifilm-x100-v"
+  },
+  "fujifilm-x100vi": {
+    "amount": 1949,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 2199,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/fujifilm-x100-vi"
+  },
+  "hasselblad-x1d": {
+    "amount": 1759,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/hasselblad-x1d-50c"
+  },
+  "hasselblad-x1d-ii": {
+    "amount": 2139,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 2559,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/hasselblad-x1d-ii-50c"
+  },
+  "hasselblad-x2d": {
+    "amount": 54900,
+    "currency": "CNY",
+    "basis": "哈苏中国大陆首发含税零售价",
+    "sourceUrl": "https://www.hasselblad.com/zh-cn/press/press-releases/2022/hasselblad-launches-new-flagship-camera-and-three-all-new-lenses/"
+  },
+  "leica-m-typ-240": {
+    "amount": 3189,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 3799,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/leica-m-typ-240"
+  },
+  "leica-m10": {
+    "amount": 2249,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 4789,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/leica-m10"
+  },
+  "leica-q": {
+    "amount": 2229,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 2729,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/leica-q-typ-116"
+  },
+  "leica-q2": {
+    "amount": 3019,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 3809,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/leica-q2"
+  },
+  "leica-q3": {
+    "amount": 4399,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 5949,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/leica-q3"
+  },
+  "leica-sl": {
+    "amount": 1429,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 1679,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/leica-sl-typ-601"
+  },
+  "leica-sl2": {
+    "amount": 2019,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 2379,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/leica-sl2"
+  },
+  "nikon-d3": {
+    "amount": 184,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 409,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-d3"
+  },
+  "nikon-d300": {
+    "amount": 76,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 131,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-d300"
+  },
+  "nikon-d300s": {
+    "amount": 116,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 179,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-d300s"
+  },
+  "nikon-d3100": {
+    "amount": 38,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 113,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-d3100"
+  },
+  "nikon-d3200": {
+    "amount": 126,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 174,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-d3200"
+  },
+  "nikon-d3300": {
+    "amount": 54,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 199,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-d3300"
+  },
+  "nikon-d3400": {
+    "amount": 159,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 219,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-d3400"
+  },
+  "nikon-d3500": {
+    "amount": 99,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 249,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-d3500"
+  },
+  "nikon-d3s": {
+    "amount": 389,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 614,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-d3s"
+  },
+  "nikon-d3x": {
+    "amount": 539,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 829,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-d3x"
+  },
+  "nikon-d4": {
+    "amount": 264,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 794,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-d4"
+  },
+  "nikon-d40": {
+    "amount": 49,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 61,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-d40"
+  },
+  "nikon-d40x": {
+    "amount": 49,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 74,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-d40x"
+  },
+  "nikon-d4s": {
+    "amount": 784,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 1219,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-d4s"
+  },
+  "nikon-d5": {
+    "amount": 1199,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 1929,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-d5-dual-xqd"
+  },
+  "nikon-d500": {
+    "amount": 549,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 914,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-d500"
+  },
+  "nikon-d5000": {
+    "amount": 29,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 96,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-d5000"
+  },
+  "nikon-d5100": {
+    "amount": 799.95,
+    "currency": "USD",
+    "basis": "尼康美国发布时预计机身售价",
+    "sourceUrl": "https://cdn-4.nikon-cdn.com/en_INC/o/PressRelease/HQ4xoIF_x70Ki7UaqG9LVrYn3mg/Nikon-D5100-April-Press-Release-FINAL.pdf?download=true#page=3"
+  },
+  "nikon-d5200": {
+    "amount": 61,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 234,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-d5200"
+  },
+  "nikon-d5300": {
+    "amount": 128,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 314,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-d5300"
+  },
+  "nikon-d5500": {
+    "amount": 224,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 334,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-d5500"
+  },
+  "nikon-d5600": {
+    "amount": 239,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 334,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-d5600"
+  },
+  "nikon-d6": {
+    "amount": 3189,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 3969,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-d6"
+  },
+  "nikon-d60": {
+    "amount": 43,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 65,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-d60"
+  },
+  "nikon-d600": {
+    "amount": 234,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 309,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-d600"
+  },
+  "nikon-d610": {
+    "amount": 289,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 474,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-d610"
+  },
+  "nikon-d70": {
+    "amount": 45,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 60,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-d70"
+  },
+  "nikon-d700": {
+    "amount": 134,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 424,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-d700"
+  },
+  "nikon-d7000": {
+    "amount": 133,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 209,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-d7000"
+  },
+  "nikon-d70s": {
+    "amount": 899.95,
+    "currency": "USD",
+    "basis": "尼康美国发布时预计机身售价",
+    "sourceUrl": "https://www.nikonusa.com/press-room/nikon-introduces-d70s-digital-"
+  },
+  "nikon-d7100": {
+    "amount": 189,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 334,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-d7100"
+  },
+  "nikon-d7200": {
+    "amount": 294,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 514,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-d7200"
+  },
+  "nikon-d750": {
+    "amount": 234,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 659,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-d750"
+  },
+  "nikon-d7500": {
+    "amount": 514,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 689,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-d7500"
+  },
+  "nikon-d780": {
+    "amount": 909,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 1399,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-d780"
+  },
+  "nikon-d80": {
+    "amount": 28,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 119,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-d80"
+  },
+  "nikon-d800": {
+    "amount": 324,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 539,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-d800"
+  },
+  "nikon-d810": {
+    "amount": 284,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 844,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-d810"
+  },
+  "nikon-d850": {
+    "amount": 889,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 1629,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-d850"
+  },
+  "nikon-d90": {
+    "amount": 34,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 119,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-d90"
+  },
+  "nikon-lens-f-nikkor-10-20-mm-f-4-5-5-6g-af-p-vr-dx": {
+    "amount": 140,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 199,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-p-dx-nikkor-10-20mm-f-4-5-5-6g-vr"
+  },
+  "nikon-lens-f-nikkor-105-mm-f-1-4e-af-s-ed": {
+    "amount": 924,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 1179,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-s-nikkor-105mm-f-1-4e-ed"
+  },
+  "nikon-lens-f-nikkor-105-mm-f-1-8": {
+    "amount": 539,
+    "currency": "EUR",
+    "basis": "Kamerastore 二手挂牌价（AI-S 版本）",
+    "sourceUrl": "https://kamerastore.com/products/nikon-105mm-f1-8-nikkor-ai-s-nikon-f-t161954",
+    "observedOn": "2026-12-01"
+  },
+  "nikon-lens-f-nikkor-105-mm-f-2-8d-af-micro": {
+    "amount": 174,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 229,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-nikkor-105mm-f-2-8d-micro"
+  },
+  "nikon-lens-f-nikkor-105-mm-f-2-8g-af-s-ed-if-vr-micro": {
+    "amount": 254,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 429,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-s-micro-nikkor-105mm-f-2-8g-if-ed-vr"
+  },
+  "nikon-lens-f-nikkor-105-mm-f-2d-af-dc": {
+    "amount": 339,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 369,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-dc-nikkor-105mm-f-2d"
+  },
+  "nikon-lens-f-nikkor-12-24-mm-f-4g-ed-if-af-s-dx": {
+    "amount": 75,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 107,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-s-dx-nikkor-12-24mm-f-4g-if-ed"
+  },
+  "nikon-lens-f-nikkor-135-mm-f-2": {
+    "amount": 338,
+    "currency": "EUR",
+    "basis": "Kamerastore 二手挂牌价（AI 版本）",
+    "sourceUrl": "https://kamerastore.com/products/nikon-135mm-f2-nikkor-ai-nikon-f-t162088",
+    "observedOn": "2026-12-01"
+  },
+  "nikon-lens-f-nikkor-135-mm-f-2-8": {
+    "amount": 179,
+    "currency": "EUR",
+    "basis": "Kamerastore 二手挂牌价（AI-S 版本）",
+    "sourceUrl": "https://kamerastore.com/products/nikon-135mm-f2-8-nikkor-ai-s-nikon-f-t161273",
+    "observedOn": "2026-12-01"
+  },
+  "nikon-lens-f-nikkor-135-mm-f-2-8-q": {
+    "amount": 131,
+    "currency": "EUR",
+    "basis": "Kamerastore 二手挂牌价（Pre-AI 版本）",
+    "sourceUrl": "https://kamerastore.com/products/nikon-135mm-f2-8-nikkor-pre-ai-nikon-f-t160998",
+    "observedOn": "2026-12-01"
+  },
+  "nikon-lens-f-nikkor-135-mm-f-2d-af-dc": {
+    "amount": 369,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 419,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-dc-nikkor-135mm-f-2d"
+  },
+  "nikon-lens-f-nikkor-14-24-mm-f-2-8g-af-s-ed": {
+    "amount": 224,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 524,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-s-nikkor-14-24mm-f-2-8g-if-ed"
+  },
+  "nikon-lens-f-nikkor-14-mm-f-2-8d-ed-af": {
+    "amount": 244,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 309,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-nikkor-14mm-f-2-8d-ed"
+  },
+  "nikon-lens-f-nikkor-15-mm-f-3-5": {
+    "amount": 809,
+    "currency": "EUR",
+    "basis": "Kamerastore 二手挂牌价（AI 版本）",
+    "sourceUrl": "https://kamerastore.com/products/nikon-15mm-f3-5-nikkor-ai-nikon-f-t162083",
+    "observedOn": "2026-12-01"
+  },
+  "nikon-lens-f-nikkor-16-35-mm-f-4g-af-s-ed-vr": {
+    "amount": 234,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 379,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-s-nikkor-16-35mm-f-4g-ed-vr"
+  },
+  "nikon-lens-f-nikkor-16-80-mm-f-2-8-4e-af-s-vr-dx": {
+    "amount": 404,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 624,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-s-dx-nikkor-16-80mm-f-2-8-4e-ed-vr"
+  },
+  "nikon-lens-f-nikkor-16-85-mm-f-3-5-5-6g-ed-af-s-vr-dx": {
+    "amount": 44,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 101,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-s-dx-nikkor-16-85mm-f-3-5-5-6g-if-ed-vr"
+  },
+  "nikon-lens-f-nikkor-16-mm-f-2-8d-af-fisheye": {
+    "amount": 279,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 404,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-fisheye-nikkor-16mm-f-2-8d"
+  },
+  "nikon-lens-f-nikkor-17-35-mm-f-2-8d-af-s-ed-if": {
+    "amount": 105,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 244,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-s-nikkor-17-35mm-f-2-8d-if-ed"
+  },
+  "nikon-lens-f-nikkor-17-55-mm-f-2-8g-ed-if-af-s-dx": {
+    "amount": 134,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 329,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-s-dx-nikkor-17-55mm-f-2-8g-if-ed"
+  },
+  "nikon-lens-f-nikkor-18-135-mm-f-3-5-5-6g-ed-if-af-s-dx": {
+    "amount": 30,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 60,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-s-dx-nikkor-18-135mm-f-3-5-5-6g-if-ed"
+  },
+  "nikon-lens-f-nikkor-18-200-mm-f-3-5-5-6g-ed-if-af-s-vr-dx": {
+    "amount": 23,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 104,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-s-dx-nikkor-18-200mm-f-3-5-5-6g-if-ed-vr"
+  },
+  "nikon-lens-f-nikkor-18-200-mm-f-3-5-5-6g-ed-if-af-s-vr-dx-ii": {
+    "amount": 87,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 169,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-s-dx-nikkor-18-200mm-f-3-5-5-6g-if-ed-vr-ii"
+  },
+  "nikon-lens-f-nikkor-18-300-mm-f-3-5-5-6g-ed-if-af-s-vr-dx": {
+    "amount": 209,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 404,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-s-dx-nikkor-18-300mm-f-3-5-5-6g-ed-vr"
+  },
+  "nikon-lens-f-nikkor-18-300-mm-f-3-5-6-3g-ed-if-af-s-vr-dx": {
+    "amount": 239,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 414,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-s-dx-nikkor-18-300mm-f-3-5-6-3g-ed-vr"
+  },
+  "nikon-lens-f-nikkor-18-35-mm-f-3-5-4-5d-af-ed-if": {
+    "amount": 84,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 122,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-nikkor-18-35mm-f-3-5-4-5-d-if-ed"
+  },
+  "nikon-lens-f-nikkor-18-35-mm-f-3-5-4-5g-af-s-ed": {
+    "amount": 244,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 294,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-s-nikkor-18-35mm-f-3-5-4-5g-if-ed"
+  },
+  "nikon-lens-f-nikkor-18-55-mm-f-3-5-5-6g-af-p-vr-dx": {
+    "amount": 22,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 61,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-p-dx-nikkor-18-55mm-f-3-5-5-6g-vr"
+  },
+  "nikon-lens-f-nikkor-18-55-mm-f-3-5-5-6g-af-s-vr-dx": {
+    "amount": 22,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 60,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-s-dx-nikkor-18-55mm-f-3-5-5-6g-vr"
+  },
+  "nikon-lens-f-nikkor-18-55-mm-f-3-5-5-6g-af-s-vr-dx-ii": {
+    "amount": 52,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 76,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-s-dx-nikkor-18-55mm-f-3-5-5-6g-vr-ii"
+  },
+  "nikon-lens-f-nikkor-18-55-mm-f-3-5-5-6g-ed-af-s-dx": {
+    "amount": 41,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 48,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-s-dx-nikkor-18-55mm-f-3-5-5-6g-ed"
+  },
+  "nikon-lens-f-nikkor-18-55-mm-f-3-5-5-6g-ed-af-s-ii-dx": {
+    "amount": 19,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 42,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-s-dx-nikkor-18-55mm-f-3-5-5-6g-ed-ii"
+  },
+  "nikon-lens-f-nikkor-18-70-mm-f-3-5-4-5g-ed-if-af-s-dx": {
+    "amount": 38,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 71,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-s-dx-nikkor-18-70mm-f-3-5-4-5g-if-ed"
+  },
+  "nikon-lens-f-nikkor-180-mm-f-2-8": {
+    "amount": 169,
+    "currency": "EUR",
+    "basis": "Kamerastore 二手挂牌价（AI 版本）",
+    "sourceUrl": "https://kamerastore.com/products/nikon-180mm-f2-8-nikkor-ai-nikon-f-t161940",
+    "observedOn": "2026-12-01"
+  },
+  "nikon-lens-f-nikkor-20-35-mm-f-2-8d-af-if": {
+    "amount": 179,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 334,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-nikkor-20-35mm-f-2-8d"
+  },
+  "nikon-lens-f-nikkor-20-mm-f-2-8": {
+    "amount": 332,
+    "currency": "EUR",
+    "basis": "Kamerastore 二手挂牌价（AI-S 版本）",
+    "sourceUrl": "https://kamerastore.com/products/nikon-20mm-f2-8-nikkor-ai-s-nikon-f-t161971",
+    "observedOn": "2026-12-01"
+  },
+  "nikon-lens-f-nikkor-20-mm-f-2-8d-af": {
+    "amount": 154,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 184,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-nikkor-20mm-f-2-8d"
+  },
+  "nikon-lens-f-nikkor-20-mm-f-3-5": {
+    "amount": 250,
+    "currency": "EUR",
+    "basis": "Kamerastore 二手挂牌价（AI 版本）",
+    "sourceUrl": "https://kamerastore.com/products/nikon-20mm-f3-5-nikkor-ai-nikon-f-t161944",
+    "observedOn": "2026-12-01"
+  },
+  "nikon-lens-f-nikkor-200-400-mm-f-4g-af-s-ed-vr-ii": {
+    "amount": 989,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 1529,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-s-nikkor-200-400mm-f-4g-if-ed-vr-ii"
+  },
+  "nikon-lens-f-nikkor-200-500-mm-f-5-6e-af-s-ed-vr": {
+    "amount": 399,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 899,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-s-nikkor-200-500mm-f-5-6e-ed-vr"
+  },
+  "nikon-lens-f-nikkor-200-mm-f-4d-af-ed-if-micro": {
+    "amount": 624,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 654,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-micro-nikkor-200mm-f-4d-if-ed"
+  },
+  "nikon-lens-f-nikkor-24-120-mm-f-3-5-5-6d-af-if": {
+    "amount": 47,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 79,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-nikkor-24-120mm-f-3-5-5-6d"
+  },
+  "nikon-lens-f-nikkor-24-120-mm-f-3-5-5-6g-af-s-ed-if-vr": {
+    "amount": 57,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 145,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-s-nikkor-24-120mm-f-3-5-5-6g-if-ed-vr"
+  },
+  "nikon-lens-f-nikkor-24-70-mm-f-2-8e-af-s-ed-vr": {
+    "amount": 399,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 954,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-s-nikkor-24-70mm-f-2-8e-ed-vr"
+  },
+  "nikon-lens-f-nikkor-24-70-mm-f-2-8g-af-s-ed": {
+    "amount": 219,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 549,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-s-nikkor-24-70mm-f-2-8g-if-ed"
+  },
+  "nikon-lens-f-nikkor-24-85-mm-f-2-8-4d-af-if": {
+    "amount": 71,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 174,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-nikkor-24-85mm-f-2-8-4d-if"
+  },
+  "nikon-lens-f-nikkor-24-85-mm-f-3-5-4-5g-af-s-ed-if": {
+    "amount": 47,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 84,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-s-nikkor-24-85mm-f-3-5-4-5g"
+  },
+  "nikon-lens-f-nikkor-24-85-mm-f-3-5-4-5g-af-s-ed-vr": {
+    "amount": 110,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 199,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-s-nikkor-24-85mm-f-3-5-4-5g-if-ed-vr"
+  },
+  "nikon-lens-f-nikkor-24-mm-f-1-8g-ed-af-s-n": {
+    "amount": 354,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 409,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-s-nikkor-24mm-f-1-8g-ed"
+  },
+  "nikon-lens-f-nikkor-24-mm-f-2-8": {
+    "amount": 180,
+    "currency": "EUR",
+    "basis": "Kamerastore 二手挂牌价（AI 版本）",
+    "sourceUrl": "https://kamerastore.com/products/nikon-24mm-f2-8-nikkor-ai-nikon-f-t162817",
+    "observedOn": "2026-12-01"
+  },
+  "nikon-lens-f-nikkor-24-mm-f-2-8d-af": {
+    "amount": 102,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 159,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-nikkor-24mm-f-2-8d"
+  },
+  "nikon-lens-f-nikkor-28-200-mm-f-3-5-5-6d-af-if": {
+    "amount": 55,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 107,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-nikkor-28-200mm-f-3-5-5-6d"
+  },
+  "nikon-lens-f-nikkor-28-200-mm-f-3-5-5-6g-af-ed-if": {
+    "amount": 104,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 145,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-nikkor-28-200mm-f-3-5-5-6g-if-ed"
+  },
+  "nikon-lens-f-nikkor-28-300-mm-f-3-5-5-6g-af-s-ed-vr": {
+    "amount": 194,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 389,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-s-nikkor-28-300mm-f-3-5-5-6g-if-ed-vr"
+  },
+  "nikon-lens-f-nikkor-28-70-mm-f-2-8d-af-s-ed-if": {
+    "amount": 149,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 394,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-s-nikkor-28-70mm-f-2-8d-if-ed"
+  },
+  "nikon-lens-f-nikkor-28-80-mm-f-3-3-5-6g-af": {
+    "amount": 37,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 47,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-nikkor-28-80mm-f-3-3-5-6g"
+  },
+  "nikon-lens-f-nikkor-28-80-mm-f-3-5-5-6d-af": {
+    "amount": 33,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 45,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-nikkor-28-80mm-f-3-5-5-6d"
+  },
+  "nikon-lens-f-nikkor-28-mm-f-1-4d-af-aspherical": {
+    "amount": 954,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 1129,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-nikkor-28mm-f-1-4d"
+  },
+  "nikon-lens-f-nikkor-28-mm-f-1-8g-af-s-n": {
+    "amount": 229,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 304,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-s-nikkor-28mm-f-1-8g"
+  },
+  "nikon-lens-f-nikkor-28-mm-f-2-8": {
+    "amount": 97,
+    "currency": "EUR",
+    "basis": "Kamerastore 二手挂牌价（AI 版本）",
+    "sourceUrl": "https://kamerastore.com/products/nikon-28mm-f2-8-nikkor-ai-nikon-f-t162597",
+    "observedOn": "2026-12-01"
+  },
+  "nikon-lens-f-nikkor-28-mm-f-2-8d-af": {
+    "amount": 127,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 164,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-nikkor-28mm-f-2-8d"
+  },
+  "nikon-lens-f-nikkor-300-mm-f-2-8-ed-if-af": {
+    "amount": 269,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 524,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-nikkor-300mm-f-2-8-if-ed"
+  },
+  "nikon-lens-f-nikkor-300-mm-f-2-8d-ed-if-af-i": {
+    "amount": 889,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 999,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-i-nikkor-300mm-f-2-8d-if-ed"
+  },
+  "nikon-lens-f-nikkor-300-mm-f-4-5-ed-if": {
+    "amount": 299,
+    "currency": "EUR",
+    "basis": "Kamerastore 二手挂牌价（AI-S 版本）",
+    "sourceUrl": "https://kamerastore.com/products/nikon-300mm-f4-5-nikkor-ed-if-ai-s-nikon-f-t162063",
+    "observedOn": "2026-12-01"
+  },
+  "nikon-lens-f-nikkor-300-mm-f-4-ed-if-af": {
+    "amount": 249,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 269,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-nikkor-300mm-f-4-ed"
+  },
+  "nikon-lens-f-nikkor-300-mm-f-4e-pf-ed-vr-af-s": {
+    "amount": 984,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 1069,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-s-nikkor-300mm-f-4e-pf-ed-vr"
+  },
+  "nikon-lens-f-nikkor-35-135-mm-f-3-5-4-5": {
+    "amount": 81,
+    "currency": "EUR",
+    "basis": "Kamerastore 二手挂牌价（AI-S 版本）",
+    "sourceUrl": "https://kamerastore.com/products/nikon-35-135mm-f3-5-4-5-zoom-nikkor-ai-s-nikon-f-t161348",
+    "observedOn": "2026-12-01"
+  },
+  "nikon-lens-f-nikkor-35-200-mm-f-3-5-4-5": {
+    "amount": 199,
+    "currency": "EUR",
+    "basis": "Kamerastore 二手挂牌价（AI-S 版本）",
+    "sourceUrl": "https://kamerastore.com/products/nikon-35-200mm-f3-5-4-5-ai-s-nikon-f-t161350",
+    "observedOn": "2026-12-01"
+  },
+  "nikon-lens-f-nikkor-35-70-mm-f-2-8d-af": {
+    "amount": 99,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 224,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-nikkor-35-70mm-f-2-8d"
+  },
+  "nikon-lens-f-nikkor-35-70-mm-f-3-5": {
+    "amount": 119,
+    "currency": "EUR",
+    "basis": "Kamerastore 二手挂牌价（AI 版本）",
+    "sourceUrl": "https://kamerastore.com/products/nikon-35-70mm-f3-5-zoom-nikkor-ai-nikon-f-t161364",
+    "observedOn": "2026-12-01"
+  },
+  "nikon-lens-f-nikkor-35-mm-f-1-4g-af-s-n": {
+    "amount": 494,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 679,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-s-nikkor-35mm-f-1-4g"
+  },
+  "nikon-lens-f-nikkor-35-mm-f-1-8g-af-s-dx": {
+    "amount": 114,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 139,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-s-dx-nikkor-35mm-f-1-8g"
+  },
+  "nikon-lens-f-nikkor-35-mm-f-1-8g-af-s-n": {
+    "amount": 234,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 439,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-s-nikkor-35mm-f-1-8g-ed"
+  },
+  "nikon-lens-f-nikkor-35-mm-f-2-0d-af": {
+    "amount": 264,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 334,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-nikkor-35mm-f-2d"
+  },
+  "nikon-lens-f-nikkor-40-mm-f-2-8g-af-s-dx-micro-nikkor": {
+    "amount": 159,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 174,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-s-dx-micro-nikkor-40mm-f-2-8g"
+  },
+  "nikon-lens-f-nikkor-43-86-mm-f-3-5": {
+    "amount": 111,
+    "currency": "EUR",
+    "basis": "Kamerastore 二手挂牌价（Pre-AI 版本）",
+    "sourceUrl": "https://kamerastore.com/products/nikon-43-86mm-f3-5-auto-zoom-nikkor-c-pre-ai-nikon-f-t161369",
+    "observedOn": "2026-12-01"
+  },
+  "nikon-lens-f-nikkor-50-300-mm-f-4-5": {
+    "amount": 377,
+    "currency": "EUR",
+    "basis": "Kamerastore 二手挂牌价（AI 版本）",
+    "sourceUrl": "https://kamerastore.com/products/nikon-50-300mm-f4-5-zoom-nikkor-ai-nikon-f-t162395",
+    "observedOn": "2026-12-01"
+  },
+  "nikon-lens-f-nikkor-50-mm-f-1-2": {
+    "amount": 473,
+    "currency": "EUR",
+    "basis": "Kamerastore 二手挂牌价（AI-S 版本）",
+    "sourceUrl": "https://kamerastore.com/products/nikon-50mm-f1-2-nikkor-ai-s-nikon-f-t162668",
+    "observedOn": "2026-12-01"
+  },
+  "nikon-lens-f-nikkor-50-mm-f-1-4d-af": {
+    "amount": 83,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 138,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-nikkor-50mm-f-1-4d"
+  },
+  "nikon-lens-f-nikkor-50-mm-f-1-4g-af-s": {
+    "amount": 115,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 184,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-s-nikkor-50mm-f-1-4g"
+  },
+  "nikon-lens-f-nikkor-50-mm-f-1-8d-af": {
+    "amount": 75,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 89,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-nikkor-50mm-f-1-8d"
+  },
+  "nikon-lens-f-nikkor-50-mm-f-1-8g-af-s": {
+    "amount": 76,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 126,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-s-nikkor-50mm-f-1-8g"
+  },
+  "nikon-lens-f-nikkor-500-mm-f-4e-fl-ed-vr-af-s": {
+    "amount": 1789,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 1919,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-s-nikkor-500mm-f-4e-fl-ed-vr"
+  },
+  "nikon-lens-f-nikkor-500-mm-f-5-6e-pf-ed-vr-af-s": {
+    "amount": 634,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 1159,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-s-nikkor-500mm-f-5-6e-pf-ed-vr"
+  },
+  "nikon-lens-f-nikkor-55-300-mm-f-4-5-5-6g-ed-af-s-vr-dx": {
+    "amount": 59,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 179,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-s-dx-nikkor-55-300mm-f-4-5-5-6-g-vr"
+  },
+  "nikon-lens-f-nikkor-60-mm-f-2-8d-af-micro": {
+    "amount": 129,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 199,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-micro-nikkor-60mm-f-2-8d"
+  },
+  "nikon-lens-f-nikkor-60-mm-f-2-8g-af-s-ed-micro": {
+    "amount": 244,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 424,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-s-micro-nikkor-60mm-f-2-8g-if-ed"
+  },
+  "nikon-lens-f-nikkor-600-mm-f-4e-fl-ed-vr-af-s": {
+    "amount": 5119,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 5749,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-s-nikkor-600mm-f-4e-fl-ed-vr"
+  },
+  "nikon-lens-f-nikkor-70-200-mm-f-2-8e-af-s-fl-ed-vr": {
+    "amount": 1269,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 1419,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-s-nikkor-70-200mm-f-2-8e-fl-ed-vr"
+  },
+  "nikon-lens-f-nikkor-70-200-mm-f-2-8g-af-s-ed-vr-ii": {
+    "amount": 259,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 729,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-s-nikkor-70-200mm-f-2-8g-ed-vr-ii"
+  },
+  "nikon-lens-f-nikkor-70-200-mm-f-4g-af-s-ed-vr": {
+    "amount": 349,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 489,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-s-nikkor-70-200mm-f-4g-ed-vr"
+  },
+  "nikon-lens-f-nikkor-70-300-mm-f-4-5-5-6g-af-s-ed-if-vr": {
+    "amount": 89,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 299,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-s-nikkor-70-300mm-f-4-5-5-6-g-if-ed-vr"
+  },
+  "nikon-lens-f-nikkor-70-300-mm-f-4-5-6-3g-ed-af-p-dx": {
+    "amount": 68,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 125,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-p-dx-nikkor-70-300mm-f-4-5-6-3g-ed"
+  },
+  "nikon-lens-f-nikkor-70-300-mm-f-4-5-6-3g-ed-af-p-dx-vr": {
+    "amount": 134,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 404,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-p-dx-nikkor-70-300mm-f-4-5-6-3g-ed-vr"
+  },
+  "nikon-lens-f-nikkor-8-15-mm-f-3-5-4-5e-af-s-fisheye-ed": {
+    "amount": 1049,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 1199,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-s-fisheye-8-15mm-f-3-5-4-5e-ed"
+  },
+  "nikon-lens-f-nikkor-80-200-mm-f-2-8d-af-s-ed-if": {
+    "amount": 354,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 574,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-s-nikkor-80-200mm-f-2-8d-two-touch"
+  },
+  "nikon-lens-f-nikkor-80-200-mm-f-4-5": {
+    "amount": 79,
+    "currency": "EUR",
+    "basis": "Kamerastore 二手挂牌价（AI 版本）",
+    "sourceUrl": "https://kamerastore.com/products/nikon-80-200mm-f4-5-zoom-nikkor-ai-nikon-f-t161518",
+    "observedOn": "2026-12-01"
+  },
+  "nikon-lens-f-nikkor-80-400-mm-f-4-5-5-6d-af-vr-ed": {
+    "amount": 254,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 429,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-nikkor-80-400mm-f-4-5-5-6d-if-ed-vr"
+  },
+  "nikon-lens-f-nikkor-80-400-mm-f-4-5-5-6g-af-s-ed-vr": {
+    "amount": 329,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 964,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-s-nikkor-80-400mm-f-4-5-5-6g-ed-vr"
+  },
+  "nikon-lens-f-nikkor-85-mm-f-1-4d-af": {
+    "amount": 299,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 309,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-nikkor-85mm-f-1-4d"
+  },
+  "nikon-lens-f-nikkor-85-mm-f-1-4g-af-s-n": {
+    "amount": 444,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 664,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-s-nikkor-85mm-f-1-4g"
+  },
+  "nikon-lens-f-nikkor-85-mm-f-1-8d-af": {
+    "amount": 141,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 204,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-nikkor-85mm-f-1-8d"
+  },
+  "nikon-lens-f-nikkor-85-mm-f-1-8g-af-s": {
+    "amount": 184,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 289,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-s-nikkor-85mm-f-1-8g"
+  },
+  "nikon-lens-f-nikkor-85-mm-micro-nikkor-f-3-5g-ed-af-s-vr-dx": {
+    "amount": 314,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 394,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-af-s-dx-micro-nikkor-85mm-f-3-5g-ed-vr"
+  },
+  "nikon-lens-f-pc-nikkor-28mm-f-3-5": {
+    "amount": 269,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-pc-nikkor-28mm-f-3-5"
+  },
+  "nikon-lens-z-120-300mmf28-tc-vr-s": {
+    "amount": 99999,
+    "currency": "CNY",
+    "basis": "中国大陆发售参考价",
+    "sourceUrl": "https://www.ithome.com/1/026/352.htm"
+  },
+  "nikon-lens-z-400mmf28-tc-vr-s": {
+    "amount": 12699.95,
+    "currency": "USD",
+    "basis": "尼康美国官网挂牌价",
+    "sourceUrl": "https://www.nikonusa.com/p/nikkor-z-400mm-f28-tc-vr-s/20111/overview",
+    "observedOn": "2026-12-01"
+  },
+  "nikon-lens-z-600mmf4-tc-vr-s": {
+    "amount": 14699.95,
+    "currency": "USD",
+    "basis": "尼康美国官网挂牌价",
+    "sourceUrl": "https://www.nikonusa.com/p/nikkor-z-600mm-f4-tc-vr-s/20113/overview",
+    "observedOn": "2026-12-01"
+  },
+  "nikon-lens-z-nikkor-z-100-400mm-f-4-5-5-6-vr-s": {
+    "amount": 1679,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 2039,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-nikkor-z-100-400mm-f-4-5-5-6-vr-s"
+  },
+  "nikon-lens-z-nikkor-z-105mm-f-2-8-mc-vr-s": {
+    "amount": 709,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 789,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-nikkor-z-mc-105mm-f-2-8-vr-s"
+  },
+  "nikon-lens-z-nikkor-z-135mm-f-1-8-s-plena": {
+    "amount": 2199.95,
+    "currency": "USD",
+    "basis": "尼康美国官网挂牌价",
+    "sourceUrl": "https://www.nikonusa.com/p/nikkor-z-135mm-f18-s-plena/20123/overview",
+    "observedOn": "2026-12-01"
+  },
+  "nikon-lens-z-nikkor-z-14-24mm-f-2-8-s": {
+    "amount": 1389,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 1859,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-nikkor-z-14-24mm-f-2-8-s"
+  },
+  "nikon-lens-z-nikkor-z-14-30mm-f-4-s": {
+    "amount": 829,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 969,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-nikkor-z-14-30mm-f-4-s"
+  },
+  "nikon-lens-z-nikkor-z-17-28mm-f-2-8": {
+    "amount": 1099.95,
+    "currency": "USD",
+    "basis": "尼康美国官网挂牌价",
+    "sourceUrl": "https://www.nikonusa.com/p/nikkor-z-17-28mm-f28/20115/overview",
+    "observedOn": "2026-12-01"
+  },
+  "nikon-lens-z-nikkor-z-180-600mm-f-5-6-6-3-vr": {
+    "amount": 1709,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 1959,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-nikkor-z-180-600mm-f2f56-63-vr"
+  },
+  "nikon-lens-z-nikkor-z-20mm-f-1-8-s": {
+    "amount": 784,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 854,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-nikkor-z-20mm-f-1-8-s"
+  },
+  "nikon-lens-z-nikkor-z-24-105mm-f-4-7-1": {
+    "amount": 409,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 449,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-nikkor-z-24-105mm-f-4-7-1"
+  },
+  "nikon-lens-z-nikkor-z-24-120mm-f-4-s": {
+    "amount": 754,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 834,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-nikkor-z-24-120mm-f-4-s"
+  },
+  "nikon-lens-z-nikkor-z-24-200mm-f-4-6-3-vr": {
+    "amount": 429,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 489,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-nikkor-z-24-200mm-f-4-6-3-vr"
+  },
+  "nikon-lens-z-nikkor-z-24-50mm-f-4-6-3": {
+    "amount": 174,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 184,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-nikkor-z-24-50mm-f-4-6-3"
+  },
+  "nikon-lens-z-nikkor-z-24-70mm-f-2-8-s": {
+    "amount": 949,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 1439,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-nikkor-z-24-70mm-f-2-8-s"
+  },
+  "nikon-lens-z-nikkor-z-24-70mm-f-2-8-s-ii": {
+    "amount": 2419,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 2459,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-nikkor-z-24-70mm-f28-s-ii"
+  },
+  "nikon-lens-z-nikkor-z-24-70mm-f-4-s": {
+    "amount": 314,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 399,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-nikkor-z-24-70mm-f-4-s"
+  },
+  "nikon-lens-z-nikkor-z-24mm-f-1-8-s": {
+    "amount": 999.95,
+    "currency": "USD",
+    "basis": "尼康美国官网挂牌价",
+    "sourceUrl": "https://www.nikonusa.com/p/nikkor-z-24mm-f18-s/20080/overview",
+    "observedOn": "2026-12-01"
+  },
+  "nikon-lens-z-nikkor-z-26mm-f-2-8": {
+    "amount": 354,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 389,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-nikkor-z-26mm-f2f28"
+  },
+  "nikon-lens-z-nikkor-z-28-135mm-f-4-pz": {
+    "amount": 2499.95,
+    "currency": "USD",
+    "basis": "尼康美国官网挂牌价",
+    "sourceUrl": "https://www.nikonusa.com/p/nikkor-z-28-135mm-f4-pz/20127/overview",
+    "observedOn": "2026-12-01"
+  },
+  "nikon-lens-z-nikkor-z-28-400mm-f-4-8-vr": {
+    "amount": 884,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 979,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-nikkor-z-28-400mm-f-4-8-vr"
+  },
+  "nikon-lens-z-nikkor-z-28-75mm-f-2-8": {
+    "amount": 999.95,
+    "currency": "USD",
+    "basis": "尼康美国官网挂牌价",
+    "sourceUrl": "https://www.nikonusa.com/p/nikkor-z-28-75mm-f-28/20137/overview",
+    "observedOn": "2026-12-01"
+  },
+  "nikon-lens-z-nikkor-z-28mm-f-2-8": {
+    "amount": 127,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 174,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-nikkor-z-28mm-f-2-8"
+  },
+  "nikon-lens-z-nikkor-z-28mm-f-2-8-se": {
+    "amount": 164,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 184,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-nikkor-z-28mm-f-2-8-se"
+  },
+  "nikon-lens-z-nikkor-z-35mm-f-1-2-s": {
+    "amount": 2599.95,
+    "currency": "USD",
+    "basis": "尼康美国官网挂牌价",
+    "sourceUrl": "https://www.nikonusa.com/p/nikkor-z-35mm-f12-s/20124/overview",
+    "observedOn": "2026-12-01"
+  },
+  "nikon-lens-z-nikkor-z-35mm-f-1-4": {
+    "amount": 579.95,
+    "currency": "USD",
+    "basis": "尼康美国官网挂牌价",
+    "sourceUrl": "https://www.nikonusa.com/p/nikkor-z-35mm-f14/20126/overview",
+    "observedOn": "2026-12-01"
+  },
+  "nikon-lens-z-nikkor-z-35mm-f-1-8-s": {
+    "amount": 409,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 529,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-nikkor-z-35mm-f-1-8-s"
+  },
+  "nikon-lens-z-nikkor-z-400mm-f-4-5-vr-s": {
+    "amount": 2089,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 2489,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-nikkor-z-400mm-f45-vr-s"
+  },
+  "nikon-lens-z-nikkor-z-40mm-f-2": {
+    "amount": 147,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 194,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-nikkor-z-40mm-f-2"
+  },
+  "nikon-lens-z-nikkor-z-40mm-f-2-se": {
+    "amount": 209,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 234,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-nikkor-z-40mm-f2f2-se"
+  },
+  "nikon-lens-z-nikkor-z-50mm-f-1-2-s": {
+    "amount": 644,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 1399,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-nikkor-z-50mm-f-1-2-s"
+  },
+  "nikon-lens-z-nikkor-z-50mm-f-1-4": {
+    "amount": 409,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 429,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-nikkor-z-50mm-f-1-4"
+  },
+  "nikon-lens-z-nikkor-z-50mm-f-1-8-s": {
+    "amount": 319,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 424,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-nikkor-z-50mm-f-1-8-s"
+  },
+  "nikon-lens-z-nikkor-z-50mm-f-2-8-mc": {
+    "amount": 484,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 499,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-nikkor-z-mc-50mm-f-2-8"
+  },
+  "nikon-lens-z-nikkor-z-58mm-f-0-95-s-noct": {
+    "amount": 8649.95,
+    "currency": "USD",
+    "basis": "尼康美国官网挂牌价",
+    "sourceUrl": "https://www.nikonusa.com/p/nikkor-z-58mm-f095-s-noct/20086/overview",
+    "observedOn": "2026-12-01"
+  },
+  "nikon-lens-z-nikkor-z-600mm-f-6-3-vr-pf-s": {
+    "amount": 4799.95,
+    "currency": "USD",
+    "basis": "尼康美国首发建议零售价",
+    "sourceUrl": "https://www.nikonusa.com/press-room/600mm"
+  },
+  "nikon-lens-z-nikkor-z-70-180mm-f-2-8": {
+    "amount": 1069,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 1149,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-nikkor-z-70-180mm-f2f28"
+  },
+  "nikon-lens-z-nikkor-z-70-200mm-f-2-8-vr-s": {
+    "amount": 372790,
+    "currency": "JPY",
+    "basis": "尼康日本 2022 年调价后建议零售价",
+    "sourceUrl": "https://nij.nikon.com/products/info/2022/pdf/0922_01.pdf"
+  },
+  "nikon-lens-z-nikkor-z-70-200mm-f-2-8-vr-s-ii": {
+    "amount": 3199.95,
+    "currency": "USD",
+    "basis": "尼康美国首发建议零售价",
+    "sourceUrl": "https://www.nikonusa.com/press-room/nikkor-z-70-200mm-f2-8-vr-s-ii"
+  },
+  "nikon-lens-z-nikkor-z-800mm-f-6-3-vr-pf-s": {
+    "amount": 6999.95,
+    "currency": "USD",
+    "basis": "尼康美国官网挂牌价",
+    "sourceUrl": "https://www.nikonusa.com/p/nikkor-z-800mm-f63-vr-s/20108/overview",
+    "observedOn": "2026-12-01"
+  },
+  "nikon-lens-z-nikkor-z-85mm-f-1-2-s": {
+    "amount": 1809,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 1899,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-nikkor-z-85mm-f2f12-s"
+  },
+  "nikon-lens-z-nikkor-z-85mm-f-1-8-s": {
+    "amount": 514,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 624,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-nikkor-z-85mm-f-1-8-s"
+  },
+  "nikon-lens-z-nikkor-z-dx-12-28mm-f-3-5-5-6-pz-vr": {
+    "amount": 229,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 259,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-nikkor-z-dx-12-28mm-f2f35-56-pz-vr"
+  },
+  "nikon-lens-z-nikkor-z-dx-16-50mm-f-2-8-vr": {
+    "amount": 634,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 699,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-nikkor-z-dx-16-50mm-f-2-8-vr"
+  },
+  "nikon-lens-z-nikkor-z-dx-16-50mm-f-3-5-6-3-vr": {
+    "amount": 86,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 106,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-nikkor-z-dx-16-50mm-f-3-5-6-3-vr"
+  },
+  "nikon-lens-z-nikkor-z-dx-16-50mm-f-3-5-6-3-vr-sl": {
+    "amount": 46420,
+    "currency": "JPY",
+    "basis": "尼康日本 2022 年调价后建议零售价（银色）",
+    "sourceUrl": "https://nij.nikon.com/products/info/2022/pdf/0922_01.pdf"
+  },
+  "nikon-lens-z-nikkor-z-dx-18-140mm-f-3-5-6-3-vr": {
+    "amount": 399,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 419,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-nikkor-z-dx-18-140mm-f-3-5-6-3-vr"
+  },
+  "nikon-lens-z-nikkor-z-dx-24mm-f-1-7": {
+    "amount": 229,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 264,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-nikkor-z-dx-24mm-f2f17"
+  },
+  "nikon-lens-z-nikkor-z-dx-35mm-f-1-7-mc": {
+    "amount": 279,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 334,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-nikkor-z-dx-mc-35mm-f-1-7"
+  },
+  "nikon-lens-z-nikkor-z-dx-50-250mm-f-4-5-6-3-vr": {
+    "amount": 194,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 219,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-nikkor-z-dx-50-250mm-f-4-5-6-3-vr"
+  },
+  "nikon-z30": {
+    "amount": 409,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 464,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-z-30"
+  },
+  "nikon-z5": {
+    "amount": 654,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 744,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-z5"
+  },
+  "nikon-z50": {
+    "amount": 389,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 514,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-z50"
+  },
+  "nikon-z50ii": {
+    "amount": 834,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 944,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-z50-ii"
+  },
+  "nikon-z5ii": {
+    "amount": 1319,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 1409,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-z5-ii"
+  },
+  "nikon-z5iic": {
+    "amount": 238700,
+    "currency": "JPY",
+    "basis": "日本 Nikon Direct 机身直销价",
+    "sourceUrl": "https://dc.watch.impress.co.jp/docs/news/2143687.html"
+  },
+  "nikon-z6": {
+    "amount": 524,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 784,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-z6"
+  },
+  "nikon-z6ii": {
+    "amount": 519,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 1079,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-z6-ii"
+  },
+  "nikon-z6iii": {
+    "amount": 1769,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 1829,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-z6-iii"
+  },
+  "nikon-z7": {
+    "amount": 949,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 1139,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-z7"
+  },
+  "nikon-z7ii": {
+    "amount": 1059,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 1569,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-z7-ii"
+  },
+  "nikon-z8": {
+    "amount": 2739,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 2929,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-z8"
+  },
+  "nikon-z9": {
+    "amount": 3329,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 3769,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-z9"
+  },
+  "nikon-zf": {
+    "amount": 1509,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 1639,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-zf"
+  },
+  "nikon-zfc": {
+    "amount": 594,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 649,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/nikon-z-fc"
+  },
+  "olympus-em1": {
+    "amount": 114,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 384,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/olympus-om-d-e-m1"
+  },
+  "olympus-em1-ii": {
+    "amount": 264,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 634,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/olympus-om-d-e-m1-mark-ii"
+  },
+  "olympus-em5-ii": {
+    "amount": 439,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 559,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/olympus-om-d-e-m5-mark-ii"
+  },
+  "panasonic-g9": {
+    "amount": 569,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 639,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/panasonic-lumix-dc-g9"
+  },
+  "panasonic-gh4": {
+    "amount": 179,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 304,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/panasonic-lumix-dmc-gh4"
+  },
+  "panasonic-gh5": {
+    "amount": 299,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 629,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/panasonic-lumix-dc-gh5"
+  },
+  "panasonic-s1": {
+    "amount": 649,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 879,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/panasonic-lumix-dc-s1"
+  },
+  "panasonic-s5": {
+    "amount": 834,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 884,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/panasonic-lumix-dc-s5"
+  },
+  "pentax-k1": {
+    "amount": 1039,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 1199,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/pentax-k-1"
+  },
+  "ricoh-gr-iii": {
+    "amount": 979,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 1349,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/ricoh-gr-iii"
+  },
+  "sony-a1": {
+    "amount": 3199,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 3449,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/sony-a1"
+  },
+  "sony-a33": {
+    "amount": 68,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 224,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/sony-alpha-slt-a33"
+  },
+  "sony-a55": {
+    "amount": 750,
+    "currency": "USD",
+    "basis": "索尼美国发布时预计机身售价（A55V 地区型号）",
+    "sourceUrl": "https://sony.mediaroom.com/2010-08-24-DSLR-Redefined-Sony-Introduces-New-Cameras-Powered-by-Worlds-First-Translucent-Mirror-Technology-Enabling-Simultaneous-Auto-Focus-and-Capture-in-an-Interchangeable-Lens-Digital-Camera"
+  },
+  "sony-a57": {
+    "amount": 64,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 224,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/sony-alpha-slt-a57"
+  },
+  "sony-a58": {
+    "amount": 147,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 219,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/sony-alpha-slt-a58"
+  },
+  "sony-a6000": {
+    "amount": 189,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 494,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/sony-alpha-a6000"
+  },
+  "sony-a6300": {
+    "amount": 434,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 569,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/sony-alpha-a6300"
+  },
+  "sony-a6400": {
+    "amount": 684,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 754,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/sony-alpha-a6400"
+  },
+  "sony-a65": {
+    "amount": 214,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 229,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/sony-alpha-slt-a65"
+  },
+  "sony-a6500": {
+    "amount": 489,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 674,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/sony-alpha-a6500"
+  },
+  "sony-a6600": {
+    "amount": 794,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 919,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/sony-alpha-a6600"
+  },
+  "sony-a6700": {
+    "amount": 1239,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 1409,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/sony-alpha-a6700"
+  },
+  "sony-a7": {
+    "amount": 359,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 504,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/sony-alpha-a7"
+  },
+  "sony-a77": {
+    "amount": 154,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 334,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/sony-slt-a77"
+  },
+  "sony-a77ii": {
+    "amount": 159,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 594,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/sony-alpha-a77-ii"
+  },
+  "sony-a7c": {
+    "amount": 924,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 1079,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/sony-alpha-a7c"
+  },
+  "sony-a7ii": {
+    "amount": 224,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 549,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/sony-alpha-a7-ii"
+  },
+  "sony-a7iii": {
+    "amount": 619,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 1029,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/sony-alpha-a7-iii"
+  },
+  "sony-a7iv": {
+    "amount": 1669,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 1829,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/sony-alpha-a7-iv"
+  },
+  "sony-a7r": {
+    "amount": 434,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 604,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/sony-alpha-a7r"
+  },
+  "sony-a7rii": {
+    "amount": 554,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 769,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/sony-alpha-a7r-ii"
+  },
+  "sony-a7riii": {
+    "amount": 749,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 1079,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/sony-alpha-a7r-iii"
+  },
+  "sony-a7riv": {
+    "amount": 1389,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 1729,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/sony-alpha-a7r-iv"
+  },
+  "sony-a7rv": {
+    "amount": 2309,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 2729,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/sony-alpha-a7r-v"
+  },
+  "sony-a7rvi": {
+    "amount": 4249,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/sony-a7r-vi"
+  },
+  "sony-a7s": {
+    "amount": 319,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 469,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/sony-alpha-a7s"
+  },
+  "sony-a7sii": {
+    "amount": 259,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 674,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/sony-alpha-a7s-ii"
+  },
+  "sony-a7siii": {
+    "amount": 2449,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 2789,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/sony-alpha-a7s-iii"
+  },
+  "sony-a7v": {
+    "amount": 2429,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 2469,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/sony-alpha-a7-v"
+  },
+  "sony-a9": {
+    "amount": 1119,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 1479,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/sony-alpha-a9"
+  },
+  "sony-a99": {
+    "amount": 639,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 779,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/sony-alpha-slt-a99"
+  },
+  "sony-a99ii": {
+    "amount": 514,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 2399,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/sony-alpha-slt-a99-ii"
+  },
+  "sony-a9ii": {
+    "amount": 1639,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 2139,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/sony-alpha-a9-ii"
+  },
+  "sony-a9iii": {
+    "amount": 4389,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 4699,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/sony-a9-iii"
+  },
+  "sony-lens-sal100m28": {
+    "amount": 96800,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SAL100M28/"
+  },
+  "sony-lens-sal1118": {
+    "amount": 93500,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SAL1118/"
+  },
+  "sony-lens-sal135f18z": {
+    "amount": 220000,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SAL135F18Z/"
+  },
+  "sony-lens-sal135f28": {
+    "amount": 192500,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SAL135F28/"
+  },
+  "sony-lens-sal16105": {
+    "amount": 77000,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SAL16105/"
+  },
+  "sony-lens-sal1635z": {
+    "amount": 297000,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SAL1635Z/"
+  },
+  "sony-lens-sal1635z2": {
+    "amount": 324500,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SAL1635Z2/"
+  },
+  "sony-lens-sal1650": {
+    "amount": 91300,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SAL1650/"
+  },
+  "sony-lens-sal1680z": {
+    "amount": 108900,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SAL1680Z/"
+  },
+  "sony-lens-sal16f28": {
+    "amount": 107800,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SAL16F28/"
+  },
+  "sony-lens-sal18135": {
+    "amount": 71500,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SAL18135/"
+  },
+  "sony-lens-sal18200": {
+    "amount": 73700,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SAL18200/"
+  },
+  "sony-lens-sal18250": {
+    "amount": 84700,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SAL18250/"
+  },
+  "sony-lens-sal1855": {
+    "amount": 33000,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SAL1855/"
+  },
+  "sony-lens-sal18552": {
+    "amount": 33000,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SAL18552/"
+  },
+  "sony-lens-sal1870": {
+    "amount": 33000,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SAL1870/"
+  },
+  "sony-lens-sal20f28": {
+    "amount": 77000,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SAL20F28/"
+  },
+  "sony-lens-sal24105": {
+    "amount": 71500,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SAL24105/"
+  },
+  "sony-lens-sal2470z": {
+    "amount": 264000,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SAL2470Z/"
+  },
+  "sony-lens-sal2470z2": {
+    "amount": 302500,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SAL2470Z2/"
+  },
+  "sony-lens-sal24f20z": {
+    "amount": 172700,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SAL24F20Z/"
+  },
+  "sony-lens-sal2875": {
+    "amount": 104500,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SAL2875/"
+  },
+  "sony-lens-sal28f28": {
+    "amount": 38500,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SAL28F28/"
+  },
+  "sony-lens-sal300f28g": {
+    "amount": 836000,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SAL300F28G/"
+  },
+  "sony-lens-sal300f28g2": {
+    "amount": 852500,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SAL300F28G2/"
+  },
+  "sony-lens-sal30m28": {
+    "amount": 26400,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SAL30M28/"
+  },
+  "sony-lens-sal35f14g": {
+    "amount": 206800,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SAL35F14G/"
+  },
+  "sony-lens-sal35f18": {
+    "amount": 26400,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SAL35F18/"
+  },
+  "sony-lens-sal500f40g": {
+    "amount": 1375000,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SAL500F40G/"
+  },
+  "sony-lens-sal500f80": {
+    "amount": 107800,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SAL500F80/"
+  },
+  "sony-lens-sal50f14": {
+    "amount": 55000,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SAL50F14/"
+  },
+  "sony-lens-sal50f14z": {
+    "amount": 172700,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SAL50F14Z/"
+  },
+  "sony-lens-sal50f18": {
+    "amount": 24200,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SAL50F18/"
+  },
+  "sony-lens-sal50m28": {
+    "amount": 66000,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SAL50M28/"
+  },
+  "sony-lens-sal55200": {
+    "amount": 44000,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SAL55200/"
+  },
+  "sony-lens-sal55200-2": {
+    "amount": 44000,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SAL55200-2/"
+  },
+  "sony-lens-sal55300": {
+    "amount": 52800,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SAL55300/"
+  },
+  "sony-lens-sal70200g": {
+    "amount": 363000,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SAL70200G/"
+  },
+  "sony-lens-sal70200g2": {
+    "amount": 379500,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SAL70200G2/"
+  },
+  "sony-lens-sal70300g": {
+    "amount": 115500,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SAL70300G/"
+  },
+  "sony-lens-sal70300g2": {
+    "amount": 156200,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SAL70300G2/"
+  },
+  "sony-lens-sal70400g": {
+    "amount": 275000,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SAL70400G/"
+  },
+  "sony-lens-sal70400g2": {
+    "amount": 291500,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SAL70400G2/"
+  },
+  "sony-lens-sal75300": {
+    "amount": 49500,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SAL75300/"
+  },
+  "sony-lens-sal85f14z": {
+    "amount": 198000,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SAL85F14Z/"
+  },
+  "sony-lens-sal85f28": {
+    "amount": 33000,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SAL85F28/"
+  },
+  "sony-lens-sel-100400": {
+    "amount": 5499,
+    "currency": "CNY",
+    "basis": "索尼中国首发建议零售价",
+    "sourceUrl": "https://www.sony.com.cn/content/sonyportal/zh-cn/cms/newscenter/product/2026/20260805-4.html"
+  },
+  "sony-lens-sel-100400gm": {
+    "amount": 400400,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SEL100400GM/"
+  },
+  "sony-lens-sel-100400mc": {
+    "amount": 3989,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/sony-fe-100-400mm-f-4-5-gm-oss"
+  },
+  "sony-lens-sel-100f28gm": {
+    "amount": 250800,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SEL100F28GM/"
+  },
+  "sony-lens-sel-100m28gm": {
+    "amount": 9299,
+    "currency": "CNY",
+    "basis": "索尼中国首发建议零售价",
+    "sourceUrl": "https://www.sony.com.cn/content/sonyportal/zh-cn/cms/newscenter/product/2025/20251011-1.html"
+  },
+  "sony-lens-sel-1018": {
+    "amount": 104500,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SEL1018/"
+  },
+  "sony-lens-sel-11f18": {
+    "amount": 419,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/sony-e-11mm-f2f18"
+  },
+  "sony-lens-sel-1224g": {
+    "amount": 300300,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SEL1224G/"
+  },
+  "sony-lens-sel-1224gm": {
+    "amount": 480700,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SEL1224GM/"
+  },
+  "sony-lens-sel-14f18gm": {
+    "amount": 1099,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 1169,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/sony-fe-14mm-f-1-8-gm"
+  },
+  "sony-lens-sel-15f14g": {
+    "amount": 529,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 599,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/sony-e-15mm-f2f14-g"
+  },
+  "sony-lens-sel-1625g": {
+    "amount": 849,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 904,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/sony-fe-16-25mm-f-28-g"
+  },
+  "sony-lens-sel-1635gm": {
+    "amount": 314600,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SEL1635GM/"
+  },
+  "sony-lens-sel-1635gm2": {
+    "amount": 2129,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 2299,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/sony-fe-16-35mm-f2f28-gm-ii"
+  },
+  "sony-lens-sel-1635z": {
+    "amount": 176000,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SEL1635Z/"
+  },
+  "sony-lens-sel-1655g": {
+    "amount": 179300,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SEL1655G/"
+  },
+  "sony-lens-sel-1670z": {
+    "amount": 113300,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SEL1670Z/"
+  },
+  "sony-lens-sel-16f18g": {
+    "amount": 714,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 794,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/sony-fe-16mm-f18-g"
+  },
+  "sony-lens-sel-16f28s": {
+    "amount": 95,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 111,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/sony-e-16mm-f-2-8"
+  },
+  "sony-lens-sel-18135": {
+    "amount": 96800,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SEL18135/"
+  },
+  "sony-lens-sel-18200": {
+    "amount": 108900,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SEL18200/"
+  },
+  "sony-lens-sel-18200le": {
+    "amount": 112200,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SEL18200LE/"
+  },
+  "sony-lens-sel-1855": {
+    "amount": 38500,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SEL1855/"
+  },
+  "sony-lens-sel-200600g": {
+    "amount": 332200,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SEL200600G/"
+  },
+  "sony-lens-sel-20f18g": {
+    "amount": 169400,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SEL20F18G/"
+  },
+  "sony-lens-sel-20f28b": {
+    "amount": 234,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 259,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/sony-e-20mm-f-2-8"
+  },
+  "sony-lens-sel-24105g": {
+    "amount": 188100,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SEL24105G/"
+  },
+  "sony-lens-sel-24240": {
+    "amount": 187000,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SEL24240/"
+  },
+  "sony-lens-sel-2450g": {
+    "amount": 849,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 929,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/sony-fe-24-50mm-f-2-8-g"
+  },
+  "sony-lens-sel-2470gm": {
+    "amount": 280500,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SEL2470GM/"
+  },
+  "sony-lens-sel-2470gm2": {
+    "amount": 1849,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 2059,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/sony-fe-24-70mm-f2f28-gm-ii"
+  },
+  "sony-lens-sel-2470z": {
+    "amount": 136400,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SEL2470Z/"
+  },
+  "sony-lens-sel-24f14gm": {
+    "amount": 235400,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SEL24F14GM/"
+  },
+  "sony-lens-sel-24f18z": {
+    "amount": 113300,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SEL24F18Z/"
+  },
+  "sony-lens-sel-24f28g": {
+    "amount": 399,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 489,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/sony-fe-24mm-f-2-8-g"
+  },
+  "sony-lens-sel-2860": {
+    "amount": 66000,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SEL2860/"
+  },
+  "sony-lens-sel-2870": {
+    "amount": 53625,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SEL2870/"
+  },
+  "sony-lens-sel-28702": {
+    "amount": 50,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 134,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/sony-fe-28-70mm-f-3-5-5-6-oss"
+  },
+  "sony-lens-sel-2870gm": {
+    "amount": 3049,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 3089,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/sony-fe-28-70mm-f2-gm"
+  },
+  "sony-lens-sel-28f20": {
+    "amount": 81400,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SEL28F20/"
+  },
+  "sony-lens-sel-30m35": {
+    "amount": 40700,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SEL30M35/"
+  },
+  "sony-lens-sel-35f14gm": {
+    "amount": 237600,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SEL35F14GM/"
+  },
+  "sony-lens-sel-35f14z": {
+    "amount": 180400,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SEL35F14Z/"
+  },
+  "sony-lens-sel-35f18": {
+    "amount": 73700,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SEL35F18/"
+  },
+  "sony-lens-sel-35f18f": {
+    "amount": 110000,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SEL35F18F/"
+  },
+  "sony-lens-sel-35f28z": {
+    "amount": 99000,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SEL35F28Z/"
+  },
+  "sony-lens-sel-400800g": {
+    "amount": 1759,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 2099,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/sony-fe-400-800mm-f-6-3-8-g-oss"
+  },
+  "sony-lens-sel-40f25g": {
+    "amount": 564,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 659,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/sony-fe-40mm-f-2-5-g"
+  },
+  "sony-lens-sel-50f14gm": {
+    "amount": 899,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 1009,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/sony-fe-50mm-f2f14-gm"
+  },
+  "sony-lens-sel-50f14z": {
+    "amount": 218900,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SEL50F14Z/"
+  },
+  "sony-lens-sel-50f18": {
+    "amount": 49500,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SEL50F18/"
+  },
+  "sony-lens-sel-50f18f": {
+    "amount": 48400,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SEL50F18F/"
+  },
+  "sony-lens-sel-50f25g": {
+    "amount": 314,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 399,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/sony-fe-50mm-f-2-5-g"
+  },
+  "sony-lens-sel-50m28": {
+    "amount": 80300,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SEL50M28/"
+  },
+  "sony-lens-sel-55210": {
+    "amount": 46200,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SEL55210/"
+  },
+  "sony-lens-sel-55f18z": {
+    "amount": 130900,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SEL55F18Z/"
+  },
+  "sony-lens-sel-70200g": {
+    "amount": 181500,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SEL70200G/"
+  },
+  "sony-lens-sel-70200g2": {
+    "amount": 10999,
+    "currency": "CNY",
+    "basis": "索尼中国首发建议零售价",
+    "sourceUrl": "https://www.sony.com.cn/content/sonyportal/zh-cn/cms/newscenter/product/2023/20230713-2.html"
+  },
+  "sony-lens-sel-70200gm": {
+    "amount": 330000,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SEL70200GM/"
+  },
+  "sony-lens-sel-70200gm2": {
+    "amount": 2369,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 2699,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/sony-fe-70-200mm-f-2-8-gm-oss-ii"
+  },
+  "sony-lens-sel-70300g": {
+    "amount": 215600,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SEL70300G/"
+  },
+  "sony-lens-sel-70350g": {
+    "amount": 134200,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SEL70350G/"
+  },
+  "sony-lens-sel-814g": {
+    "amount": 9999,
+    "currency": "CNY",
+    "basis": "索尼中国首发建议零售价",
+    "sourceUrl": "https://www.sony.com.cn/content/sonyportal/zh-cn/cms/newscenter/product/2026/20260909-1.html"
+  },
+  "sony-lens-sel-85f14gm": {
+    "amount": 265100,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SEL85F14GM/"
+  },
+  "sony-lens-sel-85f14gm2": {
+    "amount": 1279,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 1539,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/sony-fe-85mm-f-1-4-gm-ii"
+  },
+  "sony-lens-sel-85f18": {
+    "amount": 86900,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SEL85F18/"
+  },
+  "sony-lens-sel-90m28g": {
+    "amount": 166100,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SEL90M28G/"
+  },
+  "sony-lens-sel-p1020g": {
+    "amount": 529,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 619,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/sony-e-pz-10-20mm-f2f4-g"
+  },
+  "sony-lens-sel-p1635g": {
+    "amount": 744,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 894,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/sony-fe-pz-16-35mm-f2f4-g"
+  },
+  "sony-lens-sel-p1650": {
+    "amount": 44000,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SELP1650/"
+  },
+  "sony-lens-sel-p16502": {
+    "amount": 39,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 112,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/sony-e-pz-16-50mm-f-35-56-oss-ii"
+  },
+  "sony-lens-sel-p18105g": {
+    "amount": 82500,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SELP18105G/"
+  },
+  "sony-lens-sel-p18110g": {
+    "amount": 576400,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SELP18110G/"
+  },
+  "sony-lens-sel-p18200": {
+    "amount": 187000,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SELP18200/"
+  },
+  "sony-lens-sel-p28135g": {
+    "amount": 383900,
+    "basis": "索尼日本含税建议零售价",
+    "currency": "JPY",
+    "sourceUrl": "https://www.sony.jp/ichigan/products/SELP28135G/"
+  },
+  "sony-lens-sel2070g": {
+    "amount": 909,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 1009,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/sony-fe-20-70mm-f2f4-g"
+  },
+  "sony-lens-sel50150gm": {
+    "amount": 3369,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 3639,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/sony-fe-50-150mm-f2-gm"
+  },
+  "sony-nex6": {
+    "amount": 244,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 309,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/sony-alpha-nex-6"
+  },
+  "sony-nex7": {
+    "amount": 224,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 284,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/sony-alpha-nex-7"
+  },
+  "sony-rx1": {
+    "amount": 714,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 739,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/sony-rx1"
+  },
+  "sony-rx10": {
+    "amount": 1299,
+    "basis": "DPReview 评测所列美国价格",
+    "currency": "USD",
+    "sourceUrl": "https://www.dpreview.com/reviews/sony-cybershot-dsc-rx10"
+  },
+  "sony-rx100": {
+    "amount": 189,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 589,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/sony-cyber-shot-rx100"
+  },
+  "sony-rx100ii": {
+    "amount": 389,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 549,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/sony-cyber-shot-rx100-ii"
+  },
+  "sony-rx100iii": {
+    "amount": 299,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 769,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/sony-cyber-shot-rx100-mark-iii"
+  },
+  "sony-rx100iv": {
+    "amount": 294,
+    "basis": "MPB 美国站二手挂牌价",
+    "currency": "USD",
+    "maxAmount": 939,
+    "observedOn": "2026-12-01",
+    "sourceUrl": "https://www.mpb.com/en-us/product/sony-cyber-shot-rx100-mark-iv"
+  }
+}

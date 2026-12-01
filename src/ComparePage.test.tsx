@@ -29,7 +29,7 @@ describe('comparison presentation', () => {
   });
 
   it('keeps a single selection useful and presents a path from an empty comparison', () => {
-    expect(render([first], true)).toContain('添加第 2 台对比器材');
+    expect(render([first], true)).toContain('添加第 2 件对比器材');
     expect(render([first], true)).toContain('<th>宽度</th>');
     expect(render([])).toContain('选择器材，开始比较。');
   });

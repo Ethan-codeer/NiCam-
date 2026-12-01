@@ -1,3 +1,4 @@
+import lensRecords from "./lenses.json";
 import digitalCameras from "./digital-cameras.json";
 import expandedBrands from "./expanded-brands.json";
 import type { ReleaseDate } from "./releaseDate";
@@ -8,12 +9,26 @@ export type Camera = {
   megapixels: number | null; width: number | null; height: number | null; depth: number | null;
   description: string; sourceUrl: string; verification: 'verified' | 'pending'; digital?: boolean; specGroups?: SpecGroup[]; releaseDate?: ReleaseDate;
 };
+export type Lens = Omit<Camera, "megapixels" | "width" | "height" | "depth"> & {
+  mount: string; focalLength: string; aperture: string; model?: string;
+};
+export type Equipment = Camera | Lens;
+export const lenses = lensRecords as Lens[];
+export const equipmentUrl = (item: Equipment) => `#/${"mount" in item ? "lens" : "camera"}/${item.id}`;
+export function equipmentMatches(item: Equipment, query: string) {
+  const lens = "mount" in item ? `${item.mount} ${item.model ?? ""}` : "";
+  const brandName = brands.find(brand => brand.id === item.brand)?.name;
+  const normalize = (text: string) => text.normalize("NFKC").toLowerCase().replace(/[\s–—−/\-]+/g, "");
+  return normalize(`${item.name} ${item.brand} ${brandName ?? ""} ${item.format} ${item.year ?? ""} ${lens}`).includes(normalize(query));
+}
 export type Brand = { id: string; name: string; description: string; timeline: { year: number; event: string }[]; sourceUrl: string };
 export type Article = { id: string; title: string; english: string; summary: string; body: string[]; relatedCameraIds: string[]; lab: string | null; sourceUrl: string };
 
 // Dimensions are manufacturer body dimensions in millimetres (width × height × depth).
 // Pending records are editorial seeds awaiting a full field-by-field official-source audit.
 export const cameras: Camera[] = digitalCameras as Camera[];
+
+export const equipment: Equipment[] = [...cameras, ...lenses];
 
 export const brands: Brand[] = [
   ...(expandedBrands as Brand[]),

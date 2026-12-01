@@ -18,11 +18,13 @@ import {
   Grid2X2,
   List,
 } from "lucide-react";
-import { cameras, brands, articles, type Camera } from "./data";
+import { cameras, lenses, equipment, brands, articles } from "./data";
 import Labs from "./Labs";
 import { CameraArt } from "./CameraArt";
+import LensLabels from "./LensLabels";
 import EquipmentCard from "./EquipmentCard";
 import MuseumPages from "./MuseumPages";
+import { exchangeRateSource, referencePrice } from "./referencePrice";
 import CatalogPage from "./CatalogPage";
 import ComparePage from "./ComparePage";
 import { normalizeCompareIds, toggleComparison } from "./compareSelection";
@@ -55,7 +57,7 @@ export default function App() {
       return Array.isArray(parsed)
         ? parsed.filter(
             (id): id is string =>
-              typeof id === "string" && cameras.some((c) => c.id === id),
+              typeof id === "string" && equipment.some((c) => c.id === id),
           )
         : [];
     } catch {
@@ -131,7 +133,7 @@ export default function App() {
   const toggleCompare = (id: string) =>
     setSelection((s) => toggleComparison(s, id));
   const path = route.split("?")[0];
-  const navPath = path.startsWith("/camera/")
+  const navPath = (path.startsWith("/camera/") || path.startsWith("/lens/"))
     ? "/catalog"
     : path.startsWith("/brand/")
       ? "/museum"
@@ -141,11 +143,11 @@ export default function App() {
   const current = paths.find(([, p]) =>
     p === "/" ? navPath === "/" : navPath.startsWith(p),
   );
-  const selected = cameras.filter((c) => selection.includes(c.id));
+  const selected = equipment.filter((c) => selection.includes(c.id));
   const compareIds = normalizeCompareIds(
     new URLSearchParams(route.split("?")[1] || "").get("ids")?.split(",") ?? selection,
   );
-  const compared = compareIds.map(id => cameras.find(camera => camera.id === id)!);
+  const compared = compareIds.map(id => equipment.find(camera => camera.id === id)!);
   useEffect(() => {
     if (path === "/compare" && new URLSearchParams(route.split("?")[1] || "").has("ids")) {
       setSelection(compareIds);
@@ -251,7 +253,7 @@ export default function App() {
               {
                 title: "器材百科",
                 en: "THE COLLECTION",
-                text: "探索数码相机的完整参数，发现每一台相机背后的独特性格。",
+                text: "查阅相机和镜头的详细规格、发布时间与人民币参考价。",
                 icon: CameraIcon,
                 path: "/catalog",
               },
@@ -332,20 +334,25 @@ export default function App() {
         </section>
       </>
     );
-  else if (path === "/catalog")
+  else if (path === "/catalog" || path === "/catalog/lenses")
     content = (
       <CatalogPage
+        key={path}
+        lensCatalog={path === "/catalog/lenses"}
         saved={saved}
         selection={selection}
         toggleSaved={toggleSaved}
         toggleCompare={toggleCompare}
       />
     );
-  else if (path.startsWith("/camera/")) {
-    const c = cameras.find((c) => c.id === path.split("/")[2]);
+  else if (path.startsWith("/camera/") || path.startsWith("/lens/")) {
+    const catalog = path.startsWith("/lens/") ? lenses : cameras;
+    const c = catalog.find((c) => c.id === path.split("/")[2]);
+    const price = referencePrice(c?.id ?? "");
+    const back = path.startsWith("/lens/") ? "#/catalog/lenses" : "#/catalog";
     content = c ? (
       <>
-        <a className="back" href="#/catalog">
+        <a className="back" href={back}>
           ← 返回器材百科
         </a>
         <div className="detail-hero">
@@ -364,8 +371,8 @@ export default function App() {
                 <b>{c.format}</b>
               </div>
               <div>
-                <span>有效像素</span>
-                <b>{val(c.megapixels, " MP")}</b>
+                <span>{"mount" in c ? "镜头卡口" : "有效像素"}</span>
+                <b>{"mount" in c ? c.mount : val(c.megapixels, " MP")}</b>
               </div>
               <div>
                 <span>类型</span>
@@ -380,13 +387,20 @@ export default function App() {
                 ) : formatReleaseDate(c)}</b>
               </div>
             </div>
+            {"mount" in c && <LensLabels lens={c} />}
+            <div className="equipment-price detail-price">
+              <span>人民币参考价</span>
+              <strong>{price.label}</strong>
+              {price.sourceUrl && <a className="source" href={price.sourceUrl} target="_blank" rel="noreferrer">{price.detail} <ArrowUpRight size={13} /></a>}
+              {price.converted && <a className="source" href={exchangeRateSource} target="_blank" rel="noreferrer">汇率来源 <ArrowUpRight size={13} /></a>}
+            </div>
             <div className="actions">
               <button
                 className="button dark"
                 disabled={!selection.includes(c.id) && selection.length >= 3}
                 onClick={() => toggleCompare(c.id)}
               >
-                {selection.includes(c.id) ? "✓ 已加入对比" : selection.length >= 3 ? "对比已满（最多 3 台）" : "+ 加入对比"}
+                {selection.includes(c.id) ? "✓ 已加入对比" : selection.length >= 3 ? "对比已满（最多 3 件）" : "+ 加入对比"}
               </button>
               <button className="button" onClick={() => toggleSaved(c.id)}>
                 <Bookmark size={16} />
@@ -418,22 +432,22 @@ export default function App() {
           >
             设计故事
           </a>
-          <a href="#/catalog">探索相关器材</a>
+          <a href={back}>探索相关器材</a>
         </nav>
         <SpecificationSheet key={c.id} camera={c} />
         <section id="story">
           <span className="eyebrow">DESIGN & PERSPECTIVE</span>
-          <h2>一种观看世界的方式</h2>
+          <h2>{"mount" in c ? "镜头档案" : "一种观看世界的方式"}</h2>
           <p className="reading">
             {c.description}{" "}
-            每一代器材的设计，都回应着摄影者所处的时代。理解它的画幅与机身形态，是理解这种观看方式的起点。具体历史与参数请参阅品牌原始资料。
+            {"mount" in c ? "规格、发布日期及尺寸可查阅档案所列来源。" : "每一代器材的设计，都回应着摄影者所处的时代。理解它的画幅与机身形态，是理解这种观看方式的起点。具体历史与参数请参阅品牌原始资料。"}
           </p>
         </section>
         <section>
           <h2>继续探索</h2>
           <div className="product-grid">
-            {cameras
-              .filter((x) => x.id !== c.id)
+            {catalog
+              .filter((x) => x.id !== c.id && x.brand === c.brand)
               .slice(0, 3)
               .map((x) => (
                 <EquipmentCard
@@ -450,7 +464,7 @@ export default function App() {
       </>
     ) : (
       <div className="empty">
-        未找到这台器材。<a href="#/catalog">返回百科</a>
+        未找到该器材。<a href={back}>返回百科</a>
       </div>
     );
   } else if (path === "/compare") {
@@ -573,7 +587,7 @@ export default function App() {
           "你的收藏保存在当前浏览器中。",
         )}
         <div className="product-grid">
-          {cameras
+          {equipment
             .filter((c) => saved.includes(c.id))
             .map((c) => (
               <EquipmentCard

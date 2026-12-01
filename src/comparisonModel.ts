@@ -1,4 +1,4 @@
-import type { Camera, SpecGroup, SpecRow } from './data';
+import type { Equipment, SpecGroup, SpecRow } from './data';
 
 export type ComparisonCell = SpecRow & { originalGroup: string; originalLabel: string };
 export type SpecificationComparisonRow = { key: string; label: string; cells: (ComparisonCell | null)[] };
@@ -137,7 +137,7 @@ function identity(group: SpecGroup, row: SpecRow) {
 }
 
 /** Union all selected source rows. Repeated fields keep independent occurrences. */
-export function buildSpecificationComparison(cameras: Camera[]): SpecificationComparisonGroup[] {
+export function buildSpecificationComparison(cameras: Equipment[]): SpecificationComparisonGroup[] {
   const groups = new Map<string, SpecificationComparisonGroup>();
   const rows = new Map<string, SpecificationComparisonRow>();
   cameras.forEach((camera, cameraIndex) => {

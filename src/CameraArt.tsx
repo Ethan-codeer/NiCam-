@@ -1,6 +1,8 @@
 import { useState } from "react";
-import type { Camera } from "./data";
+import { Aperture } from "lucide-react";
+import type { Equipment } from "./data";
 import photos from "./photos.json";
+import lensPhotos from "./lens-photos.json";
 
 type Photo = {
   src: string;
@@ -12,9 +14,15 @@ type Photo = {
   height: number;
   note?: string;
 };
-const photoMap: Record<string, Photo> = photos;
+const photoMap: Record<string, Photo> = { ...photos, ...lensPhotos };
 
-export function CameraArt({ camera, large = false }: { camera?: Camera; large?: boolean }) {
+export function CameraArt({ camera, large = false }: { camera?: Equipment; large?: boolean }) {
+  if (camera && "mount" in camera && !photoMap[camera.id]) {
+    return <figure className={"camera-art lens-art " + (large ? "large" : "")}>
+      <Aperture size={large ? 112 : 66} aria-hidden="true" />
+      <figcaption>{camera.mount} · {camera.focalLength} · 镜头示意</figcaption>
+    </figure>;
+  }
   const id = camera?.id || "nikon-z8";
   const name = camera?.name || "Nikon Z 8";
   const photo = photoMap[id];

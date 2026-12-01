@@ -2013,3 +2013,60 @@ input[type="range"] {
 .camera-photo-frame { flex-shrink: 0; }
 .hero-object .camera-art.camera-photo { margin-top: 0; }
 .equipment-card:hover .camera-art.camera-photo { transform: none; }
+
+.tabs a {
+  padding: 12px 0;
+  border-bottom: 2px solid transparent;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.tabs a.active {
+  color: var(--bronze);
+  border-bottom-color: var(--bronze);
+}
+
+.lens-art {
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: .9rem;
+  min-height: 145px;
+  margin: 0;
+  color: #555d50;
+}
+
+.lens-art.large {
+  min-height: 230px;
+}
+
+.lens-art figcaption,
+.compare-price-basis {
+  display: block;
+  font-size: .8rem;
+}
+
+.card-copy .equipment-price {
+  margin-top: .65rem;
+  font-size: .8rem;
+}
+
+.equipment-price strong {
+  margin-inline-start: .4em;
+}
+
+.detail-price {
+  margin-block: 1rem;
+}
+
+.detail-price .source {
+  display: flex;
+  margin-top: .3rem;
+}
+
+.lens-labels {
+  margin-top: .65rem;
+  color: var(--bronze);
+  font-size: .8rem;
+  font-weight: 600;
+}

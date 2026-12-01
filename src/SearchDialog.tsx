@@ -6,7 +6,7 @@ import {
   BookOpen,
   ArrowUpRight,
 } from "lucide-react";
-import { cameras, brands, articles } from "./data";
+import { equipment, equipmentMatches, equipmentUrl, brands, articles } from "./data";
 export default function SearchDialog({
   query,
   setQuery,
@@ -30,7 +30,7 @@ export default function SearchDialog({
           <input
             autoFocus
             aria-label="搜索全站"
-            placeholder="输入相机、品牌或摄影知识…"
+            placeholder="输入相机、镜头、品牌或摄影知识…"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
           />
@@ -42,17 +42,13 @@ export default function SearchDialog({
           <span className="eyebrow">
             {query ? "搜索结果" : "从这里开始探索"}
           </span>
-          {cameras
-            .filter((c) =>
-              `${c.name} ${c.brand} ${c.format}`
-                .toLowerCase()
-                .includes(query.toLowerCase()),
-            )
+          {equipment
+            .filter((item) => equipmentMatches(item, query))
             .slice(0, 5)
             .map((c) => (
               <a
                 key={c.id}
-                href={"#/camera/" + c.id}
+                href={equipmentUrl(c)}
                 onClick={() => setSearchOpen(false)}
               >
                 <CameraIcon size={18} />
@@ -108,11 +104,7 @@ export default function SearchDialog({
               </a>
             ))}
           {query &&
-            !cameras.some((c) =>
-              `${c.name} ${c.brand} ${c.format}`
-                .toLowerCase()
-                .includes(query.toLowerCase()),
-            ) &&
+            !equipment.some((item) => equipmentMatches(item, query)) &&
             !brands.some((b) =>
               `${b.name} ${b.description}`
                 .toLowerCase()

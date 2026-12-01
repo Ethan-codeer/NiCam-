@@ -2,7 +2,7 @@
 
 Explore Beyond the Lens.
 
-摄影百科、原理实验室与品牌博物馆。当前正式目录：**180款数码相机、逐款真实照片、中文分组参数**，另有20篇带实拍图例和练习的摄影课程与三个互动实验。最多三台相机可逐项对比完整规格，支持隐藏相同项。
+摄影百科、原理实验室与品牌博物馆。当前正式目录：**180 款数码相机与 1,026 条佳能、尼康、索尼原厂镜头档案**，另有20篇带实拍图例和练习的摄影课程与三个互动实验。相机与镜头可在同一套器材百科中筛选、搜索和收藏，最多三件器材可逐项对比。价格栏提供人民币参考价及出处。
 
 React / TypeScript / Vite，hash路由支持静态托管。
 
@@ -15,6 +15,7 @@ npm run build
 
 构建输出dist。部署使用ChatGPT Sites，沿用.openai/hosting.json的站点标识和原有访问范围。
 
+- [镜头目录与价格资料](docs/LENS-CATALOG.md)
 - [近期发布机型](docs/UPDATE-RECENT-CAMERAS.md)
 - [三品牌扩充与覆盖清单](docs/UPDATE-PRIORITY-BRANDS.md)
 - [此前更新](docs/UPDATE-110.md)
