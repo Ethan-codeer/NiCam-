@@ -31,6 +31,7 @@ export default function CatalogPage({
 }) {
   const items = lensCatalog ? lenses : cameras;
   const [mount, setMount] = useState("");
+  const [medium, setMedium] = useState("");
   const [brand, setBrand] = useState("");
   const [format, setFormat] = useState("");
   const [kind, setKind] = useState("");
@@ -39,7 +40,7 @@ export default function CatalogPage({
   const [sort, setSort] = useState("new");
   const [catalogQ, setCatalogQ] = useState("");
   const [list, setList] = useState(false);
-  const filterKey = JSON.stringify([brand, format, kind, year, mp, sort, catalogQ, mount]);
+  const filterKey = JSON.stringify([brand, format, kind, year, mp, sort, catalogQ, mount, medium]);
   const [pagination, setPagination] = useState({ key: filterKey, count: 24 });
   const visibleCount = pagination.key === filterKey ? pagination.count : 24;
   if (pagination.key !== filterKey) {
@@ -47,6 +48,7 @@ export default function CatalogPage({
   }
   const reset = () => {
     setBrand("");
+    setMedium("");
     setMount("");
     setFormat("");
     setKind("");
@@ -56,6 +58,7 @@ export default function CatalogPage({
   };
   let filtered = items.filter(
     (c) =>
+      (!medium || ("megapixels" in c && (medium === "film") === (c.digital === false))) &&
       (!brand || c.brand === brand) &&
       (!format || c.format === format) &&
       (!kind || c.type === kind) &&
@@ -100,6 +103,11 @@ export default function CatalogPage({
       </div>
       <div className="filters">
         <SlidersHorizontal size={17} />
+        {!lensCatalog && <select aria-label="成像介质" value={medium} onChange={e => setMedium(e.target.value)}>
+          <option value="">全部相机</option>
+          <option value="digital">数码相机</option>
+          <option value="film">胶片相机</option>
+        </select>}
         <select
           aria-label="品牌"
           value={brand}

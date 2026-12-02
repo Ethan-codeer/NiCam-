@@ -370,10 +370,10 @@ export default function App() {
                 <span>画幅</span>
                 <b>{c.format}</b>
               </div>
-              <div>
+              {("mount" in c || c.digital !== false) && <div>
                 <span>{"mount" in c ? "镜头卡口" : "有效像素"}</span>
                 <b>{"mount" in c ? c.mount : val(c.megapixels, " MP")}</b>
-              </div>
+              </div>}
               <div>
                 <span>类型</span>
                 <b>{c.type}</b>

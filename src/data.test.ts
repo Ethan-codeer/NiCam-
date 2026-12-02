@@ -75,6 +75,14 @@ describe('digital catalog with detailed sourced specifications', () => {
   it('has at least100 distinct cameras, each with an attributed real photo', () => {
     expect(cameras.length).toBeGreaterThanOrEqual(100);
     for (const camera of cameras) {
+      if (camera.digital === false) {
+        expect(camera.megapixels, camera.id).toBeNull();
+        expect(camera.specGroups?.length, camera.id).toBeGreaterThanOrEqual(3);
+        const rows = camera.specGroups!.flatMap(group => group.rows);
+        expect(rows.length, camera.id).toBeGreaterThanOrEqual(8);
+        for (const row of rows) expect(new URL(row.sourceUrl).protocol).toBe('https:');
+        continue;
+      }
       expect(camera.digital, camera.id).toBe(true);
       expect(camera.type, camera.id).not.toMatch(/胶片|film/i);
       expect(camera.specGroups?.length, camera.id).toBeGreaterThanOrEqual(7);

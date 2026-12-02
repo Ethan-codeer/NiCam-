@@ -1068,5 +1068,40 @@
     "date": "2025-08-26",
     "kind": "announcement",
     "sourceUrl": "https://master.hasselblad.com/press/press-releases/2025/hasselblad-introduces-the-x2d-ii-100c-and-xcd-35-100e/"
+  },
+  "leica-q3-43": {
+    "date": "2024-09-26",
+    "kind": "announcement",
+    "sourceUrl": "https://leica-camera.com/en-SE/press/new-leica-q3-43"
+  },
+  "leica-sl3": {
+    "date": "2024-03",
+    "kind": "announcement",
+    "sourceUrl": "https://leica-camera.com/en-US/press/new-leica-sl3"
+  },
+  "panasonic-gh6": {
+    "date": "2022-02",
+    "kind": "announcement",
+    "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+  },
+  "olympus-om5ii": {
+    "date": "2025-06",
+    "kind": "announcement",
+    "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+  },
+  "ricoh-gr-iv": {
+    "date": "2025-08",
+    "kind": "announcement",
+    "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-4/"
+  },
+  "hasselblad-500cm": {
+    "date": "1970",
+    "kind": "release",
+    "sourceUrl": "https://www.hasselblad.com/about/history/500-series/"
+  },
+  "olympus-om1-md": {
+    "date": "1974",
+    "kind": "release",
+    "sourceUrl": "https://www.leitzmuseum.org/CameraMakes/Olympus/74-OM-1-1.html"
   }
 }

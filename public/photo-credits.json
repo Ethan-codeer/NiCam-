@@ -1961,5 +1961,60 @@
     "sourceUrl": "https://www.mpb.com/en-us/product/hasselblad-x2d-ii-100c",
     "width": 2736,
     "height": 1824
+  },
+  "leica-q3-43": {
+    "src": "https://www.mpb.com/media-service/0186515d-e3eb-4acb-9a74-f85cc29e3f34",
+    "author": "MPB",
+    "sourceUrl": "https://www.mpb.com/en-us/product/leica-q3-43",
+    "width": 1696,
+    "height": 1280
+  },
+  "leica-sl3": {
+    "src": "https://www.mpb.com/media-service/a427c86e-8430-49de-8515-dce6a5a06f85",
+    "author": "MPB",
+    "sourceUrl": "https://www.mpb.com/en-us/product/leica-sl3",
+    "width": 1696,
+    "height": 1280
+  },
+  "panasonic-gh6": {
+    "src": "https://www.mpb.com/media-service/46ee5087-fcff-4b2b-9142-eb279342707e",
+    "author": "MPB",
+    "sourceUrl": "https://www.mpb.com/en-us/product/panasonic-lumix-dc-gh6",
+    "width": 1696,
+    "height": 1280
+  },
+  "olympus-om5ii": {
+    "src": "https://www.mpb.com/media-service/dc5bc9c3-b054-45a7-91de-45c253473e36",
+    "author": "MPB",
+    "sourceUrl": "https://www.mpb.com/en-us/product/om-system-om-5-mark-ii",
+    "width": 1696,
+    "height": 1280
+  },
+  "ricoh-gr-iv": {
+    "src": "https://www.mpb.com/media-service/8e40b52b-5082-47ec-9325-ee953284bd1b",
+    "author": "MPB",
+    "sourceUrl": "https://www.mpb.com/en-us/product/ricoh-gr-iv",
+    "width": 2000,
+    "height": 1509
+  },
+  "hasselblad-500cm": {
+    "src": "/cameras/hasselblad-500cm.webp",
+    "author": "Christopher Crouzet",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hasselblad_500_CM_by_Christopher_Crouzet.jpg",
+    "width": 960,
+    "height": 640,
+    "note": "照片中含镜头"
+  },
+  "olympus-om1-md": {
+    "src": "/cameras/olympus-om1-md.webp",
+    "author": "Steve Martin",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Olympus_OM-1_MD_Chrome.jpg",
+    "width": 709,
+    "height": 609,
+    "note": "照片中含镜头"
   }
 }

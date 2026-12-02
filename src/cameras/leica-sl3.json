@@ -1,0 +1,502 @@
+{
+  "id": "leica-sl3",
+  "name": "Leica SL3",
+  "brand": "leica",
+  "year": null,
+  "format": "全画幅",
+  "type": "无反相机",
+  "megapixels": 60.3,
+  "width": null,
+  "height": null,
+  "depth": null,
+  "description": "采用 L 卡口与 60 MP 级背照式传感器。",
+  "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification",
+  "verification": "verified",
+  "digital": true,
+  "specGroups": [
+    {
+      "id": "g1",
+      "title": "其他规格",
+      "rows": [
+        {
+          "label": "Camera-Type",
+          "value": "Mirrorless full-frame system camera",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        },
+        {
+          "label": "Buffer",
+          "value": "8 GB",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        },
+        {
+          "label": "Operating conditions",
+          "value": "-10 °C to +40 °C",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        },
+        {
+          "label": "35mm: JPG",
+          "value": "L 9520 x 6336 60.3 MP, M 7392 x 4928 36.4 MP, S 5280 x 3504 18.5 MP",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        },
+        {
+          "label": "35mm: DNG",
+          "value": "L 9520 x 6336 60.3 MP, M 7404 x 4928 36.5 MP, S 5288 x 3518 18.6 MP",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        },
+        {
+          "label": "APS-C: JPG",
+          "value": "L 6256 x 4160 26.0 MP, M 4864 x 3232 15.7 MP, S 3472 x 2304 8.0 MP",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        },
+        {
+          "label": "APS-C: DNG",
+          "value": "L 6256 x 4168 26.1 MP, M 4868 x 3242 15.8 MP, S 3476 x 2314 8.0 MP",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        },
+        {
+          "label": "DNG™:",
+          "value": "approx. 70 MB, depending on resolution and image content",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        },
+        {
+          "label": "JPG:",
+          "value": "depending on resolution and image content",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        },
+        {
+          "label": "DNG™:",
+          "value": "14 bit (12 bit also possible depending on the continuous shooting mode)",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        },
+        {
+          "label": "JPG:",
+          "value": "8 bit",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        },
+        {
+          "label": "Photo:",
+          "value": "sRGB",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        },
+        {
+          "label": "Cine-mode:",
+          "value": "M",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        },
+        {
+          "label": "C8K (17:9)",
+          "value": "8192 x 4320",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        },
+        {
+          "label": "8K (16:9)",
+          "value": "7680 x 4320",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        },
+        {
+          "label": "C4K (17:9)",
+          "value": "4096 x 2160",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        },
+        {
+          "label": "4K (16:9)",
+          "value": "3840 x 2160",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        },
+        {
+          "label": "Full HD (16:9)",
+          "value": "1920 x 1080",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        },
+        {
+          "label": "MOV C8K (recording on SD)",
+          "value": "29.97 fps C8K 4:2:0 / 10 bit h.265 L-GOP 300 Mbps 25.00 fps C8K 4:2:0 / 10 bit h.265 L-GOP 300 Mbps 24.00 fps C8K 4:2:0 / 10 bit h.265 L-GOP 300 Mbps 23.98 fps C8K 4:2:0 / 10 bit h.265 L-GOP 300 Mbps",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        },
+        {
+          "label": "MOV 8K (recording on SD)",
+          "value": "29.97 fps 8K 4:2:0 / 10 bit h.265 L-GOP 300 Mbps 25.00 fps 8K 4:2:0 / 10 bit h.265 L-GOP 300 Mbps 24.00 fps 8K 4:2:0 / 10 bit h.265 L-GOP 300 Mbps 23.98 fps 8K 4:2:0 / 10 bit h.265 L-GOP 300 Mbps",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        },
+        {
+          "label": "MOV C4K",
+          "value": "59.94 fps 4:2:2 / 10 bit (SD & HDMI) h.264 ALL-I 600 Mbps 50.00 fps 4:2:2 / 10 bit (SD & HDMI) h.264 ALL-I 600 Mbps 48.00 fps 4:2:2 / 10 bit (SD) h.264 ALL-I 600 Mbps 24.00 fps 4:2:2 / 10 bit (HDMI) h.264 ALL-I 600 Mbps 47.95 fps 4:2:2 / 10 bit (SD) h.264 ALL-I 600 Mbps 23.98 fps 4:2:2 / 10 bit (HDMI) h.264 ALL-I 600 Mbps 29.97 fps 4:2:2 / 10 bit (SD& HDMI) h.264 ALL-I 400 Mbps 25.00 fps 4:2:2 / 10 bit (SD& HDMI) h.264 ALL-I 400 Mbps 24.00 fps 4:2:2 / 10 bit (SD& HDMI) h.264 ALL-I 400 Mbps 23.98 fps 4:2:2 / 10 bit (SD& HDMI) h.264 ALL-I 400 Mbps",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        },
+        {
+          "label": "MOV 4K",
+          "value": "59.94 fps 4:2:2 / 10 bit (SD & HDMI) h. 264 ALL-I 600 Mbps 50.00 fps 4:2:2 / 10 bit (SD & HDMI) h. 264 ALL-I 600 Mbps 48.00 fps 4:2:2 / 10 bit (SD) h. 264 ALL-I 600 Mbps 24.00 fps 4:2:2 / 10 bit (HDMI) h. 264 ALL-I 600 Mbps 47.95 fps 4:2:2 / 10 bit (SD) h. 264 ALL-I 600 Mbps 23.98 fps 4:2:2 / 10 bit (HDMI) h. 264 ALL-I 600 Mbps 29.97 fps 4:2:2 / 10 bit (SD & HDMI) h. 264 ALL-I 400 Mbps 25.00 fps 4:2:2 / 10 bit (SD & HDMI) h. 264 ALL-I 400 Mbps 24.00 fps 4:2:2 / 10 bit (SD & HDMI) h. 264 ALL-I 400 Mbps 23.98 fps 4:2:2 / 10 bit (SD & HDMI) h. 264 ALL-I 400 Mbps",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        },
+        {
+          "label": "MOV FHD",
+          "value": "119.88 fps 4:2:2 / 10 bit (SD & HDMI) h.264 ALL-I 400 Mbps 100.00 fps 4:2:2 / 10 bit (SD & HDMI) h.264 ALL-I 400 Mbps 59.94 fps 4:2:2 / 10 bit (SD & HDMI) h.264 ALL-I 200 Mbps 50.00 fps 4:2:2 / 10 bit (SD & HDMI) h.264 ALL-I 200 Mbps 48.00 fps 4:2:2 / 10 bit (SD) h.264 ALL-I 200 Mbps 24.00 fps 4:2:2 / 10 bit (HDMI) 47.95 fps 4:2:2 / 10 bit (SD) h.264 ALL-I 200 Mbps 23.98 fps 4:2:2 / 10 bit (HDMI) 29.97 fps 4:2:2 / 10 bit (SD & HDMI) h.264 ALL-I 200 Mbps 25.00 fps 4:2:2 / 10 bit (SD & HDMI) h.264 ALL-I 200 Mbps 24.00 fps 4:2:2 / 10 bit (SD & HDMI) h.264 ALL-I 200 Mbps 23.98 fps 4:2:2 / 10 bit (SD & HDMI) h.264 ALL-I 200 Mbps",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        },
+        {
+          "label": "MOV FHD Slow Motion",
+          "value": "Sensor: 119.88 fps Recording/output: 29.97 fps 4:2:0 / 10 bit (SD & HDMI) h.265 L-GOP 100 Mbps Sensor: 100.00 fps Recording/output: 25.00 fps 4:2:0 / 10 bit (SD & HDMI) h.265 L-GOP 100 Mbps",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        },
+        {
+          "label": "MOV C4K ProRes",
+          "value": "59,94 B/s 422HQ ProRes 1944 Mbps 50,00 B/s 422HQ ProRes 1622 Mbps 29,97 B/s 422HQ ProRes 972 Mbps 25,00 B/s 422HQ ProRes 811 Mbps 24,00 B/s 422HQ ProRes 779 Mbps 23,98 B/s 422HQ ProRes 778 Mbps",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        },
+        {
+          "label": "MOV C6K ProRes",
+          "value": "29,97 B/s 422HQ ProRes 1939 Mbps 25,00 B/s 422HQ ProRes 1618 Mbps 24,00 B/s 422HQ ProRes 1553 Mbps 23,98 B/s 422HQ ProRes 1551 Mbps",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        },
+        {
+          "label": "MOV FHD ProRes",
+          "value": "59,94 B/s 422HQ ProRes 454 Mbps 50,00 B/s 422HQ ProRes 378 Mbps 29,97 B/s 422HQ ProRes 227 Mbps 25,00 B/s 422HQ ProRes 189 Mbps 24,00 B/s 422HQ ProRes 182 Mbps 23,98 B/s 422HQ ProRes 181 Mbps",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        },
+        {
+          "label": "MP4 8K (recording on SD)",
+          "value": "29.97 fps 8K 4:2:0 / 10 bit h.265 L-GOP 300 Mbps 25.00 fps 8K 4:2:0 / 10 bit h.265 L-GOP 300 Mbps 23.98 fps 8K 4:2:0 / 10 bit h.265 L-GOP 300 Mbps",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        },
+        {
+          "label": "MP4 4K",
+          "value": "59.94 fps 4:2:0 / 10 bit (SD & HDMI) h.265 L-GOP 100 Mbps 50.00 fps 4:2:0 / 10 bit (SD & HDMI) h.265 L-GOP 100 Mbps 29.97 fps 4:2:0 / 8 bit (SD & HDMI) h.264 L-GOP 100 Mbps 25.00 fps 4:2:0 / 8 bit (SD & HDMI) h.264 L-GOP 100 Mbps 23.98 fps 4:2:0 / 8 bit (SD & HDMI) h.264 L-GOP 100 Mbps",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        },
+        {
+          "label": "MP4 FHD",
+          "value": "59.94 fps 4:2:0 / 8 bit (SD & HDMI) h.264 L-GOP 28 Mbps 50.00 fps 4:2:0 / 8 bit (SD & HDMI) h.264 L-GOP 28 Mbps 29.97 fps 4:2:0 / 8 bit (SD & HDMI) h.264 L-GOP 20 Mbps 25.00 fps 4:2:0 / 8 bit (SD & HDMI) h.264 L-GOP 20 Mbps 23.98 fps 4:2:0 / 8 bit (SD & HDMI) h.264 L-GOP 24 Mbps",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        },
+        {
+          "label": "Picture Series",
+          "value": "2 fps, 14 bit, AF, Mechanical or Electric Shutter, AFc, even if AFs or Intelligent AF is selected 4 fps, 14 bit, AF, mechanical or electric shutter, AFc, even if AFs or Intelligent AF is selected 5 fps, 14 bit, AF, mechanical or electric shutter, AFc, even if AFs or Intelligent AF is selected 6 fps, 14 bit, AF*, mechanical or electric shutter, no refocusing 7 fps, 14 bit, AF*, mechanical or electric shutter, no refocusing 9 fps, 14 bit, AF*, electric shutter, no refocusing 15 fps, 14 bit, AF*, electric shutter, no refocusing * Automatic settings (exposure settings in the operating modes P/A/S, automatic white balance and autofocus) are determined before the first shot and apply to all subsequent shots in the series.",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        },
+        {
+          "label": "Work area",
+          "value": "Lens-dependent",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        },
+        {
+          "label": "Auto bracketing",
+          "value": "3 or 5 exposures, gradations between exposures up to 3 EV, in 1/3 EV steps, optional additional exposure compensation: up to ±3 EV",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        },
+        {
+          "label": "Loudspeaker",
+          "value": "Mono internal + headphone output 3.5 mm jack stereo",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        },
+        {
+          "label": "WLAN",
+          "value": "The \"Leica FOTOS\" app is required to use the WLAN function. Available in the Apple App Store™ or in the Google Play Store™. EU/US/CN, IEEE802.11b/g/n, 2.4 GHz, channel 1-11 (2412-2462 MHz) EU/US/CN, Client mode, (for indoor use only) IEEE802.11a/n/ac, 5 GHz, channel 36-64 (5180-5320 MHz) EU/US/CN, Access point + client mode, IEEE802.11a/n/ac, channel 149-165 (5745-5825 MHz) JP, Access point + client mode, (for indoor use only) IEEE802.11a/n/ac, 5 GHz, channel 36-48 (5180-5240 MHz) JP, client mode, (for indoor use only) IEEE802.11a/n/ac, channel 52-144 (5260-5720 MHz)",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        },
+        {
+          "label": "GPS",
+          "value": "Can be activated via the Leica FOTOS app, not available everywhere due to country-specific legislation. Data is written to the Exif header of the image files.",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        },
+        {
+          "label": "Menu languages",
+          "value": "English, German, French, Italian, Spanish, Portuguese, Russian, Japanese, Simplified Chinese, Traditional Chinese, Korean",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        },
+        {
+          "label": "Dual charger (Leica BC-SCL6)",
+          "value": "(optionally available) Input: DC voltage 5 V/3 A, 9 V/3 A, automatic switching; Output: DC voltage 8.4 V, 850 mA/1000 mA; Manufacturer: Salom Electric (Xiamen) Co., Ltd., made in China",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "title": "镜头与机身",
+      "rows": [
+        {
+          "label": "Dimensions (WxHxD)",
+          "value": "141.2 x 108 x 84.6 mm",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        },
+        {
+          "label": "重量",
+          "value": "Approx. 769 g (without battery, SD card, camera bayonet cover)",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        },
+        {
+          "label": "Material",
+          "value": "All-metal housing: magnesium and aluminum, synthetic leather cover, protected against splash water according to IEC standard 60529 (protection class IP54)",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        },
+        {
+          "label": "镜头卡口",
+          "value": "Leica L bayonet with contact strip for communication between lens and camera",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        },
+        {
+          "label": "Tripod thread",
+          "value": "A 1/4 DIN 4503 (1/4\") stainless steel in the base",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "title": "传感器与防抖",
+      "rows": [
+        {
+          "label": "Sensor-size",
+          "value": "CMOS sensor, 60.3 MP (effective)",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        },
+        {
+          "label": "图像处理器",
+          "value": "Leica Maestro series (Maestro IV)",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        },
+        {
+          "label": "Image stabilization",
+          "value": "5-axis image stabilization",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        },
+        {
+          "label": "Filter",
+          "value": "RGB color filter, UV/IR filter, no low-pass filter",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        }
+      ]
+    },
+    {
+      "id": "g4",
+      "title": "照片与存储",
+      "rows": [
+        {
+          "label": "存储介质",
+          "value": "UHS-II (recommended), UHS-I, SD/SDHC/SDXC card + CFexpress card type B (recommended)",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        },
+        {
+          "label": "File formats",
+          "value": "Photo: DNG™ (raw data), DNG + JPG, JPG (DCF 2.0, Exif 2.31) Video: MP4 h.265 AAC 48 kHz/16 bit h.264 AAC 48 kHz/16 bit MOV: h.265 LPCM 48 kHz/24 bit h.264 LPCM 48 kHz/24 bit ProRes LPCM 48 kHz/24 bit",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        }
+      ]
+    },
+    {
+      "id": "g5",
+      "title": "连接与电源",
+      "rows": [
+        {
+          "label": "Interfaces",
+          "value": "ISO accessory shoe with additional control contacts Timecode interface HDMI socket 2.1 Type A USB 3.1 Gen1 Type-C Audio output 3.5 mm/audio input 3.5 mm Communication interface in the base cover for multifunctional handle",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        },
+        {
+          "label": "Bluetooth",
+          "value": "Bluetooth 5.0 LE: Kanal 0-39 (2402-2480 MHz)",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        },
+        {
+          "label": "Rechargeable battery (Leica BP-SCL6)",
+          "value": "Lithium-ion battery, rated voltage 7.2 V (DC); capacity 2200 mAh (min.), 260 shots (according to CIPA standard), 1350 shots (according to CIPA standard with adjusted shooting cycle*) with display/AF auto off = 5 s); Factory: Panasonic Energy (Wuxi) Co. Ltd, manufactured in China",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        },
+        {
+          "label": "USB-C power supply unit (Leica ACA-SCL6)",
+          "value": "(optionally available) Input: AC voltage 100-240 V, 50/60 Hz, 0.25 A, automatic switching; Output: DC voltage 5 V/9 V, 3 A; Manufacturer: Salom Electric (Xiamen) Co, Ltd, made in China",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        },
+        {
+          "label": "Charging via USB",
+          "value": "During operation: 9 V/3 A (min. 27 W) When the camera is switched off: 5 V/1500 mA (2.5 W or more)",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        }
+      ]
+    },
+    {
+      "id": "g6",
+      "title": "视频与音频",
+      "rows": [
+        {
+          "label": "Video:",
+          "value": "max. length depending on ambient temperature and available storage space",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        },
+        {
+          "label": "Video:",
+          "value": "Rec. 709/Rec. 2020 (HLG/L-Log)",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        },
+        {
+          "label": "Video-mode:",
+          "value": "P - A - S - M",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        },
+        {
+          "label": "MOV C8K (HDMI output without HLG/L-Log and without recording to SD)",
+          "value": "29.97 fps 8K 4:2:0 / 8 bit h.265 L-GOP 300 Mbps 25.00 fps 8K 4:2:0 / 8 bit h.265 L-GOP 300 Mbps 24.00 fps 8K 4:2:0 / 8 bit h.265 L-GOP 300 Mbps 23.98 fps 8K 4:2:0 / 8 bit h.265 L-GOP 300 Mbps",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        },
+        {
+          "label": "MOV C8K (HDMI output with HLG/L-Log or during recording on SD)",
+          "value": "29.97 fps C4K 4:2:2 / 10 bit h.265 L-GOP 300 Mbps 25.00 fps C4K 4:2:2 / 10 bit h.265 L-GOP 300 Mbps 24.00 fps C4K 4:2:2 / 10 bit h.265 L-GOP 300 Mbps 23.98 fps C4K 4:2:2 / 10 bit h.265 L-GOP 300 Mbps",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        },
+        {
+          "label": "MOV 8K (HDMI output without HLG/L-Log and without recording to SD)",
+          "value": "29.97 fps 8K 4:2:0 / 8 bit h.265 L-GOP 300 Mbps 25.00 fps 8K 4:2:0 / 8 bit h.265 L-GOP 300 Mbps 24.00 fps 8K 4:2:0 / 8 bit h.265 L-GOP 300 Mbps 23.98 fps 8K 4:2:0 / 8 bit h.265 L-GOP 300 Mbps",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        },
+        {
+          "label": "MOV 8K (HDMI output with HLG/L-Log or during recording on SD)",
+          "value": "29.97 fps 4K 4:2:2 / 8 bit h.265 L-GOP 300 Mbps 25.00 fps 4K 4:2:2 / 8 bit h.265 L-GOP 300 Mbps 24.00 fps 4K 4:2:2 / 8 bit h.265 L-GOP 300 Mbps 23.98 fps 4K 4:2:2 / 8 bit h.265 L-GOP 300 Mbps",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        },
+        {
+          "label": "MP4 8K (HDMI output without recording to SD)",
+          "value": "29.97 fps 8K 4:2:0 / 8 bit h.265 L-GOP 300 Mbps 25.00 fps 8K 4:2:0 / 8 bit h.265 L-GOP 300 Mbps 23.98 fps 8K 4:2:0 / 8 bit h.265 L-GOP 300 Mbps",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        },
+        {
+          "label": "MP4 8K (HDMI output during recording to SD)",
+          "value": "29.97 fps 4K 4:2:2 / 10 bit h.265 L-GOP 300 Mbps 25.00 fps 4K 4:2:2 / 10 bit h.265 L-GOP 300 Mbps 23.98 fps 4K 4:2:2 / 10 bit h.265 L-GOP 300 Mbps",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        },
+        {
+          "label": "Video Gamma",
+          "value": "Rec. 709, L-Log Rec. 2020, HLG Rec. 2020, further information can be found in the \"L-Log Reference Manual\" for download on the Leica website.",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        },
+        {
+          "label": "Microphone",
+          "value": "Stereo internal + microphone input 3.5 mm stereo jack",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        }
+      ]
+    },
+    {
+      "id": "g7",
+      "title": "取景与显示",
+      "rows": [
+        {
+          "label": "Viewfinder (EVF)",
+          "value": "Resolution: 5,760,000 pixels (dots), 60 fps or 120 fps, magnification: approx. 0.76x with aspect ratio 3:2 / approx. 0.78x with aspect ratio 4:3, image coverage: 100 %, exit pupil position: 21 mm, adjustable from -4 dpt to +2 dpt, with eye sensor for automatic switching between viewfinder and monitor, time delay 0.005 s",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        },
+        {
+          "label": "Monitor",
+          "value": "3.2\" (backlight LED) with anti-fingerprint and anti-scratch coating, 2,332,800 pixels (dots), 3:2 format, touch display",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        },
+        {
+          "label": "Top display",
+          "value": "1.28\" highly reflective transflective monochrome LCD, 128 x 128 pixels, viewing angle 120°; anti-fingerprint coating",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        }
+      ]
+    },
+    {
+      "id": "g8",
+      "title": "对焦与拍摄",
+      "rows": [
+        {
+          "label": "Shutter type",
+          "value": "Electronically controlled focal plane shutter/electronic shutter",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        },
+        {
+          "label": "Shutter speeds",
+          "value": "Mech. Shutter: 60 m to 1/8000 s Electric shutter function: 60 s to 1/16000 s Flash synchronization: up to 1/200 s",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        },
+        {
+          "label": "Shutter button",
+          "value": "Two-stage (1st stage: activation of the camera electronics including autofocus and exposure metering; 2nd stage: shutter release)",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        },
+        {
+          "label": "Focus mode",
+          "value": "Automatic or manual With manual setting: optional magnifying glass function (auto magnification) and edge marking (focus peaking) available as focusing aids",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        },
+        {
+          "label": "Autofocus system",
+          "value": "Hybrid AF by combining contrast measurement, depth map and phase comparison measurement with AF measuring points in the sensor.",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        },
+        {
+          "label": "Autofocus modes",
+          "value": "Intelligent AF (automatically refocuses as soon as something changes in the scene), AFs, AFc, AF setting can be saved, optional touch AF",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        },
+        {
+          "label": "Autofocus metering methods",
+          "value": "Multi-field, spot (movable), field (movable and scalable), zone (movable and scalable), tracking, person detection, animal (beta)",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        },
+        {
+          "label": "Autofocus metering areas",
+          "value": "315",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        },
+        {
+          "label": "Flash unit connection",
+          "value": "About accessory shoe",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        },
+        {
+          "label": "Flash sync speed",
+          "value": "1/200 s, slower shutter speeds can be used, if the sync speed falls below: with HSS-compatible Leica flash units, automatic switchover to TTL linear flash mode",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        },
+        {
+          "label": "Flash metering",
+          "value": "Using center-weighted TTL pre-flash metering with Leica flash units (SF 26, SF 40, SF 58, SF 60, SF 64) or system-compatible flash units, SF C1 remote flash control",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        },
+        {
+          "label": "Flash exposure compensation",
+          "value": "SF 40: ±2 EV in 1/2 EV steps SF 60: ±2 EV in 1/3 EV steps",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        }
+      ]
+    },
+    {
+      "id": "g9",
+      "title": "曝光与色彩",
+      "rows": [
+        {
+          "label": "Exposure metering",
+          "value": "TTL (exposure metering through the lens)",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        },
+        {
+          "label": "Exposure metering methods",
+          "value": "Spot, center emphasized, bright areas emphasized, multi-field",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        },
+        {
+          "label": "Exposure modes",
+          "value": "Program automatic (P) Aperture priority (A): manual setting of the aperture Shutter priority (S): manual setting of the shutter speed Manual (M): manual setting of shutter speed and aperture",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        },
+        {
+          "label": "曝光补偿",
+          "value": "±3 EV in 1/3 EV steps or 1/2 EV steps",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        },
+        {
+          "label": "ISO sensitivity range",
+          "value": "Auto ISO: Photo ISO 100-ISO 100 000 Auto ISO: Video ISO 100-ISO 100 000 Auto ISO: Video L-Log/HLG ISO 400-ISO 100 000 Manual: Photo ISO 50-ISO 100 000 Manual: Video ISO 50-ISO 100 000 Manual: Video L-Log/HLG ISO 50-ISO 100 000",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        },
+        {
+          "label": "白平衡",
+          "value": "Automatic (Auto), presets (Sunny, Cloudy, Shade, Tungsten, HMI, Fluorescent (warm), Fluorescent (cool), Flash), manual measurement (gray card (pipette), gray card), manual color temperature setting (color temperature, 2000 K to 11500 K)",
+          "sourceUrl": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-black/technical-specification"
+        }
+      ]
+    }
+  ]
+}

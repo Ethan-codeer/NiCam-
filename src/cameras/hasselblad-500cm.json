@@ -1,0 +1,91 @@
+{
+  "id": "hasselblad-500cm",
+  "name": "Hasselblad 500C/M",
+  "brand": "hasselblad",
+  "year": null,
+  "format": "6×6 cm 胶片",
+  "type": "中画幅胶片单反",
+  "megapixels": null,
+  "width": null,
+  "height": null,
+  "depth": null,
+  "description": "可交换后背、取景器与对焦屏的 V 系统机械单反。",
+  "sourceUrl": "https://kameramuseum.de/objekte/hasselblad-hasselblad-500-cm/",
+  "verification": "pending",
+  "digital": false,
+  "specGroups": [
+    {
+      "id": "g1",
+      "title": "胶片与系统",
+      "rows": [
+        {
+          "label": "胶片规格",
+          "value": "120／220 卷片，视后背而定",
+          "sourceUrl": "https://kameramuseum.de/objekte/hasselblad-hasselblad-500-cm/"
+        },
+        {
+          "label": "底片画幅",
+          "value": "6×6 cm",
+          "sourceUrl": "https://kameramuseum.de/objekte/hasselblad-hasselblad-500-cm/"
+        },
+        {
+          "label": "胶片后背",
+          "value": "可更换",
+          "sourceUrl": "https://kameramuseum.de/objekte/hasselblad-hasselblad-500-cm/"
+        },
+        {
+          "label": "镜头卡口",
+          "value": "哈苏 V 系统 C 型卡口",
+          "sourceUrl": "https://kameramuseum.de/objekte/hasselblad-hasselblad-500-cm/"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "title": "快门与曝光",
+      "rows": [
+        {
+          "label": "快门类型",
+          "value": "镜间机械快门",
+          "sourceUrl": "https://kameramuseum.de/objekte/hasselblad-hasselblad-500-cm/"
+        },
+        {
+          "label": "最高快门速度",
+          "value": "1/500 秒，视镜头而定",
+          "sourceUrl": "https://kameramuseum.de/objekte/hasselblad-hasselblad-500-cm/"
+        },
+        {
+          "label": "曝光控制",
+          "value": "手动",
+          "sourceUrl": "https://kameramuseum.de/objekte/hasselblad-hasselblad-500-cm/"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "title": "取景与对焦",
+      "rows": [
+        {
+          "label": "默认取景方式",
+          "value": "腰平取景",
+          "sourceUrl": "https://kameramuseum.de/objekte/hasselblad-hasselblad-500-cm/"
+        },
+        {
+          "label": "取景器",
+          "value": "可更换",
+          "sourceUrl": "https://kameramuseum.de/objekte/hasselblad-hasselblad-500-cm/"
+        },
+        {
+          "label": "对焦方式",
+          "value": "手动",
+          "sourceUrl": "https://kameramuseum.de/objekte/hasselblad-hasselblad-500-cm/"
+        },
+        {
+          "label": "对焦屏",
+          "value": "可更换",
+          "sourceUrl": "https://kameramuseum.de/objekte/hasselblad-hasselblad-500-cm/"
+        }
+      ]
+    }
+  ]
+}

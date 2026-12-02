@@ -1,0 +1,342 @@
+{
+  "id": "ricoh-gr-iv",
+  "name": "Ricoh GR IV",
+  "brand": "ricoh",
+  "year": null,
+  "format": "APS-C",
+  "type": "固定镜头相机",
+  "megapixels": 25.74,
+  "width": null,
+  "height": null,
+  "depth": null,
+  "description": "采用等效 28 mm 固定镜头的便携相机。",
+  "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-4/spec/",
+  "verification": "verified",
+  "digital": true,
+  "specGroups": [
+    {
+      "id": "g1",
+      "title": "镜头与机身",
+      "rows": [
+        {
+          "label": "镜头结构",
+          "value": "7 elements in 5 groups (3 aspherical lens elements)",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-4/spec/"
+        },
+        {
+          "label": "Focus Range (From lens face)",
+          "value": "Normal: Approx. 0.1m～∞, Macro Mode: Approx. 0.06m～0.15m",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-4/spec/"
+        },
+        {
+          "label": "Lens adapter pin",
+          "value": "Available",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-4/spec/"
+        },
+        {
+          "label": "尺寸",
+          "value": "Approx. 109.4(W)×61.1(H)×32.7(D)mm (excluding protrusions) Lens part：31.3(D)mm Body part：24.5(D)mm",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-4/spec/"
+        },
+        {
+          "label": "重量",
+          "value": "Approx. 262g (Included dedicated battery and SD memory card), Approx. 228g (Body only)",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-4/spec/"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "title": "其他规格",
+      "rows": [
+        {
+          "label": "焦距与光圈",
+          "value": "18.3mm　(Approx. 28mm in 35mm equivalent focal length), F2.8～F16",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-4/spec/"
+        },
+        {
+          "label": "Still Image",
+          "value": "File Format: RAW (DNG) 14bit,  JPEG (Exif 2.3), DCF2.0 compliant Color Space: sRGB、AdobeRGB Recorded Pixels： 【3:2】L(26M:6192x4128),M(16M:4944x3296),S(8.2M:3504x2336),XS(2.5M:1920x1280), 【4:3】L(23M:5504x4128),M(15M:4400x3296),S(7.3M:3120x2336),XS(2.8M:1920x1440), 【1:1】L(17M:4128x4128),M(11M:3296x3296),S(5.5M:2336x2336),XS(1.6M:1280x1280), 【16:9】L(22M:6192x3480),M(14M:4944x2784),S(6.9M:3504x1968),XS(2.1M:1920x1080)",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-4/spec/"
+        },
+        {
+          "label": "类型",
+          "value": "Hybrid AF (Image plane phase-matching and Contrast detection)",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-4/spec/"
+        },
+        {
+          "label": "Full Press Snap",
+          "value": "Performs shooting by focusing at the Snap distance with a single press of the Shutter Release Button or a touch of the LCD Monitor",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-4/spec/"
+        },
+        {
+          "label": "Face/Eye Detection",
+          "value": "ON, Use only in Auto-area, OFF",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-4/spec/"
+        },
+        {
+          "label": "EV Compensation",
+          "value": "Still Image: ±5EV, 1/3EV steps, Movie: ±2EV, 1/3EV steps",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-4/spec/"
+        },
+        {
+          "label": "Fine Adjustment",
+          "value": "Adjustable ±14 steps on A-B axis or G-M axis",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-4/spec/"
+        },
+        {
+          "label": "Crop",
+          "value": "OFF,35mm,50mm",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-4/spec/"
+        },
+        {
+          "label": "Image Control",
+          "value": "Standard, Vivid, Monotone, Soft Monotone, Hard Monotone, Hi-Contrast B&W, Negative Film,Positive Film, Cinema (Yellow), Cinema (Green), Bleach Bypass, Retro, Cross Processing, HDR Tone, Custom1, Custom2, Custom3 Adjust parameters: Saturation, Hue, High/Low Key Adjustment, Contrast, Contrast (Highlight), Contrast (Shadow), Sharpness, Shading, Clarity, Toning, Filter Effect, Grain Effect, HDR Tone Level, Color Tone (Adjust parameter varies depending on the selected image setting)",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-4/spec/"
+        },
+        {
+          "label": "Dynamic Range Correction",
+          "value": "Highlight Correction, Shadow Correction",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-4/spec/"
+        },
+        {
+          "label": "Noise Reduction",
+          "value": "Slow Shutter Speed Noise Reduction, High-ISO Noise Reduction",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-4/spec/"
+        },
+        {
+          "label": "Horizon Correction",
+          "value": "SR On: correction up to 1 degrees, SR Off: correction up to 1.5 degrees",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-4/spec/"
+        },
+        {
+          "label": "Playback View",
+          "value": "Single frame,  Multi-image (20, 48 frames), Display magnification (up to 16x, 100% view and Quick Zoom view  available), Histogram (Y histogram, RGB histogram), Grid display (3x3 Grid, 4x4 Grid), Bright area warning, Auto Image Rotation, Folder display, Calendar Filmstrip Display",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-4/spec/"
+        },
+        {
+          "label": "Edit",
+          "value": "Delete, Protect, Image Rotation, Image Copy, File Transfer, Resize, Cropping (Aspect ratio and Slant adjustment available), Levels Adjustment, White Balance Adjustment, Color Moiré Correction, Movie Edit (Cut), Movie Edit (Divide), Save Movie Frame as Image",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-4/spec/"
+        },
+        {
+          "label": "类型",
+          "value": "3.0 inch TFT color LCD (aspect ratio 3:2)、Approx. 1037K dots, Wide viewing angle, Air-gapless tempered glass",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-4/spec/"
+        },
+        {
+          "label": "Touch Screen",
+          "value": "Capacitive sensing method",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-4/spec/"
+        },
+        {
+          "label": "Adjustments",
+          "value": "Brightness, Saturation, Blue/Amber, Green/Magenta, Outdoor View Setting: Auto, Manual(±2 Steps)",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-4/spec/"
+        },
+        {
+          "label": "Standards",
+          "value": "2.4GHz : IEEE802.11 b/g/n/ax 5.2GHz : IEEE802.11 a/n/ac/ax (Not supported in some regions) 5.8GHz : IEEE802.11 a/n/ac/ax (Not supported in some regions)",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-4/spec/"
+        },
+        {
+          "label": "Operating frequency band range",
+          "value": "2.4GHz : 2400MHz to 2483.5MHz 5.2GHz : 5150MHz to 5250MHz  (Not supported in some regions) 5.8GHz : 5725MHz to 5850MHz  (Not supported in some regions)",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-4/spec/"
+        },
+        {
+          "label": "Communication bandwidth",
+          "value": "2.4GHz : 20MHz 5.2GHz : 20/40/80MHz 5.8GHz : 20/40/80MHz",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-4/spec/"
+        },
+        {
+          "label": "Security",
+          "value": "Authentication:  WPA2™, WPA3™  /  Encryption:  AES",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-4/spec/"
+        },
+        {
+          "label": "Standards",
+          "value": "Bluetooth® v5.3 (Bluetooth Low Energy）",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-4/spec/"
+        },
+        {
+          "label": "Frequency (Center Frequency)",
+          "value": "2400MHz to 2483.5MHz",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-4/spec/"
+        },
+        {
+          "label": "Hotshoe",
+          "value": "Compatible with dedicated flash Flash Mode: Flash On, Flash On+Red-eye, Slow-speed Sync, Slow Sync+Red-eye Flash Output: AUTO, 1/1, 1/4",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-4/spec/"
+        },
+        {
+          "label": "AC Adapter",
+          "value": "AC adapter compatible with USB Power Delivery, AC adapter (D-AC166; optional) * The camera is compatible with USB Power Delivery, but is not certified with the USB Implementers Forum logo.",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-4/spec/"
+        },
+        {
+          "label": "Language",
+          "value": "English, French, Germany, Spanish, Portuguese, Italy, Dutch, Danish, Swedish, Finnish, Polish, Czech, Hungarian, Turkey, Greek,  Russian, Thai, Korean, Simplified Chinese, Traditional Chinese, Japanese",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-4/spec/"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "title": "传感器与防抖",
+      "rows": [
+        {
+          "label": "图像传感器",
+          "value": "Type: Primary color filter CMOS.  Size: 23.3mm x 15.5mm",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-4/spec/"
+        },
+        {
+          "label": "有效像素",
+          "value": "Approx. 25.74 megapixels",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-4/spec/"
+        },
+        {
+          "label": "Image Stabilization",
+          "value": "Sensor-shift shake reduction \"SR\" (5-axis)",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-4/spec/"
+        },
+        {
+          "label": "AA Filter Simulator",
+          "value": "Moiré reduction using SR unit (Off, Low, High)",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-4/spec/"
+        },
+        {
+          "label": "Dust Removal",
+          "value": "Image sensor cleaning using ultrasonic vibrations \"DR II\"",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-4/spec/"
+        },
+        {
+          "label": "ND Filter (2EV)",
+          "value": "ー",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-4/spec/"
+        },
+        {
+          "label": "HDF（Highlight Diffusion Filter）",
+          "value": "ON、OFF",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-4/spec/"
+        }
+      ]
+    },
+    {
+      "id": "g4",
+      "title": "曝光与色彩",
+      "rows": [
+        {
+          "label": "Sensitivity (Standard output)",
+          "value": "ISO100～204800: Auto (ISO Auto Lower/Upper Limit and Minimum Shutter Speed can be set), Manual",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-4/spec/"
+        },
+        {
+          "label": "Exposure Mode",
+          "value": "Program AE, Aperture Priority AE, Shutter Priority AE, Snap Distance Priority AE, Manual Exposure",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-4/spec/"
+        },
+        {
+          "label": "Metering Mode",
+          "value": "Multi-segment, Center-weighted, Spot, Highlight-weighted",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-4/spec/"
+        },
+        {
+          "label": "Base Parameter Adjustment",
+          "value": "Normal editing, Monotone editing Parameter: Brightness, Saturation, Filter Effect, Hue, Toning, Contrast, Sharpness (Adjust parameter varies depending on the selected editing setting)",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-4/spec/"
+        }
+      ]
+    },
+    {
+      "id": "g5",
+      "title": "视频与音频",
+      "rows": [
+        {
+          "label": "Movie",
+          "value": "File Format: MPEG4 AVC/H.264 (MOV) Recorded Pixels: Full HD (1920x1080, 60p/30p/24p), Sound: Built-in stereo microphone Recording Time: Up to 25 minutes or 4GB; automatically stops recording if the internal temperature of the camera becomes high.",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-4/spec/"
+        }
+      ]
+    },
+    {
+      "id": "g6",
+      "title": "照片与存储",
+      "rows": [
+        {
+          "label": "存储介质",
+          "value": "Internal Memory (Approx. 53GB),  microSD/microSDHC/microSDXC Memory Card (Conforms to UHS-I standards)",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-4/spec/"
+        },
+        {
+          "label": "RAW Development",
+          "value": "RAW file select: Select Single Image, Select Multiple Images, Select a folder, Select a shooting date RAW Development Parameter: Aspect Ratio, JPEG Recorded Pixels, Color Space, White Balance, Image Control, Peripheral Illumination Correction, Sensitivity,　High-ISO Noise Reduction, Shadow Correction",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-4/spec/"
+        }
+      ]
+    },
+    {
+      "id": "g7",
+      "title": "对焦与拍摄",
+      "rows": [
+        {
+          "label": "Focus Mode",
+          "value": "Auto-area AF, Zone Select AF, Select AF, Pinpoint AF, Tracking AF, Continuous AF, MF, Snap(0.3m,1m, 1.5m, 2m, 2.5m, 3.5m, 5m,∞), ∞",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-4/spec/"
+        },
+        {
+          "label": "Focus Limiter",
+          "value": "Near Side, Far Side, OFF",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-4/spec/"
+        },
+        {
+          "label": "快门速度",
+          "value": "1/4000 sec. - 30 sec. (Limit by aperture setting F2.8: 1/2500 sec, F5.6 or greater: 1/4000 sec.) Timed Exposure (10sec. - 20min.), Bulb, Time",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-4/spec/"
+        },
+        {
+          "label": "Drive",
+          "value": "Single Frame Shooting, Continuous Shooting, Bracketing, Multi-exposure, Interval Shooting, Interval Composite",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-4/spec/"
+        },
+        {
+          "label": "Self-timer",
+          "value": "10 sec., 2 sec., OFF",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-4/spec/"
+        }
+      ]
+    },
+    {
+      "id": "g8",
+      "title": "取景与显示",
+      "rows": [
+        {
+          "label": "Display",
+          "value": "Display magnification (4x, 16x), Grid display (4x4 Grid, 3x3 Grid), Histogram, Bright area warning, Electronic Level",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-4/spec/"
+        }
+      ]
+    },
+    {
+      "id": "g9",
+      "title": "连接与电源",
+      "rows": [
+        {
+          "label": "USB Type-C",
+          "value": "Battery Recharge/Power Supply (Optional AC Adapter required), Data Transfer: MTP, Video output: DisplayPort over USB-C (DisplayPort Alternative Mode)",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-4/spec/"
+        },
+        {
+          "label": "Battery Type",
+          "value": "Rechargeable Li-ion Battery DB-120",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-4/spec/"
+        },
+        {
+          "label": "Battery Life",
+          "value": "Number of recordable images: Approx. 250 images, * With a fully-charged Rechargeable Lithium-ion Battery under the temperature at 23°C. Tested in compliance with CIPA standard.  Actualresults may vary depending on the shooting condition. Playback time: Approx. 240 minutes * The playback time is a guide based on RICOH's measurement method . The actual number differs according to usage conditions.",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-4/spec/"
+        }
+      ]
+    }
+  ]
+}

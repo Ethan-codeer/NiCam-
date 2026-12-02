@@ -49,7 +49,7 @@ export default function EquipmentCard({
           <span>{c.format}</span>
           {"mount" in c
             ? <><span>{c.mount}</span><span>{c.aperture}</span></>
-            : <span>{val(c.megapixels, " MP")}</span>}
+            : c.digital === false ? <span>胶片相机</span> : <span>{val(c.megapixels, " MP")}</span>}
         </div>
         {"mount" in c && <LensLabels lens={c} />}
         <div className="equipment-price" title={price.detail || undefined}>人民币参考价 <strong>{price.label}</strong></div>

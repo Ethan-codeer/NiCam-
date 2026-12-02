@@ -1,0 +1,687 @@
+{
+  "id": "panasonic-gh6",
+  "name": "Panasonic Lumix GH6",
+  "brand": "panasonic",
+  "year": null,
+  "format": "M4/3",
+  "type": "无反相机",
+  "megapixels": 25.2,
+  "width": null,
+  "height": null,
+  "depth": null,
+  "description": "支持 5.7K 视频及机身防抖的 M4/3 相机。",
+  "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/",
+  "verification": "verified",
+  "digital": true,
+  "specGroups": [
+    {
+      "id": "g1",
+      "title": "其他规格",
+      "rows": [
+        {
+          "label": "Category",
+          "value": "Specifications",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "AR (Anti Reflection) coating",
+          "value": "Yes",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "Latitude",
+          "value": "Dynamic Range Boost ON: 13+ stops (V-Log) Dynamic Range Boost OFF: 12+ stops (V-Log)",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "Aspect ratio",
+          "value": "4:3 / 3:2 / 16:9 / 1:1",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "3:2",
+          "value": "5776x3848(L) / 4096x2728(M) / 2944x1960(S) / 11552x7696(XL)* / 8192x5464(LL)* *High Resolution Mode.",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "16:9",
+          "value": "5776x3248(L) / 4096x2304(M) / 2944x1656(S) / 11552x6496(XL)* / 8192x4608(LL)* *High Resolution Mode.",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "1:1",
+          "value": "4336x4336(L) / 3072x3072(M) / 2208x2208(S) / 8672x8672(XL)* / 6144x6144(LL)* *High Resolution Mode.",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "Image quality",
+          "value": "RAW / RAW+Fine / RAW+Standard / Fine / Standard",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "System frequency",
+          "value": "59.94Hz / 50.00Hz / 24.00Hz",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "[5.7K] 5728x3024 (17:9)",
+          "value": "59.94p, 300Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM) 47.95p, 300Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM) 29.97p, 200Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM) 23.98p, 200Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "[4.4K] 4352x3264 (4:3)",
+          "value": "59.94p, 300Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM) 47.95p, 300Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "[C4K] 4096x2160",
+          "value": "119.88p, 300Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)* 59.94p, 800Mbps (4:2:2 10-bit ALL-Intra) / 600Mbps (4:2:2 10-bit ALL-Intra) / 200Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM) 59.94p, 200Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM) 47.95p, 800Mbps (4:2:2 10-bit ALL-Intra) / 600Mbps (4:2:2 10-bit ALL-Intra) / 200Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM) 47.95p, 200Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM) 29.97p, 400Mbps (4:2:2 10-bit ALL-Intra) / 150Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM) 29.97p, 150Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM) 23.98p, 400Mbps (4:2:2 10-bit ALL-Intra) / 150Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM) 23.98p, 150Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM) *When Dynamic Range Boost is set to OFF.",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "[4K] 3840x2160",
+          "value": "119.88p, 300Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)* 59.94p, 800Mbps (4:2:2 10-bit ALL-Intra) / 600Mbps (4:2:2 10-bit ALL-Intra) / 200Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM) 59.94p, 200Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM) 47.95p, 800Mbps (4:2:2 10-bit ALL-Intra) / 600Mbps (4:2:2 10-bit ALL-Intra) / 200Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM) 47.95p, 200Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM) 29.97p, 400Mbps (4:2:2 10-bit ALL-Intra) / 150Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM) 29.97p, 150Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM) 23.98p, 400Mbps (4:2:2 10-bit ALL-Intra) / 150Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM) 23.98p, 150Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM) *When Dynamic Range Boost is set to OFF.",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "[FHD] 1920x1080",
+          "value": "239.76p, 800Mbps (4:2:2 10-bit ALL-Intra) / 200Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM)*/** 239.76p, 200Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)*/** 119.88p, 400Mbps (4:2:2 10-bit ALL-Intra) / 150Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM)* 119.88p, 150Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)* 59.94p, 200Mbps (4:2:2 10-bit ALL-Intra) / 100Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM) 59.94p, 100Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM) 59.94i, 100Mbps (4:2:2 10-bit ALL-Intra) / 50Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM) 47.95p, 200Mbps (4:2:2 10-bit ALL-Intra) / 100Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM) 47.95p, 100Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM) 29.97p, 200Mbps (4:2:2 10-bit ALL-Intra) / 100Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM) 29.97p, 100Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM) 23.98p, 200Mbps (4:2:2 10-bit ALL-Intra) / 100Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM) 23.98p, 100Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM) *When Dynamic Range Boost is set to OFF. **When Image Area of Video is set to FULL.",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "[5.7K] 5728x3024 (17:9)",
+          "value": "50.00p, 300Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM) 25.00p, 200Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "[4.4K] 4352x3264 (4:3)",
+          "value": "50.00p, 300Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "[C4K] 4096x2160",
+          "value": "100.00p, 300Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)* 50.00p, 800Mbps (4:2:2 10-bit ALL-Intra) / 600Mbps (4:2:2 10-bit ALL-Intra) / 200Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM) 50.00p, 200Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM) 25.00p, 400Mbps (4:2:2 10-bit ALL-Intra) / 150Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM) 25.00p, 150Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM) *When Dynamic Range Boost is set to OFF.",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "[4K] 3840x2160",
+          "value": "100.00p, 300Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)* 50.00p, 800Mbps (4:2:2 10-bit ALL-Intra) / 600Mbps (4:2:2 10-bit ALL-Intra) / 200Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM) 50.00p, 200Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM) 25.00p, 400Mbps (4:2:2 10-bit ALL-Intra) / 150Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM) 25.00p, 150Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM) *When Dynamic Range Boost is set to OFF.",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "[FHD] 1920x1080",
+          "value": "200.00p, 800Mbps (4:2:2 10-bit ALL-Intra) / 200Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM)*/** 200.00p, 200Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)*/** 100.00p, 400Mbps (4:2:2 10-bit ALL-Intra) / 150Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM)* 100.00p, 150Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)* 50.00p, 200Mbps (4:2:2 10-bit ALL-Intra) / 100Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM) 50.00p, 100Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM) 50.00i, 100Mbps (4:2:2 10-bit ALL-Intra) / 50Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM) 25.00p, 200Mbps (4:2:2 10-bit ALL-Intra) / 100Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM) 25.00p, 100Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM) *When Dynamic Range Boost is set to OFF. **When Image Area of Video is set to FULL.",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "[5.7K] 5728x3024 (17:9)",
+          "value": "48.00p, 300Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM) 24.00p, 200Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "[4.4K] 4352x3264 (4:3)",
+          "value": "48.00p, 300Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "[C4K] 4096x2160",
+          "value": "120.00p, 300Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)* 24.00p, 400Mbps (4:2:2 10-bit ALL-Intra) / 150Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM) 24.00p, 150Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM) *When Dynamic Range Boost is set to OFF.",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "[4K] 3840x2160",
+          "value": "120.00p, 300Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)* 24.00p, 400Mbps (4:2:2 10-bit ALL-Intra) / 150Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM) 24.00p, 150Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM) *When Dynamic Range Boost is set to OFF.",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "[FHD] 1920x1080",
+          "value": "120.00p, 400Mbps (4:2:2 10-bit ALL-Intra) / 150Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM)* 120.00p, 150Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)* 24.00p, 200Mbps (4:2:2 10-bit ALL-Intra) / 100Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM) 24.00p, 100Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM) *When Dynamic Range Boost is set to OFF.",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "[FHD] 1920x1080",
+          "value": "59.94p, 28Mbps (4:2:0 8-bit LongGOP) (H.264/MPEG-4 AVC, AAC) 29.97p, 20Mbps (4:2:0 8-bit LongGOP) (H.264/MPEG-4 AVC, AAC) 23.98p, 24Mbps (4:2:0 8-bit LongGOP) (H.264/MPEG-4 AVC, AAC)",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "[FHD] 1920x1080",
+          "value": "50.00p, 28Mbps (4:2:0 8-bit LongGOP) (H.264/MPEG-4 AVC, AAC) 25.00p, 20Mbps (4:2:0 8-bit LongGOP) (H.264/MPEG-4 AVC, AAC)",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "[C4K] 4096x2160",
+          "value": "50.00p (Maximum output of sensor is 120fps), 200Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)* 25.00p (Maximum output of sensor is 60fps), 400Mbps (4:2:2 10-bit ALL-Intra) (H.264/MPEG-4 AVC, LPCM) 25.00p (Maximum output of sensor is 120fps), 150Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)* *Maximum output of sensor is 60fps when Dynamic Range Boost is set to ON.",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "[4K] 3840x2160",
+          "value": "50.00p (Maximum output of sensor is 120fps), 200Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)* 25.00p (Maximum output of sensor is 60fps), 400Mbps (4:2:2 10-bit ALL-Intra) (H.264/MPEG-4 AVC, LPCM) 25.00p (Maximum output of sensor is 120fps), 150Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)* *Maximum output of sensor is 60fps when Dynamic Range Boost is set to ON.",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "[FHD] 1920x1080",
+          "value": "50.00p (Maximum output of sensor is 240fps), 200Mbps (4:2:2 10-bit ALL-Intra) (H.264/MPEG-4 AVC, LPCM)* 50.00p (Maximum output of sensor is 300fps), 100Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)* 25.00p (Maximum output of sensor is 240fps), 200Mbps (4:2:2 10-bit ALL-Intra) (H.264/MPEG-4 AVC, LPCM)* 25.00p (Maximum output of sensor is 300fps), 100Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)* *Maximum output of sensor is 60fps when Dynamic Range Boost is set to ON. *Maximum output of sensor is 120fps when Image Area of Video is set to PIXEL/PIXEL.",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "[C4K] 4096x2160",
+          "value": "24.00p (Maximum output of sensor is 60fps), 400Mbps (4:2:2 10-bit ALL-Intra) (H.264/MPEG-4 AVC, LPCM) 24.00p (Maximum output of sensor is 120fps), 150Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)* *Maximum output of sensor is 60fps when Dynamic Range Boost is set to ON.",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "[4K] 3840x2160",
+          "value": "24.00p (Maximum output of sensor is 60fps), 400Mbps (4:2:2 10-bit ALL-Intra) (H.264/MPEG-4 AVC, LPCM) 24.00p (Maximum output of sensor is 120fps), 150Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)* *Maximum output of sensor is 60fps when Dynamic Range Boost is set to ON.",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "[FHD] 1920x1080",
+          "value": "24.00p (Maximum output of sensor is 240fps), 200Mbps (4:2:2 10-bit ALL-Intra) (H.264/MPEG-4 AVC, LPCM)* 24.00p (Maximum output of sensor is 300fps), 100Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)* *Maximum output of sensor is 60fps when Dynamic Range Boost is set to ON. *Maximum output of sensor is 120fps when Image Area of Video is set to PIXEL/PIXEL.",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "Field of View",
+          "value": "Approx. 100%",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "DFD Technology",
+          "value": "Yes",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "AF Mode",
+          "value": "'Tracking / Full Area AF / Zone (Horizontal/Vertical) / Zone / 1-Area+ / 1-Area / Pinpoint *Automatic Detection can be turned ON to switch between Human/ Face/Eye/ Animal+Human. Except when Pinpoint is set.",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "AF detective range",
+          "value": "EV -4 - 18 (F2.0, ISO100 equivalent, AFS)",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "AF custom setting",
+          "value": "AF Sensitivity, AF Area Switching Sensitivity, Moving Object Prediction",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "AF assist light",
+          "value": "Yes",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "AF lock",
+          "value": "Set the Fn button in custom menu to AF lock",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "Others",
+          "value": "AF-ON, AF-ON: Near Shift, AF-ON: Far Shift, Focus Limiter, Focus Peaking, 1-Area AF Moving Speed, Continuous AF (during motion picture recording), Focus/Shutter Priority, Focus Switching for Vert/Hor, AF/AE Lock Hold, AF+MF, MF Assist, MF Guide, Focus Ring Lock, Show/Hide AF Mode, Shutter AF, Half Press Shutter, Quick AF, Eye Sensor AF, Loop Focus Frame, Enlarged Live Display (Video), Touch Shutter, Touch AF/AE Function, Touch Pad AF, Lens Focus Resume",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "Mode dial",
+          "value": "Program AE (P) / Aperture Priority AE (A) / Shutter Priority AE (S) / Manual Exposure (M) / Creative Video (P/A/S/M)* / Custom 1, 2, 3, 4 / Intelligent Auto *The same exposure operations as P/A/S/M mode is available.",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "Dynamic Range Boost",
+          "value": "ON / OFF",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "Motion picture",
+          "value": "[Normal] Dynamic Range Boost OFF (Base ISO 100): Auto / 50 (Extended ISO) / 100-12800 Dynamic Range Boost ON (Creative Video Mode) (Base ISO 800): Auto / 800-12800 [V-Log] Dynamic Range Boost OFF (Base ISO 250): Auto / 125 (Extended ISO) / 250-12800 Dynamic Range Boost ON (Creative Video Mode) (Base ISO 2000): Auto / 2000-12800 [Hybrid Log Gamma] Dynamic Range Boost OFF (Base ISO 250): Auto / 250-12800 Dynamic Range Boost ON (Creative Video Mode) (Base ISO 2000): Auto / 2000-12800 *Switchable between 1/3 or 1 EV step.",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "AE lock",
+          "value": "Set the Fn button in custom menu to AE lock",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "Remote Control",
+          "value": "Remote control by DMW-RS2 (sold separately)",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "Aperture bracket",
+          "value": "3, 5 or all positions",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "Number of recordable images",
+          "value": "H/M/L* RAW+JPEG: More than 40 images RAW: More than 65 images**, More than 50 images*** JPEG: More than 95 images**, More than 90 images*** SH RAW / RAW+JPEG / JPEG: 200 images *Until the burst shooting speed slows. When recording is performed under the test conditions specified by Panasonic. **When using a card with CFexpress Type B ***When using a card with SD Speed Class with \"UHS-II UHS Speed Class 3 (U3)\"",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "Time Lapse Shot",
+          "value": "Yes",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "Stop Motion Animation",
+          "value": "Yes",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "Synchronization speed",
+          "value": "Less than 1/250 second",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "Extra Tele Conversion",
+          "value": "2.0x (EX S), 1.4x (EX M) *Only for still image recording.",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "Picture adjustment",
+          "value": "Contrast / Highlight / Shadow / Saturation / Color Tone / Hue / Filter Effect / Grain Effect / Color Noise / Sharpness / Noise Reduction / ISO / WB *Adjustable settings vary depending on the Photo Style mode.",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "Luminance level",
+          "value": "8-bit: 0-255 / 16-235 / 16-255 10-bit: 0‒1023 / 64‒940 / 64‒1023",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "LUT view assist",
+          "value": "Supported file types: .vlt, .cube Monitor / HDMI",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "HLG view assist",
+          "value": "Monitor (MODE1 / MODE2 / OFF) / HDMI (AUTO / MODE1 / MODE2 / OFF)",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "Synchro scan",
+          "value": "Yes",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "SS/Gain operation",
+          "value": "Shutter Duration/ISO / Angle/ISO / Shutter Duration/dB",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "Knee control",
+          "value": "Yes (in Like709 mode)",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "Red REC frame indicator",
+          "value": "ON / OFF",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "Vertical Position Information",
+          "value": "Still image / Motion picture (ON/OFF)",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "Level Gauge",
+          "value": "Yes",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "PLAY",
+          "value": "Magnify from AF Point / LUT View Assist (Monitor) / HLG View Assist (Monitor) / Anamorphic Desqueeze Display / RAW Processing / Delete Single / Protect / Rating 1, 2, 3, 4, 5 / Copy / Rec/Playback Switch / LVF/Monitor Switch / Video Record / Video Record (Creative Video) / Night Mode / Card Slot Change / Sound Monitoring Channel(Play) / Wi-Fi / Fan Mode / Send Image (Smartphone) / LUT View Assist (HDMI) / HLG View Assist (HDMI) / No Setting / Off (Disable Press and Hold) / Restore to Default",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "OSD Language",
+          "value": "Please refer to \"OSD\" Sheet",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "Print",
+          "value": "PictBridge compatible",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "Playback",
+          "value": "59.94Hz: 8K/30p* / C4K/120p** / C4K/60p / C4K/30p / 4K/120p** / 4K/60p / 4K/30p / 1080/120p / 1080p / 1080i / 720p** / 480p** 50.00Hz: 8K/25p* / C4K/100p** / C4K/50p / C4K/25p / 4K/100p** / 4K/50p / 4K/25p / 1080/100p / 1080p / 1080i / 720p** / 576p** 24.00Hz: 8K/24p* / C4K/120p** / C4K/24p / 4K/120p** / 4K/24p / 1080/120p / 1080p *Only for still image playback. **Only for playback.",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "Remote input",
+          "value": "φ2.5mm",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "4ch mic input",
+          "value": "Yes with DMW-XLR1 (sold separately)",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "Speaker",
+          "value": "Monaural",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "Headphone output",
+          "value": "φ3.5mm",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "Card slot",
+          "value": "Slot 1: CFexpress Card (CFexpress Type B) Slot 2: SD Memory Card / SDHC Memory Card* / SDXC Memory Card* *Compatible with UHS-I/UHS-II UHS Speed Class 3 standard SDHC/SDXC Memory Cards and UHS-II Video Speed Class 90 standard SDXC Memory Cards.",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "Count up",
+          "value": "Rec Run / Free Run",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "Time code mode",
+          "value": "Drop Frame / Non-Drop Frame (When system frequency [59.94Hz] is selected.)",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "External TC setting",
+          "value": "TC Synchronization / TC Output Reference",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "Fan",
+          "value": "Auto1 / Auto2 / Fast / Normal / Slow / OFF* *OFF can be set when in iA/P/A/S/M mode.",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "Lamp",
+          "value": "Tally Lamp (front/rear) / Card Access Light / Power Indicator / Charging Light/Network Connection Light",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "When using SD memory card",
+          "value": "Approx. 360 images, 850 images (Power Save LVF mode*) with H-ES12060 / DMW-BLK22 Approx. 380 images, 900 images (Power Save LVF mode*) with H-FS12060 / DMW-BLK22 *Using a Panasonic SDXC memory card. Under the test conditions specified by Panasonic based on CIPA standard. When the time to get in the sleep mode is set to 1 sec.",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "When using SD memory card",
+          "value": "MP4 [4K/60p]: Approx. 90 min with H-ES12060 / H-FS12060 MP4 [FHD/60p]: Approx. 100 min with H-ES12060 / H-FS12060",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "When using SD memory card",
+          "value": "MP4 [4K/60p]: Approx. 45 min with H-ES12060 / H-FS12060 MP4 [FHD/60p]: Approx. 50 min with H-ES12060 / H-FS12060",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "Operating humidity",
+          "value": "10%RH to 80％RH",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "Playback / Editing",
+          "value": "･The software to process RAW files on a computer is not bundled with this camera. To do this, SILKYPIX Developer Studio is available for download at Ichikawa Soft Laboratory's website. Click here to visite their site Click here to visit the Download Site (For Windows / Mac)",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "title": "镜头与机身",
+      "rows": [
+        {
+          "label": "镜头卡口",
+          "value": "Micro Four Thirds mount",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "重量",
+          "value": "Approx. 823g / 1.81 lb (SD Memory Card x 1, Battery, Body) Approx. 739g / 1.63 lb (Body only)",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "title": "传感器与防抖",
+      "rows": [
+        {
+          "label": "Camera effective pixels / Total pixels",
+          "value": "25.21 megapixels / 26.52 megapixels",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "Aspect ratio / Color filter",
+          "value": "4:3 / Primary color filter",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "Dust reduction system",
+          "value": "Image sensor shift type",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "Pixels",
+          "value": "Approx. 3.68 million dots",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "Eye sensor",
+          "value": "Yes",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "Pixels",
+          "value": "Approx. 1.84 million dots",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "Image Stabilization System",
+          "value": "B.I.S. (5-axis / 7.5-stop*) *Based on the CIPA standard [Yaw/Pitch direction: focusing distance f=60mm (35mm camera equivalent f=120mm) when H-ES12060 is used. Dual I.S. 2 (7.5-stop**) **Based on the CIPA standard [Yaw/Pitch direction: focusing distance f=140mm (35mm camera equivalent f=280mm) when H-FS14140 is used.",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "Filter",
+          "value": "Expressive / Retro / Old Days / High Key / Low Key / Sepia / Cross Process / Bleach Bypass",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "Dust and Splash Resistant*",
+          "value": "Yes. *Dust and Splash Resistant does not guarantee that damage will not occur if this camera is subjected to direct contact with dust and water.",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        }
+      ]
+    },
+    {
+      "id": "g4",
+      "title": "照片与存储",
+      "rows": [
+        {
+          "label": "Color space",
+          "value": "sRGB, AdobeRGB",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        }
+      ]
+    },
+    {
+      "id": "g5",
+      "title": "视频与音频",
+      "rows": [
+        {
+          "label": "Audio format",
+          "value": "MOV: LPCM (2ch 48kHz/24-bit, 96kHz/24-bit*) (4ch 48kHz/24-bit**, 96kHz/24-bit**) MP4: AAC (2ch 48kHz/16-bit) *When attaching Φ3.5mm microphone or DMW-XLR1 (sold separately). **When attaching DMW-XLR1 (sold separately).",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "Image area of video",
+          "value": "Full / Pixel by Pixel",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "External microphone / External audio device input",
+          "value": "φ3.5mm for external microphone / external audio device MIC (Plug-in Power) / MIC / LINE Wind Cut: OFF / Low / Standard / High *When attaching DMW-MS2 (sold separately). Special Mic: Stereo / Shotgun *When attaching DMW-MS2 (sold separately).",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "XLR microphone",
+          "value": "Yes with DMW-XLR1 (sold separately)",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "HDMI time code output",
+          "value": "ON / OFF",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        }
+      ]
+    },
+    {
+      "id": "g6",
+      "title": "取景与显示",
+      "rows": [
+        {
+          "label": "Field of view / Magnification",
+          "value": "Approx. 100% / Approx. 1.52x / 0.76x (35mm camera equivalent) with 50 mm lens at infinity; -1.0 m-1, when the aspect ratio is set to 4:3",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "Eye point / Diopter adjustment",
+          "value": "Approx. 21 mm at infinity; -1.0 m-1 / -4.0 - +3.0 (dpt)",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "Monitor Size",
+          "value": "Tilt free-angle, 3.0-inch, 3:2 aspect",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "Wave form monitor / Vectorscope",
+          "value": "Selectable",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "Anamorphic desqueeze display",
+          "value": "2.0x / 1.8x / 1.5x / 1.33x / 1.30x / OFF",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "Monitor-through",
+          "value": "4:2:2 10bit (When [Rec Quality] is set to [4:2:2 10bit] or [4:2:0 10bit].) 4:2:2 8bit (When [Rec Quality] is set to [4:2:0 8bit].) Down Convert: Auto / C4K/4K / 1080p / 1080i / OFF",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        }
+      ]
+    },
+    {
+      "id": "g7",
+      "title": "对焦与拍摄",
+      "rows": [
+        {
+          "label": "Focus Mode",
+          "value": "AFS (Single) / AFC (Continuous) / MF",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "Focus ring control",
+          "value": "Nonlinear / Linear* (90°/ 120°/ 150°/ 180°/ 210°/ 240°/ 270°/ 300°/ 330°/ 360°/ 720°/ 1080°/ Maximum) *When a compatible lens is attached.",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "快门速度",
+          "value": "Still image: Bulb (Max. 30 minutes), 1/8,000 - 60 Electronic front curtain shutter: Bulb (Max. 30 minutes), 1/2,000 - 60 Electronic shutter: Bulb (Max. 60 sec), 1/32,000 - 60 Motion picture: 1/25,000 - 1/25 Creative Video M mode / MF mode: 1/25,000 - 1/8",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "Self Timer",
+          "value": "10sec, 3 images / 2sec / 10sec / Custom Time",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "Silent Mode / Shutter Type",
+          "value": "Yes / Yes (Auto / Mechanical / Electronic front curtain / Electronic / Electronic+NR)",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "Focus bracket",
+          "value": "1 to 999 images, focus steps can be set in 10 levels",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "Electronic shutter",
+          "value": "SH75: 75 frames/sec (AFS/MF) SH60: 60 frames/sec (AFS/MF) SH20: 20 frames/sec (AFS/MF) H: 14 frames/sec (AFS/MF), 7 frames/sec (AFC) (with Live View) M: 6 frames/sec (AFS/MF) (with Live View), 5 frames/sec (AFC) (with Live View) L: 2 frames/sec (AFS/MF/AFC) (with Live View)",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "Flash mode",
+          "value": "Auto* / Auto/Red-eye Reduction* / Forced On / Forced On/Red-eye Reduction / Slow Sync. / Slow Sync./Red-eye Reduction / Forced Off *For iA only.",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "Flash synchronization",
+          "value": "1st Curtain Sync, 2nd Curtain Sync.",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "Flash output adjustment",
+          "value": "1/3EV step ±3EV",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "Flash sync socket",
+          "value": "Yes",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        }
+      ]
+    },
+    {
+      "id": "g8",
+      "title": "曝光与色彩",
+      "rows": [
+        {
+          "label": "Light metering mode",
+          "value": "Multiple / Center Weighted / Spot / Highlight Weighted",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "Metering range",
+          "value": "EV0-18 (F2.0 lens, ISO100 equivalent)",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "曝光补偿",
+          "value": "1/3 EV step ±5EV (±3EV for motion picture)",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "White Balance Adjustment",
+          "value": "Blue/Amber bias, Magenta/Green bias",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "Color Temperature Setting",
+          "value": "2500-10000K in 100K",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "White balance bracket",
+          "value": "3 images in blue/amber axis or in magenta/green axis, color temperature setting",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "Color bars / 1kHz test tone",
+          "value": "Yes (SMPTE / EBU / ARIB) / Yes",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        }
+      ]
+    },
+    {
+      "id": "g9",
+      "title": "连接与电源",
+      "rows": [
+        {
+          "label": "Wireless control",
+          "value": "Yes (When using DMW-FL200L / FL360L / FL580L (sold separately)), Wireless Channel: 1ch/2ch/3ch/4ch",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        },
+        {
+          "label": "Bluetooth",
+          "value": "Bluetooth® v5.0 (Bluetooth Low Energy (BLE))",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6/"
+        }
+      ]
+    }
+  ]
+}

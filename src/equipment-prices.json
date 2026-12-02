@@ -6512,5 +6512,60 @@
     "sourceUrl": "https://www.mpb.com/en-us/product/hasselblad-x2d-ii-100c",
     "observedOn": "2026-12-02",
     "maxAmount": 7199
+  },
+  "leica-q3-43": {
+    "amount": 5409,
+    "currency": "USD",
+    "basis": "MPB 美国站二手挂牌价",
+    "sourceUrl": "https://www.mpb.com/en-us/product/leica-q3-43",
+    "observedOn": "2026-12-02",
+    "maxAmount": 6569
+  },
+  "leica-sl3": {
+    "amount": 4619,
+    "currency": "USD",
+    "basis": "MPB 美国站二手挂牌价",
+    "sourceUrl": "https://www.mpb.com/en-us/product/leica-sl3",
+    "observedOn": "2026-12-02",
+    "maxAmount": 4889
+  },
+  "panasonic-gh6": {
+    "amount": 589,
+    "currency": "USD",
+    "basis": "MPB 美国站二手挂牌价",
+    "sourceUrl": "https://www.mpb.com/en-us/product/panasonic-lumix-dc-gh6",
+    "observedOn": "2026-12-02",
+    "maxAmount": 929
+  },
+  "olympus-om5ii": {
+    "amount": 884,
+    "currency": "USD",
+    "basis": "MPB 美国站二手挂牌价",
+    "sourceUrl": "https://www.mpb.com/en-us/product/om-system-om-5-mark-ii",
+    "observedOn": "2026-12-02",
+    "maxAmount": 919
+  },
+  "ricoh-gr-iv": {
+    "amount": 1459,
+    "currency": "USD",
+    "basis": "MPB 美国站二手挂牌价",
+    "sourceUrl": "https://www.mpb.com/en-us/product/ricoh-gr-iv",
+    "observedOn": "2026-12-02",
+    "maxAmount": 1499
+  },
+  "olympus-om1-md": {
+    "amount": 299,
+    "currency": "EUR",
+    "basis": "Kamerastore 二手商品参考价",
+    "sourceUrl": "https://kamerastore.com/products/olympus-om-1-md",
+    "observedOn": "2026-12-02"
+  },
+  "hasselblad-500cm": {
+    "amount": 613,
+    "maxAmount": 1158,
+    "currency": "USD",
+    "basis": "Used Camera Hub 汇总的 KEH 二手机身挂牌价",
+    "sourceUrl": "https://usedcamerahub.com/model/hasselblad-500cm",
+    "observedOn": "2026-12-02"
   }
 }

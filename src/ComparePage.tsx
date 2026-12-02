@@ -35,8 +35,8 @@ export default function ComparePage({ compared, compareIds, diff, setDiff, setSe
   const rows: [string, (camera: Equipment) => string][] = [
     ['品牌', c => c.brand], ['发行／公布日期', c => [formatReleaseDate(c), c.releaseDate?.kind === 'announcement' ? '公布' : '', c.releaseDate?.region].filter(Boolean).join(' · ')], ['器材类型', c => c.type], ['画幅', c => c.format],
   ];
+  if (bodies.some(c => c.digital !== false)) rows.push(['有效像素', c => "megapixels" in c && c.digital !== false ? val(c.megapixels, ' MP') : '不适用']);
   if (bodies.length) rows.push(
-    ['有效像素', c => "megapixels" in c ? val(c.megapixels, ' MP') : '—'],
     ['宽度', c => "width" in c ? val(c.width, ' mm') : '—'],
     ['高度', c => "height" in c ? val(c.height, ' mm') : '—'],
     ['厚度', c => "depth" in c ? val(c.depth, ' mm') : '—'],

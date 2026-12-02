@@ -1,0 +1,81 @@
+{
+  "id": "olympus-om1-md",
+  "name": "Olympus OM-1 MD",
+  "brand": "olympus",
+  "year": null,
+  "format": "35 mm 胶片",
+  "type": "35 mm 胶片单反",
+  "megapixels": null,
+  "width": null,
+  "height": null,
+  "depth": null,
+  "description": "35 mm 机械单反，MD 版本可安装马达卷片器。",
+  "sourceUrl": "https://kameramuseum.de/objekte/olympus-om-1-md/",
+  "verification": "pending",
+  "digital": false,
+  "specGroups": [
+    {
+      "id": "g1",
+      "title": "胶片与镜头",
+      "rows": [
+        {
+          "label": "胶片规格",
+          "value": "135 胶片",
+          "sourceUrl": "https://kameramuseum.de/objekte/olympus-om-1-md/"
+        },
+        {
+          "label": "底片画幅",
+          "value": "24 × 36 mm",
+          "sourceUrl": "https://kameramuseum.de/objekte/olympus-om-1-md/"
+        },
+        {
+          "label": "镜头卡口",
+          "value": "Olympus OM 卡口",
+          "sourceUrl": "https://kameramuseum.de/objekte/olympus-om-1-md/"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "title": "快门与曝光",
+      "rows": [
+        {
+          "label": "快门类型",
+          "value": "机械焦平面快门",
+          "sourceUrl": "https://kameramuseum.de/objekte/olympus-om-1-md/"
+        },
+        {
+          "label": "快门速度",
+          "value": "1 至 1/1000 秒，另有 B 门",
+          "sourceUrl": "https://kameramuseum.de/objekte/olympus-om-1-md/"
+        },
+        {
+          "label": "曝光模式",
+          "value": "手动",
+          "sourceUrl": "https://kameramuseum.de/objekte/olympus-om-1-md/"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "title": "取景与输片",
+      "rows": [
+        {
+          "label": "取景方式",
+          "value": "五棱镜单反取景",
+          "sourceUrl": "https://kameramuseum.de/objekte/olympus-om-1-md/"
+        },
+        {
+          "label": "对焦方式",
+          "value": "手动",
+          "sourceUrl": "https://kameramuseum.de/objekte/olympus-om-1-md/"
+        },
+        {
+          "label": "卷片",
+          "value": "支持外接马达卷片器",
+          "sourceUrl": "https://kameramuseum.de/objekte/olympus-om-1-md/"
+        }
+      ]
+    }
+  ]
+}

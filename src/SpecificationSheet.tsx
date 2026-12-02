@@ -19,7 +19,7 @@ function basicSpecifications(camera: Camera): Group[] {
   return [{ id: "overview", title: "基本资料", rows: [
     ["品牌", camera.brand], ["型号", camera.name], ["发布年份", value(camera.year)],
     ["器材类型", camera.type], ["传感器画幅", camera.format],
-    ["有效像素", value(camera.megapixels, " MP")], ["机身宽度", value(camera.width, " mm")],
+    ...(camera.digital === false ? [] : [["有效像素", value(camera.megapixels, " MP")]]), ["机身宽度", value(camera.width, " mm")],
     ["机身高度", value(camera.height, " mm")], ["机身厚度", value(camera.depth, " mm")],
   ].map(([label, value]) => ({ label, value, sourceUrl: camera.sourceUrl })) }];
 }
@@ -35,7 +35,7 @@ export default function SpecificationSheet({ camera }: { camera: Equipment }) {
   return <section id="specs" className="specifications" aria-labelledby="specifications-title">
     <header className="specifications-heading">
       <div><span className="eyebrow">TECHNICAL SPECIFICATIONS</span><h2 id="specifications-title">详细规格</h2>
-        <p>{"mount" in camera ? "镜头" : "数码相机"} · {groups.length} 个分组 · {total} 项参数 <span className="spec-status">{camera.verification === "verified" ? "已查阅官方资料" : "资料待进一步核验"}</span></p>
+        <p>{"mount" in camera ? "镜头" : camera.digital === false ? "胶片相机" : "数码相机"} · {groups.length} 个分组 · {total} 项参数 <span className="spec-status">{camera.verification === "verified" ? "已查阅官方资料" : "资料待进一步核验"}</span></p>
       </div>
       <a className="spec-original" href={camera.sourceUrl} target="_blank" rel="noreferrer">查看原始资料 <ArrowUpRight size={14} /></a>
     </header>

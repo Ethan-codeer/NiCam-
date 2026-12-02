@@ -23,9 +23,9 @@ for (const [id, entry] of Object.entries(releaseDates)) {
 }
 
 for (const [index, camera] of cameras.entries()) {
-  if (camera.id !== ids[index] || camera.digital !== true) throw Error(`Invalid digital model: ${ids[index]}`);
+  if (camera.id !== ids[index] || typeof camera.digital !== "boolean") throw Error(`Invalid digital model: ${ids[index]}`);
   const rows = camera.specGroups?.flatMap(group => group.rows) ?? [];
-  if (camera.specGroups.length < 7 || rows.length < 30) throw Error(`Incomplete specifications: ${camera.id}`);
+  if (camera.digital ? (camera.specGroups.length < 7 || rows.length < 30) : (camera.specGroups.length < 3 || rows.length < 8)) throw Error(`Incomplete specifications: ${camera.id}`);
   if (!photos[camera.id]) throw Error(`Missing photographic credit: ${camera.id}`);
   if (!releaseDates[camera.id]) throw Error(`Missing sourced release date: ${camera.id}`);
   for (const row of rows) {
@@ -51,4 +51,4 @@ for (const key of ['nikon', 'canon', 'sony', 'fujifilm', 'other']) {
   const group = cameras.filter(camera => key === 'other' ? !['nikon', 'canon', 'sony', 'fujifilm'].includes(camera.brand) : camera.brand === key);
   await save(`src/digital-batches/${key}.json`, { cameras: group, photos: Object.fromEntries(group.map(camera => [camera.id, photos[camera.id]])) });
 }
-console.log(`Catalog generated: ${cameras.length} digital cameras; ${cameras.reduce((total, camera) => total + camera.specGroups.reduce((n, group) => n + group.rows.length, 0), 0)} sourced parameter rows.`);
+console.log(`Catalog generated: ${cameras.length} cameras; ${cameras.reduce((total, camera) => total + camera.specGroups.reduce((n, group) => n + group.rows.length, 0), 0)} sourced parameter rows.`);

@@ -1,0 +1,1212 @@
+{
+  "id": "olympus-om5ii",
+  "name": "OM SYSTEM OM-5 Mark II",
+  "brand": "olympus",
+  "year": null,
+  "format": "M4/3",
+  "type": "无反相机",
+  "megapixels": 20.4,
+  "width": null,
+  "height": null,
+  "depth": null,
+  "description": "支持机身防抖和计算摄影的 M4/3 相机。",
+  "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii",
+  "verification": "verified",
+  "digital": true,
+  "specGroups": [
+    {
+      "id": "g1",
+      "title": "视频与音频",
+      "rows": [
+        {
+          "label": "Video Quality",
+          "value": "4K, C4K, Full HD, High Speed Movie FHD",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Movies",
+          "value": "1/250 - 1/30s *",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "4K Movie quality",
+          "value": "4096 x 2160 (C4K) / 24p / IPB (approx. 237 Mbps) 3840 x 2160 (4K) / 30p, 25p, 24p / IPB (approx. 102 Mbps)",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "HD Movie quality",
+          "value": "Full HD 1920 x 1080 (16:9) / 30p, 25p, 24p / ALL-I (A-I), IPB (SF, F, N) (MOV) Full HD 1920 x 1080 (16:9) / 60p, 50p / IPB (SF, F, N) (MOV) HD 1280 x 720 (16:9) / 60p, 50p, 30p, 25p, 24p / ALL-I (A-I), IPB (SF, F, N) (MOV)",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Internal microphone",
+          "value": "Built-in stereo microphones",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Microphone functions",
+          "value": "Audio Dubbing, Recording Volume, Volume limiter, Wind Noise Reduction",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "HDMI™",
+          "value": "Applied Micro connector (Type D) *",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Microphone jack",
+          "value": "3.5 ø mm mini-jack (plug-in power on/off)",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "视频录制",
+          "value": "Unlimited movie recording time",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "title": "传感器与防抖",
+      "rows": [
+        {
+          "label": "Image Stabilisation",
+          "value": "Built-in 5-axis sensor-shift image stabilization",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "有效像素",
+          "value": "20.4 Megapixels",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Full resolution",
+          "value": "21.8 Megapixels",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Filter array",
+          "value": "Primary colour filter (RGB)",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Dust reduction filter",
+          "value": "Supersonic Wave Filter",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Pixel number",
+          "value": "2.360K dots",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Resolution",
+          "value": "1037K dots",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Live View stabilisation",
+          "value": "Available",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Resolution",
+          "value": "JPEG: 10368x7776 / 8160 x 6120 / 5760 x 4320 RAW: 10368 x 7776 Equivalent to 80M / 50M / 25M pixel sensor (8 shots combined into a single JPEG using sensor shift) Available in P/A/S/M mode",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Resolution",
+          "value": "JPEG: 8160 x 6120 / 5760 x 4320 RAW: 8160 x 6120 Equivalent to 50M / 25M pixel sensor (8 shots combined into a single JPEG using sensor shift) Available in P/A/S/M mode Flash can not be used",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Art Filter bracketing",
+          "value": "Available",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Black & White filter",
+          "value": "Yellow, Orange, Red, Green",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Image Stabilisation Mode",
+          "value": "Applied Sensor shift M-IS1 (Image sensor shift and electronic image stabilizer with multi motion IS) M-IS2 (Image sensor shift with multi motion IS)",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Art Filter",
+          "value": "Bleach Bypass, Cross Process, Diorama, Dramatic Tone, Gentle Sepia, Grainy Film, Key Line, Light Tone, Pale & Light Colour, Partial Colour*, Pin Hole, Pop Art, Soft Focus, Vintage",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "title": "其他规格",
+      "rows": [
+        {
+          "label": "Available protection plans",
+          "value": "PROTECT - Extended Manufacturer Coverage- 1 year manufacturer's warranty, + an additional 2 years with protection plan - Product Replacement - Expedited Service (return product within 3 business days of receipt at the repair center) - Genuine OM SYSTEM Parts PROTECT + Everything included under the PROTECT plan, plus: - Accidental Damage Protection - Annual Clean & Check Service",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "类型",
+          "value": "4/3'' Live MOS sensor",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Aspect ratio & area",
+          "value": "4:3 / 17.3 x 13.0mm",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "类型",
+          "value": "TruePic IX",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "类型",
+          "value": "OLED Electronic Viewfinder",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Angle of view",
+          "value": "Approx. 100%",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Style",
+          "value": "3 styles selectable",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Eye point",
+          "value": "27mm at -1 dioptre from eyepiece lens",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "S-OVF",
+          "value": "Expands the Live View dynamic range",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Note",
+          "value": "*Available in the EVF when in P, A, S and M modes. Art filter, WB and exposure are not reflected in EVF.",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Brightness adjustment",
+          "value": "+/- 7 levels",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Touch Control functions",
+          "value": "AF area enlargement, AF area selection, Art Filter, Enlargement, Frame forward/backward, Live Guide, Magnified playback, Scene Modes, Shooting mode, Shutter release, Super Control Panel, Wi-Fi connection",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Detection",
+          "value": "2-axis",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Field of view",
+          "value": "Approx. 100%",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Dynamic range expansion",
+          "value": "When in HDR1 or HDR2",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "类型",
+          "value": "Sensor shift",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Modes",
+          "value": "Five-dimensional, vertical or horizontal activation, automatic",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Effective Compensation Range",
+          "value": "Up to 7.5 EV steps Sync IS Up to 6.5 EV steps",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Note",
+          "value": "Based on CIPA measurement conditions",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Method",
+          "value": "TTL phase difference detection system, contrast detection system (when non high-speed contrast AF compatible lens is used, it works as MF assist)",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Predictive AF",
+          "value": "Available",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Face Detection extension",
+          "value": "Eye Detect AF: Off, Left side priority, Near side priority, Right side priority",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Note",
+          "value": "* All cross type",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "AF illuminator",
+          "value": "Equipped",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "AF lock",
+          "value": "Available, Locked by first position of shutter release button in single AF mode, AE/AF lock button (customised)",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "AF tracking",
+          "value": "Available, Available in continuous AF mode",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Number of images",
+          "value": "3 - 999 shots",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Step size",
+          "value": "10 levels",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Modes",
+          "value": "AF* Tracking, Continuous AF*, Manual focus, Preset MF**, Single AF*, Stacking, Starry Sky AF",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Note",
+          "value": "* incl. manual override ** Distance setting values are rough estimates and only AF lenses can be used.",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Back light effect",
+          "value": "On / Off",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Intensity",
+          "value": "High / Normal / Low",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Technology",
+          "value": "8 shots are taken at different focus points and automatically composited together into a single image",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Compatible Converter",
+          "value": "1.4x Teleconverter MC-14, 2x Teleconverter MC-20",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Note",
+          "value": "Angle of view becomes slightly smaller",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Modes",
+          "value": "Aperture priority, Bulb, Custom, HDR, Manual, Movie, Programme automatic, Shutter priority, Time",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "HDR bracketing",
+          "value": "3 / 5 frames ( +/- 2 / 3 EV steps ) 7 frames ( +/- 2 EV steps )",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "AE lock",
+          "value": "Available",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Enhancement function",
+          "value": "Shadow Adjustment Technology Flicker Scan: Available for M, S and silent mode (can be confirmed in Live View)",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "My Mode",
+          "value": "3 settings storable",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Max. number of frames",
+          "value": "2 frames (shooting)",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Max. number (editing)",
+          "value": "3 frames (editing)",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Auto gain control",
+          "value": "Available",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Frame assistance",
+          "value": "Live View",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Method",
+          "value": "TTL open aperture light metering",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Zones",
+          "value": "324 zones Multi-pattern Sensing System",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Detection range",
+          "value": "-2 - 20 EV (17mm f2.8, ISO 100)",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Modes",
+          "value": "Centre weighted metering, ESP light metering, Highlight, Shadow, Spot metering",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Modes",
+          "value": "Bleach Bypass, Cross Process, Diorama, Dramatic Tone, Gentle Sepia, Grainy Film, Instant Film, Key Line, Light Tone, Pale & Light Color, Partial Color*, Pin Hole, Pop Art, Soft Focus, Vintage, Water Color",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Variation / Effect",
+          "value": "Available",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Note",
+          "value": "* 18 colours selectable",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Auto",
+          "value": "(customisable, default ISO LOW - 6400)",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Manual",
+          "value": "ISO LOW - 25600 in 1/3 or 1 EV ISO steps",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Bulb mode",
+          "value": "Up to 30 minutes (selectable longest time in the menu, default: 8 minutes)",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Start delay",
+          "value": "0, 1/8, 1/4, 1/2, 1, 2, 4, 8, 15. 30s",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Note",
+          "value": "You need to install OM Workspace to develop on a PC.",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Start delay",
+          "value": "0, 1/8, 1/4, 1/2, 1, 2, 4, 8, 15, 30s",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Note",
+          "value": "* For speeds over 1/320 sec., mechanical shutter will automatically be selected.",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Stills",
+          "value": "1/7634 - 1/50s",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Note",
+          "value": "* Frame rates greater 30fps are limited to their reciprocal value",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "AUTO WB system",
+          "value": "Advanced detection system with Live MOS sensor",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Custom WB",
+          "value": "1 setting can be registered at Kelvin temperature (2000K - 14000K)",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Preset values",
+          "value": "Flash, Flourescent 1, Overcast, Shade, Sunlight, Tungsten, Underwater",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Speed (H)",
+          "value": "Approx. 10fps Max. number of frames: RAW 149 / JPG (LF): Up to card capacity",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Speed (L)",
+          "value": "6fps Max. number of frames: RAW / JPG (LF): Up to card capacity",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Speed (H)",
+          "value": "Approx. 30fps",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Speed (L)",
+          "value": "Approx. 10fps",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Speed (H)",
+          "value": "Approx. 30fps Max. number of frames: RAW 18 / JPG (LF): 20",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Speed (L)",
+          "value": "Approx. 10fps Max. number of frames: RAW 138 / JPG (LF): Up to card capacity",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Conditions",
+          "value": "Memory card: KIOXIA KSDXU-A064G When using the M.Zuiko Digital ED 12-40mm F2.8 Pro Maximum sequential shooting speed may be affected by several factors including lens used, brightness, aperture, shutter speed, and ISO setting. The actual shooting speed may become slower than set by a few frames per second. When using ISO Bracketing, performance will be affected at ISO 2000 or above.",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Frame count limiter",
+          "value": "1- 99 frames / Off (unlimited frames) (incl. pre-shutter frames)",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Settings",
+          "value": "Interval: 1s - 24h Max. number of frames: 9999",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Fisheye compensation",
+          "value": "Available when M.Zuiko Digital ED 8mm Fisheye PRO is attached Angle of view adjustable in 3 levels Compensation automatically ON when using Underwater Modes, available (can be confirmed in Live View)",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Gradation",
+          "value": "4 levels (auto, high key, normal, low key)",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Black & White toning",
+          "value": "Sepia, Blue, Purple or Green in Black & White mode",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Contrast",
+          "value": "5 levels",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Engine",
+          "value": "TruePic™ IX",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Saturation",
+          "value": "5 levels",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Sharpness + Contrast",
+          "value": "5 levels",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Tele converter effect",
+          "value": "2x",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Modes",
+          "value": "2nd curtain and slow synchronisation, Auto, Fill-in for exclusive flash, Manual, Red-eye reduction, Slow synchronisation",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "类型",
+          "value": "AUTO, FP MANUAL, FP TTL AUTO, MANUAL, TTL AUTO",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "X-sync speed",
+          "value": "1/250s / 1/8000s (Super FP Mode)",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Intensity",
+          "value": "+/- 3 EV ( 1/3, 1/2, 1 EV steps )",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Note",
+          "value": "Note: Some functions are only available if they are supported by the external flash.",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Control method",
+          "value": "Triggered and controlled (Olympus Wireless RC Flash system)",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Group setting",
+          "value": "4 groups",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Number of channels",
+          "value": "4 channels",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Aspect ratio",
+          "value": "4:3 / 3:2 / 16:9 / 6:6 / 3:4",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "DCF",
+          "value": "Applied",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "EXIF",
+          "value": "2.3",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Large",
+          "value": "5184 x 3888 Fine (compression: 1/4)",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Recording format",
+          "value": "MOV(MPEG-4AVC/H.264)",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Picture mode",
+          "value": "Flat, OM-Log400, OM-Cinema1, OM-Cinema2",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Time code",
+          "value": "Rec run / Free run Drop frame / Non-drop frame ALL-I: ~ 202 Mbps FullHD IPB (SF: ~52Mbps, F: ~30Mbps) HD IPB (SF: ~26Mbps, F: ~14Mbps, N: ~10Mbps)",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Note",
+          "value": "* Frame rate may drop when using certain art filter",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Note",
+          "value": "Class 10 or higher SD card is recommended for movie shooting UHS-II or UHS-I U3 card is recommended for ALL-I shooting",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Maximum Recording Time",
+          "value": "Up to card capacity",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Note",
+          "value": "Frame rate limited to 30fps or lower",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Fast motion",
+          "value": "Available",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Flicker Scan",
+          "value": "Available in M mode (can be confirmed in Live View)",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Note",
+          "value": "While recording, footage is simultaneously displayed on the HDMI monitor and on the camera, but the info display is shown only on either one of the two. While playing movies, footage is simultaneously displayed on the HDMI monitor (normal size) and on the camera (normal size or enlarged).",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Record mode",
+          "value": "Only video signal is processed",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Note",
+          "value": "Movie quality is set to YCbCr 4:2:2 (8 bit), frame rate follows movie setting (24p, 30p and 60p settings are not recommended.), and sound will be recorded.",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "High-Speed Recording",
+          "value": "1920x1080 (MOV) / 120fps",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Time lapse",
+          "value": "4k, 1080p, 720p (AVI Motion JPEG®)",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Slow motion",
+          "value": "Available",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Recording format",
+          "value": "High quality sound recording (Stereo linear PCM/24-bit, Sampling frequency 96kHz) Stereo PCM/16bit, 48kHz, Wave Format Base",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Speaker",
+          "value": "Built-in mono speaker",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Image footage",
+          "value": "30s",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Functions",
+          "value": "Slate Tone / Synchronised Audio Rec-Movie Rec",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Devices",
+          "value": "Compatible with: LS-100, LS-P4, LS-P5",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Modes",
+          "value": "Calendar, Enlargement, Index, Movie, Single-frame",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Highlight/Shadow point warning",
+          "value": "Available",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Histogram in playback mode",
+          "value": "Available",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Auto rotation",
+          "value": "Available",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Erase modes",
+          "value": "Single, All, Selected",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Image protect mode",
+          "value": "Single frame, Selected frames, All Frames, Release protect (Single/All selected)",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Editing functions",
+          "value": "Aspect ratio, Black & White, Correction of brightness, Correction of colour balance, Correction of saturation, e-Portrait, RAW data edit, Red-eye reduction, Resize, Sepia, Shadow Adjustment, Trimming",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Programmable button",
+          "value": "Equipped",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Fn Button",
+          "value": "Equipped",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "My Mode",
+          "value": "4 settings storable (Can be set to mode dial.)",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Factory reset",
+          "value": "Full / Basic",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Menu languages in camera",
+          "value": "Croatian, Czech, Danish, Dutch, English, Estonian, Finnish, French, German, Greek, Hungarian, Italian, Latvian, Lithuanian, Norwegian, Polish, Portuguese, Russian, Serbian, Slovenian, Spanish, Swedish, Turkish, Ukrainian",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Hot shoe",
+          "value": "Equipped",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Communication method",
+          "value": "Bluetooth® Low Energy Ver.4.2",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Media",
+          "value": "SD Memory Card (SDHC, SDXC, UHS-I, UHS-II compatible) Class 10 or higher SD card is recommended for movie shooting UHS-II or UHS-I U3 card is recommended for 4K, C4K, ALL-I shooting.",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "SAR",
+          "value": "0.36W/kg",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Note",
+          "value": "SAR quantifies the maximum level of exposure of the user to electromagnetic waves, when using the device close to the head. SAR shall not exceed 2W/kg in accordance with regulations of France.",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Note",
+          "value": "* \"HDMI\", the HDMI logo and \"High-Definition Multimedia Interface\" are trademarks or registered trademarks of HDMI Licensing LLC. The Bluetooth® word mark and logos are registered trademarks owned by the Bluetooth SIG, Inc. and any use of such marks by OLYMPUS CORPORATION is under license. Wi-Fi is a registered trademark of the Wi-Fi Alliance.",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Freezeproof",
+          "value": "-10°C",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Sleep mode",
+          "value": "1, 3, 5, 10 min. and off selectable.",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Width",
+          "value": "125.3mm",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Depth",
+          "value": "49.7mm",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Height",
+          "value": "85.2mm",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Humidity",
+          "value": "30 - 90% operation humidity / 10 - 90% storage humidity",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Temperature",
+          "value": "-10 - 40°C Operating temperature / -20 - 60°C storage temperature",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Part Name",
+          "value": "Material Name | CAS no.",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Anode",
+          "value": "Lithium-Silicon composite oxide | 10097-28-6/based material",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Cathode",
+          "value": "Lithium-Manganese composite oxide",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Solute",
+          "value": "Lithium imide salt",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Solvent",
+          "value": "Cyclic carbonate 1,2 dimethoxyethane (EGDME) | 110-71-4",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Cases",
+          "value": "Nickel plated stainless steel",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "(Tab)",
+          "value": "Nickel plated stainless steel",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "(Surface Treatment)",
+          "value": "Tin 100% | 7440-31-5",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        }
+      ]
+    },
+    {
+      "id": "g4",
+      "title": "镜头与机身",
+      "rows": [
+        {
+          "label": "镜头卡口",
+          "value": "Micro Four Thirds",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Lens IS priority",
+          "value": "Available",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Compatible Lenses",
+          "value": "100-400mm F5.0-6.3 IS, 12-100mm F4 IS PRO, 12-40mm F2.8 PRO, 12-40mm F2.8 PRO II, 12-45mm F4 PRO, 150-400mm F4.5 TC1.25x IS PRO, 300mm F4 PRO, 30mm F3.5 Macro, 40-150mm F2.8 PRO 40-150mm F4.0 PRO, 60mm F2.8 Macro, 7-14mm F2.8 PRO, 8-25mm F4 PRO, 8mm F1.8 Fisheye PRO",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "重量",
+          "value": "418g (including battery and memory card)",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Weight (body only)",
+          "value": "366g (body only)",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        }
+      ]
+    },
+    {
+      "id": "g5",
+      "title": "取景与显示",
+      "rows": [
+        {
+          "label": "Magnification",
+          "value": "Max. 1.37x with a 50mm lens set to infinity at -1 dioptre (depending on selected viewfinder style)",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Diopter adjustment",
+          "value": "Equipped -4.0 - +2.0 diopters / built-in type",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Displayed information",
+          "value": "AF confirmation mark, AF frame (super impose), AF lock, Aperture value, Auto bracket, Battery check, Exposure compensation indicator, Exposure compensation value indicator, Exposure level indicator, Exposure mode, Flash, FP flash, Highlight & Shadow, Histogram, IS activating mode, Level Gauge, Live Pre-view function, Metering mode, Number of storable sequential pictures, Shutter speed, White balance",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Monitor type",
+          "value": "Vari-angle LCD - Touch Panel",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Monitor size",
+          "value": "7.6cm / 3.0'' (3:2)",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Display",
+          "value": "Rear display and viewfinder",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Magnification levels",
+          "value": "3 / 5 / 7 / 10 / 14x",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Display modes",
+          "value": "Comparison, Grid, Grid (4 types), Histogram, Level Gauge, Magnified View, Off, Standard information",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Displayed information",
+          "value": "AE lock, AF confirmation mark, AF frame display, Aperture, Auto bracket, Battery check, Custom, Exposure compensation value, Face / Eye detection mode, Face detection, Flash intensity, Flash mode, Flash status, Focal length, Focus mode, Focus peaking, Highlight & Shadow, Histogram, IS activating mode, ISO, Level Gauge, Live ND, Metering mode, Number of storable pictures, Record mode, Sequential shooting mode, Shooting information, Shooting mode, Shutter speed, Spot metering area, Super FP, Touch Panel Condition, White Balance, Wi-Fi",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Displayed information",
+          "value": "AE bracketing, AEL notification, AF frame, Aperture value, Battery indicator, Colour saturation compensation value, Colour space, Contrast compensation value, Drive mode, Exposure compensation indicator, Exposure level view, Exposure mode, Face detection, Flash compensation value, Flash mode, Focus mode, Gradation, Histogram, Internal temperature warning, ISO, Metering mode, Noise reduction, Number of storable frames, Record mode, Sharpness compensation value, Shutter speed, White balance, White balance compensation value",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Monitor mode",
+          "value": "Video signal and info display is processed",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        }
+      ]
+    },
+    {
+      "id": "g6",
+      "title": "曝光与色彩",
+      "rows": [
+        {
+          "label": "Correction of color temperature",
+          "value": "+/- 7 levels",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Color balance",
+          "value": "+/- 7 levels Vivid (default) / Natural",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Color selection",
+          "value": "White, black, red, yellow",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "曝光补偿",
+          "value": "+/- 5 EV ( 1, 1/2, 1/3 steps ) Note: Monitor and EVF displays only up to ±3 EV.",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Exposure bracketing",
+          "value": "2 / 3 / 5 frames ( +/- 1/3, 2/3, 1 EV steps ) 7 frames ( +/- 1/3, 1/2, 2/3 EV steps )",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "ISO bracketing",
+          "value": "3 frames ( 1/3, 1/2, 1 EV steps )",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Keep warm color",
+          "value": "On / Off",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "White balance bracketing",
+          "value": "3 frames / +/- 2, 4, 6 mired steps",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Manual White balance (One-Touch)",
+          "value": "Available",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "One-touch white balance",
+          "value": "4 custom settings can be registered",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Exposure Modes",
+          "value": "Aperture priority, Manual, Programme automatic, Shutter priority",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Available Colours",
+          "value": "Black, Silver, Sand Beige",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        }
+      ]
+    },
+    {
+      "id": "g7",
+      "title": "对焦与拍摄",
+      "rows": [
+        {
+          "label": "Manual focus",
+          "value": "Available, with enlarged focusing area, focus peaking and focus indicator",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Focus areas",
+          "value": "121 points * / 121 points contrast AF All target, single target (normal / small), group target (5-area / 9-area / 25-area), custom target 1-4 (AF area and its increment steps selectable)",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Focus Bracketing Mode",
+          "value": "Compatible with: All Micro Four Thirds AF lenses",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Shutter type",
+          "value": "Computerised focal-plane shutter",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Self timer",
+          "value": "2s / 12s / Custom",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Shutter speed range",
+          "value": "1/8000 - 60s (in 1/3, 1/2, 1 EV steps)",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Shutter type",
+          "value": "Electronic shutter",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "快门速度",
+          "value": "1/8000 - 60s",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Shutter type",
+          "value": "Electronic first curtain shutter",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "快门速度",
+          "value": "1/320* - 60s",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "快门速度",
+          "value": "1/32000 - 60s",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Auto Flash adjustment",
+          "value": "Off / Auto WB / Flash",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Pre-shutter Frames",
+          "value": "0 - 14 frames (recorded by half release prior to full release)",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Compatible external flash",
+          "value": "FL-14, FL-20, FL-36R, FL-50R, FL-300R, FL-600R, FL-700WR, FL-900R, STF-8",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Compatible external flash",
+          "value": "FL-36R, FL-50R, FL-300R, FL-600R, FL-700WR, FL-900R",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Shooting information",
+          "value": "Off / On",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Wireless Shooting",
+          "value": "Bulb mode, Live Composite, Live View, Movie recording, P/A/S/M exposure modes, Power off, Rec View, Self timer, Short movie, Touch AF & Shutter, Zoom",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Image shooting",
+          "value": "310 shots (using Toshiba SDHC UHS-I Card Exceria with IS on, with no flashes attached , based on CIPA test standards)",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        }
+      ]
+    },
+    {
+      "id": "g8",
+      "title": "照片与存储",
+      "rows": [
+        {
+          "label": "Color space",
+          "value": "sRGB / AdobeRGB",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "JPEG",
+          "value": "Applied",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "RAW",
+          "value": "12bit",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "RAW & JPEG",
+          "value": "Applied parallel recording",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "RAW",
+          "value": "Applied",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "RAW",
+          "value": "5184 x 3888 compressed",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Max. file size",
+          "value": "4GB (AVCHD)",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        }
+      ]
+    },
+    {
+      "id": "g9",
+      "title": "连接与电源",
+      "rows": [
+        {
+          "label": "Radio wireless control",
+          "value": "Available",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "USB 2.0 High Speed",
+          "value": "Applied",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "USB 3",
+          "value": "Type C",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Wireless connectivity",
+          "value": "Bluetooth®, Wi-Fi",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Easy Connection",
+          "value": "QR code setting",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "Battery",
+          "value": "BLS-50 Lithium-Ion Battery (included)",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        },
+        {
+          "label": "USB charging",
+          "value": "Built-in battery can be charged with USB (when camera power is off)",
+          "sourceUrl": "https://explore.omsystem.com/us/en/om-5-mark-ii"
+        }
+      ]
+    }
+  ]
+}
