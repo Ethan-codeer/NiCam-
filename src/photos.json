@@ -1891,5 +1891,75 @@
     "height": 1109,
     "modifications": "尺寸适配、WebP 编码",
     "note": "准确型号的真实机身实拍"
+  },
+  "fujifilm-x-t50": {
+    "src": "https://www.mpb.com/media-service/d3e90b3f-c3d7-4de0-bdb3-937805155165",
+    "author": "MPB",
+    "sourceUrl": "https://www.mpb.com/en-us/product/fujifilm-x-t50",
+    "width": 2000,
+    "height": 1509
+  },
+  "fujifilm-x-s20": {
+    "src": "https://www.mpb.com/media-service/a35b388c-f074-4a16-9bc0-1ad0ad8469b9",
+    "author": "MPB",
+    "sourceUrl": "https://www.mpb.com/en-us/product/fujifilm-x-s20",
+    "width": 1696,
+    "height": 1280
+  },
+  "fujifilm-x-e4": {
+    "src": "https://www.mpb.com/media-service/fc49719f-f49a-41f8-8fea-4fc5f7615612",
+    "author": "MPB",
+    "sourceUrl": "https://www.mpb.com/en-us/product/fujifilm-x-e4",
+    "width": 1696,
+    "height": 1280
+  },
+  "leica-m11": {
+    "src": "https://www.mpb.com/media-service/505450d4-49ef-47e6-9ba1-9ab2f16234c0",
+    "author": "MPB",
+    "sourceUrl": "https://www.mpb.com/en-us/product/leica-m11",
+    "width": 2000,
+    "height": 1509
+  },
+  "pentax-k3iii": {
+    "src": "https://www.mpb.com/media-service/ee837b78-aa91-4e59-8e88-297103a7e722",
+    "author": "MPB",
+    "sourceUrl": "https://www.mpb.com/en-us/product/pentax-k-3-iii",
+    "width": 2000,
+    "height": 1509
+  },
+  "pentax-k1ii": {
+    "src": "https://www.mpb.com/media-service/e1fb6e37-9d0b-4a17-b793-304f037ff563",
+    "author": "MPB",
+    "sourceUrl": "https://www.mpb.com/en-us/product/pentax-k-1-mark-ii",
+    "width": 1696,
+    "height": 1280
+  },
+  "ricoh-gr-iiix": {
+    "src": "https://www.mpb.com/media-service/fce34e45-863c-49e1-9de2-991961d481fa",
+    "author": "MPB",
+    "sourceUrl": "https://www.mpb.com/en-us/product/ricoh-gr-iiix",
+    "width": 1696,
+    "height": 1280
+  },
+  "olympus-om1ii": {
+    "src": "https://www.mpb.com/media-service/39d29112-519c-4283-8db4-9ba542619463",
+    "author": "MPB",
+    "sourceUrl": "https://www.mpb.com/en-us/product/om-system-om-1-mark-ii",
+    "width": 2000,
+    "height": 1509
+  },
+  "panasonic-g9ii": {
+    "src": "https://www.mpb.com/media-service/caf23e1e-ccb3-4a53-8aff-ba397a14e6d1",
+    "author": "MPB",
+    "sourceUrl": "https://www.mpb.com/en-us/product/panasonic-lumix-dc-g9-ii",
+    "width": 1696,
+    "height": 1280
+  },
+  "hasselblad-x2d-ii": {
+    "src": "https://www.mpb.com/media-service/78152528-620a-4287-8d91-3cb2dfce933d",
+    "author": "MPB",
+    "sourceUrl": "https://www.mpb.com/en-us/product/hasselblad-x2d-ii-100c",
+    "width": 2736,
+    "height": 1824
   }
 }

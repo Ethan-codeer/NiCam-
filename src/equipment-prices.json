@@ -6438,5 +6438,79 @@
     "maxAmount": 939,
     "observedOn": "2026-12-01",
     "sourceUrl": "https://www.mpb.com/en-us/product/sony-cyber-shot-rx100-mark-iv"
+  },
+  "fujifilm-x-t50": {
+    "amount": 1229,
+    "currency": "USD",
+    "basis": "MPB 美国站二手挂牌价",
+    "sourceUrl": "https://www.mpb.com/en-us/product/fujifilm-x-t50",
+    "observedOn": "2026-12-02",
+    "maxAmount": 1349
+  },
+  "fujifilm-x-s20": {
+    "amount": 1169,
+    "currency": "USD",
+    "basis": "MPB 美国站二手挂牌价",
+    "sourceUrl": "https://www.mpb.com/en-us/product/fujifilm-x-s20",
+    "observedOn": "2026-12-02",
+    "maxAmount": 1339
+  },
+  "fujifilm-x-e4": {
+    "amount": 999,
+    "currency": "USD",
+    "basis": "MPB 美国站二手挂牌价",
+    "sourceUrl": "https://www.mpb.com/en-us/product/fujifilm-x-e4",
+    "observedOn": "2026-12-02",
+    "maxAmount": 1109
+  },
+  "leica-m11": {
+    "amount": 8995,
+    "currency": "USD",
+    "basis": "美国首发机身参考价",
+    "sourceUrl": "https://www.dpreview.com/products/leica/slrs/leica_m11/"
+  },
+  "pentax-k3iii": {
+    "amount": 1999.95,
+    "currency": "USD",
+    "basis": "美国首发机身参考价",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/ricoh-announces-pentax-k-3-mark-iii-digital-slr-camera-301259028.html"
+  },
+  "pentax-k1ii": {
+    "amount": 1999.95,
+    "currency": "USD",
+    "basis": "美国首发机身参考价",
+    "sourceUrl": "https://us.ricoh-imaging.com/ricoh-announces-the-pentax-k-1-mark-ii-full-frame-digital-slr-camera/"
+  },
+  "ricoh-gr-iiix": {
+    "amount": 804,
+    "currency": "USD",
+    "basis": "MPB 美国站二手挂牌价",
+    "sourceUrl": "https://www.mpb.com/en-us/product/ricoh-gr-iiix",
+    "observedOn": "2026-12-02",
+    "maxAmount": 1149
+  },
+  "olympus-om1ii": {
+    "amount": 1629,
+    "currency": "USD",
+    "basis": "MPB 美国站二手挂牌价",
+    "sourceUrl": "https://www.mpb.com/en-us/product/om-system-om-1-mark-ii",
+    "observedOn": "2026-12-02",
+    "maxAmount": 1709
+  },
+  "panasonic-g9ii": {
+    "amount": 1169,
+    "currency": "USD",
+    "basis": "MPB 美国站二手挂牌价",
+    "sourceUrl": "https://www.mpb.com/en-us/product/panasonic-lumix-dc-g9-ii",
+    "observedOn": "2026-12-02",
+    "maxAmount": 1329
+  },
+  "hasselblad-x2d-ii": {
+    "amount": 6889,
+    "currency": "USD",
+    "basis": "MPB 美国站二手挂牌价",
+    "sourceUrl": "https://www.mpb.com/en-us/product/hasselblad-x2d-ii-100c",
+    "observedOn": "2026-12-02",
+    "maxAmount": 7199
   }
 }

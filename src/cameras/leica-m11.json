@@ -1,0 +1,331 @@
+{
+  "id": "leica-m11",
+  "name": "Leica M11",
+  "brand": "leica",
+  "year": null,
+  "format": "全画幅",
+  "type": "数码旁轴相机",
+  "megapixels": 60.3,
+  "width": 139,
+  "height": 80,
+  "depth": 38.5,
+  "description": "全画幅数码旁轴相机，采用 Leica M 卡口。",
+  "sourceUrl": "https://leica-camera.com/en-int/photography/cameras/m/m11-black/technical-specification",
+  "verification": "verified",
+  "digital": true,
+  "specGroups": [
+    {
+      "id": "g1",
+      "title": "镜头与机身",
+      "rows": [
+        {
+          "label": "相机类型",
+          "value": "Digital system camera with rangefinder",
+          "sourceUrl": "https://leica-camera.com/en-int/photography/cameras/m/m11-black/technical-specification"
+        },
+        {
+          "label": "尺寸",
+          "value": "139 x 38,5 x 80mm",
+          "sourceUrl": "https://leica-camera.com/en-int/photography/cameras/m/m11-black/technical-specification"
+        },
+        {
+          "label": "重量",
+          "value": "Black: approx. 530 g/455 g (with/without battery) Silver: approx. 640 g/565 g (with/without battery)",
+          "sourceUrl": "https://leica-camera.com/en-int/photography/cameras/m/m11-black/technical-specification"
+        },
+        {
+          "label": "Material",
+          "value": "Black: full-metal housing made of magnesium and aluminum, leatherette cover Silver: full-metal housing made of magnesium and brass, leatherette cover",
+          "sourceUrl": "https://leica-camera.com/en-int/photography/cameras/m/m11-black/technical-specification"
+        },
+        {
+          "label": "镜头卡口",
+          "value": "Leica M bayonet with additional sensor for 6-bit encoding",
+          "sourceUrl": "https://leica-camera.com/en-int/photography/cameras/m/m11-black/technical-specification"
+        },
+        {
+          "label": "Tripod thread",
+          "value": "A 1⁄4 DIN 4503 (1⁄4”) with stainless steel in the base",
+          "sourceUrl": "https://leica-camera.com/en-int/photography/cameras/m/m11-black/technical-specification"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "title": "其他规格",
+      "rows": [
+        {
+          "label": "Buffer memory",
+          "value": "3 GB",
+          "sourceUrl": "https://leica-camera.com/en-int/photography/cameras/m/m11-black/technical-specification"
+        },
+        {
+          "label": "Operating conditions",
+          "value": "+0 to +40°C",
+          "sourceUrl": "https://leica-camera.com/en-int/photography/cameras/m/m11-black/technical-specification"
+        },
+        {
+          "label": "Parallax compensation",
+          "value": "The horizontal and vertical difference between viewfinder and lens is compensated automatically in line with the relevant focus setting. Congruence of viewfinder and actual image. The size of the bright-line frame matches the distance: – at 2 m: the exact sensor size of approx. 23.9 x 35.8 mm – at infinity: (depending on focal length) approx. 7.3% (28 mm) to 18% (135 mm) – less than 2 m: less than sensor size",
+          "sourceUrl": "https://leica-camera.com/en-int/photography/cameras/m/m11-black/technical-specification"
+        },
+        {
+          "label": "Large-base rangefinder",
+          "value": "Split or superimposed image rangefinder shown as a bright field at the center of the viewfinder image",
+          "sourceUrl": "https://leica-camera.com/en-int/photography/cameras/m/m11-black/technical-specification"
+        },
+        {
+          "label": "LCD panel",
+          "value": "2.95” (Active Matrix TFT), Gorilla Glass 5 cover glass, 2 332 800 dots, format 3:2, touch control available",
+          "sourceUrl": "https://leica-camera.com/en-int/photography/cameras/m/m11-black/technical-specification"
+        },
+        {
+          "label": "Automatic bracketing",
+          "value": "3 or 5 shots, graduations between shoots up to 3 EV, in 1⁄3 EV increments, additional optional exposure compensation: up to ±3 EV",
+          "sourceUrl": "https://leica-camera.com/en-int/photography/cameras/m/m11-black/technical-specification"
+        },
+        {
+          "label": "WLAN",
+          "value": "The Leica FOTOS app is required to use the WLAN function. The Leica app is available from the Apple App Store™ or the Google Play Store™. 2.4 GHz/5 GHz* dual band IEEE802.11 a/b/g/n/ac Wave2 WLAN (standard WLAN protocol), encryption method: WLAN-kompatible WPA™/WPA2™, access method: infrastructure mode",
+          "sourceUrl": "https://leica-camera.com/en-int/photography/cameras/m/m11-black/technical-specification"
+        },
+        {
+          "label": "GPS* * Available after Firmware Update during second half of 2022",
+          "value": "Geotagging via Leica FOTOS app using Bluetooth",
+          "sourceUrl": "https://leica-camera.com/en-int/photography/cameras/m/m11-black/technical-specification"
+        },
+        {
+          "label": "Menu languages",
+          "value": "English, German, French, Italian, Spanish, Russian, Japanese, Simplified Chinese, Traditional Chinese, Korean, Portuguese",
+          "sourceUrl": "https://leica-camera.com/en-int/photography/cameras/m/m11-black/technical-specification"
+        },
+        {
+          "label": "Charger (Leica BC-SCL7)",
+          "value": "Input: USB-C DC 5 V, 2 A, output: DC 8.4 V, 1 A, operating conditions: +10°C to +35°C",
+          "sourceUrl": "https://leica-camera.com/en-int/photography/cameras/m/m11-black/technical-specification"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "title": "传感器与防抖",
+      "rows": [
+        {
+          "label": "传感器尺寸",
+          "value": "CMOS sensor, pixel pitch: 3.76 μm, 35 mm: 9528 x 6328 pixels (60.3 MP)",
+          "sourceUrl": "https://leica-camera.com/en-int/photography/cameras/m/m11-black/technical-specification"
+        },
+        {
+          "label": "图像处理器",
+          "value": "Leica Maestro series (Maestro III)",
+          "sourceUrl": "https://leica-camera.com/en-int/photography/cameras/m/m11-black/technical-specification"
+        },
+        {
+          "label": "Filter",
+          "value": "RGB color filter, UV/IR filter, no low-pass filter",
+          "sourceUrl": "https://leica-camera.com/en-int/photography/cameras/m/m11-black/technical-specification"
+        },
+        {
+          "label": "Image resolution",
+          "value": "DNG™ L-DNG 60,3 MP 9528 x 6328 pixels M-DNG 36,5 MP 7416 x 4928 pixels S-DNG 18,4 MP 5272 x 3498 pixels JPG L-JPG 60,1 MP 9504 x 6320 pixels M-JPG 36,2 MP 7392 x 4896 pixels S-JPG 18,2 MP 5248 x 3472 pixels The entire sensor surface will always be used irrespective of format and resolution. Digital Zoom 1.3x and 1.8x available (always based on L-DNG or L-JPG).",
+          "sourceUrl": "https://leica-camera.com/en-int/photography/cameras/m/m11-black/technical-specification"
+        }
+      ]
+    },
+    {
+      "id": "g4",
+      "title": "照片与存储",
+      "rows": [
+        {
+          "label": "存储介质",
+          "value": "UHS-II (recommended), UHS-I, SD/SDHC/SDXC memory card (SDXC cards up to 2 TB, internal memory 64 GB)",
+          "sourceUrl": "https://leica-camera.com/en-int/photography/cameras/m/m11-black/technical-specification"
+        },
+        {
+          "label": "File formats",
+          "value": "DNG™ (raw data, loss-free compression), DNG + JPG, JPG (DCF, Exif 2.30)",
+          "sourceUrl": "https://leica-camera.com/en-int/photography/cameras/m/m11-black/technical-specification"
+        },
+        {
+          "label": "File size",
+          "value": "DNG™ L-DNG approx. 70–120 MB M-DNG approx. 40–70 MB S-DNG approx. 20–40 MB JPG L-JPG approx. 15–30 MB M-JPG approx. 9–18 MB S-JPG approx. 5–9 MB JPG: depending on resolution and image content",
+          "sourceUrl": "https://leica-camera.com/en-int/photography/cameras/m/m11-black/technical-specification"
+        },
+        {
+          "label": "Color space",
+          "value": "sRGB",
+          "sourceUrl": "https://leica-camera.com/en-int/photography/cameras/m/m11-black/technical-specification"
+        }
+      ]
+    },
+    {
+      "id": "g5",
+      "title": "连接与电源",
+      "rows": [
+        {
+          "label": "Interfaces",
+          "value": "ISO accessory shoe with additional control contacts for Leica flash units and Leica Visoflex 2 viewfinder (optional accessory), USB 3.1 Gen1 Typ-C",
+          "sourceUrl": "https://leica-camera.com/en-int/photography/cameras/m/m11-black/technical-specification"
+        },
+        {
+          "label": "Bluetooth* *Available after Firmware Update during the second half of 2022",
+          "value": "Bluetooth v4.2 BR/EDR/LE, BR/DR-channel 1-79, LE-channel 0-39 (2402–2480 MHz)",
+          "sourceUrl": "https://leica-camera.com/en-int/photography/cameras/m/m11-black/technical-specification"
+        },
+        {
+          "label": "Rechargeable battery (Leica BP-SCL7)",
+          "value": "Li-Ion (Lithium-Polymer) rechargeable battery, rated voltage: 7.4 V / capacity: 1800 mAh, Charging voltage/current: DC 1000 mAh, 7.4 V, operating conditions: +10°C to +35°C (charging) / +0°C to +40°C (discharged)",
+          "sourceUrl": "https://leica-camera.com/en-int/photography/cameras/m/m11-black/technical-specification"
+        },
+        {
+          "label": "Power pack (Leica ACA-SCL7)",
+          "value": "Input: AC 110 V - 240 V ~ 50/60 Hz, 0.3 A, output: DC 5 V, 2 A, operating conditions: +10°C to +35°C",
+          "sourceUrl": "https://leica-camera.com/en-int/photography/cameras/m/m11-black/technical-specification"
+        },
+        {
+          "label": "USB Power supply",
+          "value": "When in standby mode or Off: USB charging function When On: USB power supply and intermittent charging",
+          "sourceUrl": "https://leica-camera.com/en-int/photography/cameras/m/m11-black/technical-specification"
+        }
+      ]
+    },
+    {
+      "id": "g6",
+      "title": "曝光与色彩",
+      "rows": [
+        {
+          "label": "Color depth",
+          "value": "DNG™: 14 Bit, JPG: 8 Bit",
+          "sourceUrl": "https://leica-camera.com/en-int/photography/cameras/m/m11-black/technical-specification"
+        },
+        {
+          "label": "Exposure metering",
+          "value": "TTL (exposure metering through the lens), with working aperture",
+          "sourceUrl": "https://leica-camera.com/en-int/photography/cameras/m/m11-black/technical-specification"
+        },
+        {
+          "label": "Metering principle",
+          "value": "Exposure metering is done by the image sensor for all exposure metering methods (in Live View mode and in rangefinder mode)",
+          "sourceUrl": "https://leica-camera.com/en-int/photography/cameras/m/m11-black/technical-specification"
+        },
+        {
+          "label": "Exposure metering methods",
+          "value": "Spot, Center-Weighted, Multi-Field",
+          "sourceUrl": "https://leica-camera.com/en-int/photography/cameras/m/m11-black/technical-specification"
+        },
+        {
+          "label": "Exposure modes",
+          "value": "Aperture priority mode (A): Automatic shutter speed control with manual aperture preselection Manual (M): manual setting for shutter speed and aperture",
+          "sourceUrl": "https://leica-camera.com/en-int/photography/cameras/m/m11-black/technical-specification"
+        },
+        {
+          "label": "曝光补偿",
+          "value": "±3 EV in 1⁄3 EV increments",
+          "sourceUrl": "https://leica-camera.com/en-int/photography/cameras/m/m11-black/technical-specification"
+        },
+        {
+          "label": "ISO sensitivity range",
+          "value": "Auto ISO: IS0 64 (native) to ISO 50 000, also available in flash mode Manual: ISO 64 to ISO 50,000",
+          "sourceUrl": "https://leica-camera.com/en-int/photography/cameras/m/m11-black/technical-specification"
+        },
+        {
+          "label": "白平衡",
+          "value": "Automatic (Auto), Default (Daylight - 5200 K, Cloudy - 6100 K, Shadow - 6600 K, Tungsten - 2950 K, HMI - 5700 K, Fluorescent (warm) - 3650 K, Fluorescent (cool) - 5800 K, Flash - 6600 K), manual metering (Gray card), manual color temperature setting (Color Temperature, 2000 K to 11,500 K)",
+          "sourceUrl": "https://leica-camera.com/en-int/photography/cameras/m/m11-black/technical-specification"
+        },
+        {
+          "label": "Metering principle",
+          "value": "Flash exposure metering is done by the image sensor for all exposure metering methods (in Live View mode and in rangefinder mode)",
+          "sourceUrl": "https://leica-camera.com/en-int/photography/cameras/m/m11-black/technical-specification"
+        }
+      ]
+    },
+    {
+      "id": "g7",
+      "title": "取景与显示",
+      "rows": [
+        {
+          "label": "取景器",
+          "value": "Large, bright-line rangefinder with automatic parallax compensation, suitable for -0.5 dpt; optional corrective lenses available: -3 to +3 dpt",
+          "sourceUrl": "https://leica-camera.com/en-int/photography/cameras/m/m11-black/technical-specification"
+        },
+        {
+          "label": "Display",
+          "value": "Four-digit digital display with items show on the top and bottom, Image field limiter: two lit frames: 35 mm + 135 mm, 28 mm + 90 mm, 50 mm + 75 mm (automatic switchover when lens is attached)",
+          "sourceUrl": "https://leica-camera.com/en-int/photography/cameras/m/m11-black/technical-specification"
+        },
+        {
+          "label": "Viewfinder magnification",
+          "value": "x0.73 (all lenses)",
+          "sourceUrl": "https://leica-camera.com/en-int/photography/cameras/m/m11-black/technical-specification"
+        }
+      ]
+    },
+    {
+      "id": "g8",
+      "title": "对焦与拍摄",
+      "rows": [
+        {
+          "label": "Shutter type",
+          "value": "Electronically controlled focal plane shutter and electronic shutter function",
+          "sourceUrl": "https://leica-camera.com/en-int/photography/cameras/m/m11-black/technical-specification"
+        },
+        {
+          "label": "Shutter speeds",
+          "value": "Mech. shutter: 60 min to 1⁄4000 s Electro. shutter function: 60 s to 1⁄16000 s Flash Synch: up to 1⁄180 s Optional noise reduction via additional “black picture” (can be disabled)",
+          "sourceUrl": "https://leica-camera.com/en-int/photography/cameras/m/m11-black/technical-specification"
+        },
+        {
+          "label": "Shutter button",
+          "value": "Two-stage (1st stage: activation of the camera electronics including exposure metering and metering memory lock, 2nd stage: taking the picture)",
+          "sourceUrl": "https://leica-camera.com/en-int/photography/cameras/m/m11-black/technical-specification"
+        },
+        {
+          "label": "Self-timer",
+          "value": "Delay time: 2 s or 12 s",
+          "sourceUrl": "https://leica-camera.com/en-int/photography/cameras/m/m11-black/technical-specification"
+        },
+        {
+          "label": "Burst shooting",
+          "value": "Single Continuous - Low Speed (3 fps) Continuous - High Speed (4.5 fps) Interval Shooting Exposure Bracketing",
+          "sourceUrl": "https://leica-camera.com/en-int/photography/cameras/m/m11-black/technical-specification"
+        },
+        {
+          "label": "Focus range",
+          "value": "70 cm to ∞",
+          "sourceUrl": "https://leica-camera.com/en-int/photography/cameras/m/m11-black/technical-specification"
+        },
+        {
+          "label": "Focus mode",
+          "value": "Manual (focus assist functions Magnification and Focus Peaking available)",
+          "sourceUrl": "https://leica-camera.com/en-int/photography/cameras/m/m11-black/technical-specification"
+        },
+        {
+          "label": "Flash unit connector",
+          "value": "Via the accessory shoe",
+          "sourceUrl": "https://leica-camera.com/en-int/photography/cameras/m/m11-black/technical-specification"
+        },
+        {
+          "label": "Flash sync time",
+          "value": "1⁄180 s, slower shutter speeds available, automatic switchover to TTL linear flash mode with HSS-compatible Leica system flash units if sync time is undercut",
+          "sourceUrl": "https://leica-camera.com/en-int/photography/cameras/m/m11-black/technical-specification"
+        },
+        {
+          "label": "Flash exposure metering",
+          "value": "Using center-weighted TTL pre-flash metering with Leica flash units (SF 26, SF 40, SF 58, SF 60, SF 64) or with system-compatible flash units, remote controlled flash SF C1",
+          "sourceUrl": "https://leica-camera.com/en-int/photography/cameras/m/m11-black/technical-specification"
+        },
+        {
+          "label": "Flash exposure compensation",
+          "value": "SF 40: ±2 EV in 1⁄2 EV increments SF 60: ±2 EV in 1⁄3 EV increments Other: ±3 EV in 1⁄3 EV increments",
+          "sourceUrl": "https://leica-camera.com/en-int/photography/cameras/m/m11-black/technical-specification"
+        },
+        {
+          "label": "Displays in flash mode (in the viewfinder only)",
+          "value": "Flash icon: Connection of an external flash unit",
+          "sourceUrl": "https://leica-camera.com/en-int/photography/cameras/m/m11-black/technical-specification"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,322 @@
+{
+  "id": "ricoh-gr-iiix",
+  "name": "Ricoh GR IIIx",
+  "brand": "ricoh",
+  "year": null,
+  "format": "APS-C",
+  "type": "固定镜头相机",
+  "megapixels": 24.24,
+  "width": 109.4,
+  "height": 61.9,
+  "depth": 35.2,
+  "description": "采用 26.1 mm F2.8 固定镜头，等效约 40 mm。",
+  "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-3/spec/",
+  "verification": "verified",
+  "digital": true,
+  "specGroups": [
+    {
+      "id": "g1",
+      "title": "镜头与机身",
+      "rows": [
+        {
+          "label": "镜头结构",
+          "value": "7 elements in 5 groups (2 aspherical lens elements)",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-3/spec/"
+        },
+        {
+          "label": "Focus Range (From lens face)",
+          "value": "Normal: Approx. 0.2m～ ∞ , Macro Mode: Approx. 0.12m～0.24m",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-3/spec/"
+        },
+        {
+          "label": "Lens adapter pin",
+          "value": "Available",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-3/spec/"
+        },
+        {
+          "label": "尺寸",
+          "value": "Approx. 109.4(W)×61.9(H)×35.2(D)mm (excluding protrusions) Lens part：35.2(D)mm Body part：26.5(D)mm",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-3/spec/"
+        },
+        {
+          "label": "重量",
+          "value": "Approx. 262g (Included dedicated battery and SD memory card), Approx. 232g (Body only)",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-3/spec/"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "title": "其他规格",
+      "rows": [
+        {
+          "label": "焦距与光圈",
+          "value": "26.1mm　(Approx. 40mm in 35mm equivalent focal length), F2.8～F16",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-3/spec/"
+        },
+        {
+          "label": "类型",
+          "value": "Hybrid AF (Image plane phase-matching and Contrast detection)",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-3/spec/"
+        },
+        {
+          "label": "Full Press Snap",
+          "value": "Performs shooting by focusing at the Snap distance with a single press of the Shutter Release Button or a touch of the LCD Monitor* *The latest firmware is required to use the full feature with GR III. Click here for more details.",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-3/spec/"
+        },
+        {
+          "label": "Face/Eye Detection",
+          "value": "ON, Use only in Auto-area, OFF *The latest firmware is required to use Eye detection with GR III. Click here for more details.",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-3/spec/"
+        },
+        {
+          "label": "EV Compensation",
+          "value": "Still Image: ±5EV, 1/3EV steps, Movie: ±2EV, 1/3EV steps",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-3/spec/"
+        },
+        {
+          "label": "Fine Adjustment",
+          "value": "Adjustable ±14 steps on A-B axis or G-M axis",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-3/spec/"
+        },
+        {
+          "label": "Crop",
+          "value": "50mm, 71mm, OFF",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-3/spec/"
+        },
+        {
+          "label": "Image Control",
+          "value": "Standard, Vivid, Monotone, Soft Monotone, Hard Monotone, Hi-Contrast B&W, Positive Film, Negative Film**, Bleach Bypass, Retro, Cross Processing*, HDR Tone, Custom1, Custom2 Adjust parameters: Saturation, Hue, High/Low Key Adjustment, Contrast, Contrast (Highlight), Contrast (Shadow), Sharpness, Shading, Clarity, Toning, Filter Effect, Grain Effect*, HDR Tone Level, Color Tone* (Adjust parameter varies depending on the selected image setting) **The latest firmware is required to use the full feature. Click here for more details. *The latest firmware is required to use the full feature with GR III. Click here for more details.",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-3/spec/"
+        },
+        {
+          "label": "Dynamic Range Correction",
+          "value": "Highlight Correction, Shadow Correction",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-3/spec/"
+        },
+        {
+          "label": "Noise Reduction",
+          "value": "Slow Shutter Speed Noise Reduction, High-ISO Noise Reduction",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-3/spec/"
+        },
+        {
+          "label": "Horizon Correction*",
+          "value": "SR On: correction up to 1 degrees, SR Off: correction up to 1.5 degrees *The latest firmware is required to use the full feature with GR III. Click here for more details.",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-3/spec/"
+        },
+        {
+          "label": "Playback View",
+          "value": "Single frame, Multi-image (20, 48 frames), Display magnification (up to 16x, 100% view\n\t\t\t\t\t\t\t\t\tand Quick Zoom view available), Histogram (Y histogram, RGB histogram), Grid display\n\t\t\t\t\t\t\t\t\t(3x3 Grid, 4x4 Grid), Bright area warning, Auto Image Rotation, Calendar Filmstrip Display* *The latest firmware is required to use the full feature.Click here for more details.",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-3/spec/"
+        },
+        {
+          "label": "Edit",
+          "value": "Delete, Protect, Image Rotation, Image Copy, File Transfer, Resize, Cropping (Aspect ratio and Slant adjustment* available), Levels Adjustment, White Balance Adjustment, Color Moiré Correction, Movie Edit (Cut), Movie Edit (Divide) *The latest firmware is required to use the full feature with GR III. Click here for more details.",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-3/spec/"
+        },
+        {
+          "label": "类型",
+          "value": "3.0 inch TFT color LCD (aspect ratio 3:2), Approx. 1037K dots, Wide viewing angle,\n\t\t\t\t\t\t\t\t\tAir-gapless tempered glass",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-3/spec/"
+        },
+        {
+          "label": "Touch Screen",
+          "value": "Capacitive sensing method",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-3/spec/"
+        },
+        {
+          "label": "Adjustments",
+          "value": "Brightness, Saturation, Blue/Amber, Green/Magenta, Outdoor View Setting: ±2 Steps",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-3/spec/"
+        },
+        {
+          "label": "Standards",
+          "value": "IEEE 802.11b/g/n (HT20) (Wireless LAN standard protocol)",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-3/spec/"
+        },
+        {
+          "label": "Frequency (Center Frequency)",
+          "value": "2412MHz～2462MHz (1ch～11ch)",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-3/spec/"
+        },
+        {
+          "label": "Security",
+          "value": "Authentication: WPA2, Encryption: AES",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-3/spec/"
+        },
+        {
+          "label": "Standards",
+          "value": "Bluetooth ® v4.2 (Bluetooth Low Energy）",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-3/spec/"
+        },
+        {
+          "label": "Frequency (Center Frequency)",
+          "value": "2402MHz～2480MHz (CH0～CH39)",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-3/spec/"
+        },
+        {
+          "label": "Hotshoe",
+          "value": "Compatible with P-TTL Auto Flash Flash Mode: Flash On, Flash On+Red-eye, Slow-speed Sync, Slow Sync+Red-eye Flash Exposure Compensation: -2.0 -+1.0",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-3/spec/"
+        },
+        {
+          "label": "AC Adapter",
+          "value": "AC Adapter Kit K-AC166(Optional)",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-3/spec/"
+        },
+        {
+          "label": "Language",
+          "value": "English, French, Germany, Spanish, Portuguese, Italy, Dutch, Danish, Swedish, Finnish,\n\t\t\t\t\t\t\t\t\tPolish, Czech, Hungarian, Turkey, Greek, Russian, Thai, Korean, Simplified Chinese,\n\t\t\t\t\t\t\t\t\tTraditional Chinese, Japanese",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-3/spec/"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "title": "传感器与防抖",
+      "rows": [
+        {
+          "label": "图像传感器",
+          "value": "Type: Primary color filter CMOS. Size: 23.5mm x 15.6mm",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-3/spec/"
+        },
+        {
+          "label": "有效像素",
+          "value": "Approx. 24.24 megapixels",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-3/spec/"
+        },
+        {
+          "label": "Image Stabilization",
+          "value": "Sensor-shift shake reduction (SR)(3-axis)",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-3/spec/"
+        },
+        {
+          "label": "AA Filter Simulator",
+          "value": "Moiré reduction using SR unit (Off, Low, High)",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-3/spec/"
+        },
+        {
+          "label": "Dust Removal",
+          "value": "Image sensor cleaning using ultrasonic vibrations \"DR II\"",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-3/spec/"
+        }
+      ]
+    },
+    {
+      "id": "g4",
+      "title": "曝光与色彩",
+      "rows": [
+        {
+          "label": "Sensitivity (Standard output)",
+          "value": "ISO100～102400: Auto (ISO Auto Lower/Upper Limit and Minimum Shutter Speed can be set),\n\t\t\t\t\t\t\t\t\tManual",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-3/spec/"
+        },
+        {
+          "label": "Exposure Mode",
+          "value": "Program AE, Aperture Priority AE, Shutter Priority AE, Manual Exposure, Snap Distance Priority* *The latest firmware is required to use the full feature. Click here for more details.",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-3/spec/"
+        },
+        {
+          "label": "Metering Mode",
+          "value": "Multi-segment, Center-weighted, Spot, Highlight-weighted",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-3/spec/"
+        },
+        {
+          "label": "Base Parameter Adjustment",
+          "value": "Normal editing, Monotone editing* Parameter: Brightness, Saturation, Filter Effect*, Hue, Toning*, Contrast, Sharpness (Adjust parameter varies depending on the selected editing setting) *The latest firmware is required to use the full feature with GR III. Click here for more details.",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-3/spec/"
+        }
+      ]
+    },
+    {
+      "id": "g5",
+      "title": "照片与存储",
+      "rows": [
+        {
+          "label": "File Formats",
+          "value": "File Format: RAW (DNG) 14bit, JPEG (Exif 2.3), DCF2.0 compliant Color Space: sRGB、AdobeRGB Recorded Pixels: 【3:2】L(24M:6000x4000), M(15M:4800x3200), S(7M:3360x2240),\n\t\t\t\t\t\t\t\t\tXS(2M:1920x1280) 【1:1】L(16M:4000x4000), M(10M:3200x3200), S(5M:2240x2240), XS(1.6M:1280x1280)",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-3/spec/"
+        },
+        {
+          "label": "存储介质",
+          "value": "Internal Memory (Approx. 2GB), SD/SDHC/SDXC Memory Card (Conforms to UHS-I standards)",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-3/spec/"
+        },
+        {
+          "label": "RAW Development",
+          "value": "Aspect Ratio, JPEG Recorded Pixels, Color Space, White Balance, Image Control,\n\t\t\t\t\t\t\t\t\tPeripheral Illumination Correction, Sensitivity, High-ISO Noise Reduction, Shadow\n\t\t\t\t\t\t\t\t\tCorrection",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-3/spec/"
+        }
+      ]
+    },
+    {
+      "id": "g6",
+      "title": "视频与音频",
+      "rows": [
+        {
+          "label": "Movie",
+          "value": "File Format: MPEG4 AVC/H.264 (MOV) Recorded Pixels: Full HD (1920x1080, 60p/30p/24p), Sound: Built-in stereo microphone Recording Time: Up to 25 minutes or 4GB; automatically stops recording if the internal\n\t\t\t\t\t\t\t\t\ttemperature of the camera becomes high.",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-3/spec/"
+        }
+      ]
+    },
+    {
+      "id": "g7",
+      "title": "对焦与拍摄",
+      "rows": [
+        {
+          "label": "Focus Mode",
+          "value": "Auto-area AF, Auto-area AF (Center)*, Zone Select AF*, Select AF, Pinpoint AF, Tracking AF, Continuous AF, MF, Snap (0.3m*, 1.5m, 2m, 2.5m, 3.5m*, 5m, ∞ ), ∞ * The latest firmware is required to use the full feature. Click here for more details.",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-3/spec/"
+        },
+        {
+          "label": "快门速度",
+          "value": "1/4000 sec. - 30 sec. (Limit by aperture setting F2.8: 1/2500 sec, F5.6 or greater:\n\t\t\t\t\t\t\t\t\t1/4000 sec.) Timed Exposure (10sec. - 20min.), Bulb, Time",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-3/spec/"
+        },
+        {
+          "label": "Drive",
+          "value": "Single Frame Shooting, Continuous Shooting, Bracketing, Multi-exposure, Interval\n\t\t\t\t\t\t\t\t\tShooting, Interval Composite",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-3/spec/"
+        },
+        {
+          "label": "Self-timer",
+          "value": "10 sec., 2 sec., OFF",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-3/spec/"
+        }
+      ]
+    },
+    {
+      "id": "g8",
+      "title": "取景与显示",
+      "rows": [
+        {
+          "label": "Display",
+          "value": "Display magnification (4x, 16x), Grid display (4x4 Grid, 3x3 Grid), Histogram, Bright\n\t\t\t\t\t\t\t\t\tarea warning, Electronic Level",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-3/spec/"
+        }
+      ]
+    },
+    {
+      "id": "g9",
+      "title": "连接与电源",
+      "rows": [
+        {
+          "label": "USB Type-C™",
+          "value": "Battery Recharge/Power Supply (Optional AC Adapter required), Data Transfer: MTP, Video\n\t\t\t\t\t\t\t\t\toutput: DisplayPort over USB-C (DisplayPort Alternative Mode)",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-3/spec/"
+        },
+        {
+          "label": "Battery Type",
+          "value": "Rechargeable Battery DB-110",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-3/spec/"
+        },
+        {
+          "label": "Battery Life",
+          "value": "Number of recordable images: Approx. 200 images, * With a fully-charged Rechargeable Lithium-ion Battery under the temperature at 23°C.\n\t\t\t\t\t\t\t\t\tTested in compliance with CIPA standard. Actual results may vary depending on the\n\t\t\t\t\t\t\t\t\tshooting condition. Playback time: Approx. 180 minutes * The playback time is a guide based on RICOH's measurement method . The actual number\n\t\t\t\t\t\t\t\t\tdiffers according to usage conditions.",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/gr-3/spec/"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,421 @@
+{
+  "id": "fujifilm-x-s20",
+  "name": "Fujifilm X-S20",
+  "brand": "fujifilm",
+  "year": null,
+  "format": "APS-C",
+  "type": "无反相机",
+  "megapixels": 26.1,
+  "width": 127.7,
+  "height": 85.1,
+  "depth": 65.4,
+  "description": "26.1 MP X-Trans CMOS 4，支持 6.2K 视频。",
+  "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-s20/specifications/",
+  "verification": "verified",
+  "digital": true,
+  "specGroups": [
+    {
+      "id": "g1",
+      "title": "镜头与机身",
+      "rows": [
+        {
+          "label": "型号",
+          "value": "FUJIFILM X-S20",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-s20/specifications/"
+        },
+        {
+          "label": "镜头卡口",
+          "value": "FUJIFILM X mount",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-s20/specifications/"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "title": "传感器与防抖",
+      "rows": [
+        {
+          "label": "图像传感器",
+          "value": "23.5mm x 15.6mm (APS-C) X-Trans CMOS 4 with primary color filter",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-s20/specifications/"
+        },
+        {
+          "label": "有效像素",
+          "value": "26.1 millions pixels",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-s20/specifications/"
+        },
+        {
+          "label": "Sensor Cleaning System",
+          "value": "Ultra Sonic Vibration",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-s20/specifications/"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "title": "其他规格",
+      "rows": [
+        {
+          "label": "图像处理器",
+          "value": "X-Processor 5",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-s20/specifications/"
+        },
+        {
+          "label": "[L]",
+          "value": "3:2: 6240 x 4160 16:9: 6240 x 3512 1:1: 4160 x 4160",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-s20/specifications/"
+        },
+        {
+          "label": "[M]",
+          "value": "3:2: 4416 x 2944 16:9: 4416 x 2488 1:1: 2944 x 2944",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-s20/specifications/"
+        },
+        {
+          "label": "[S]",
+          "value": "3:2: 3120 x 2080 16:9: 3120 x 1760 1:1: 2080 x 2080",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-s20/specifications/"
+        },
+        {
+          "label": "[L] vertical: 9600 x 2160 horizontal: 9600 x 1440",
+          "value": "[M] vertical: 6400 x 2160 horizontal: 6400 x 1440",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-s20/specifications/"
+        },
+        {
+          "label": "[L]",
+          "value": "vertical: 9600 x 2160 horizontal: 9600 x 1440",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-s20/specifications/"
+        },
+        {
+          "label": "[M]",
+          "value": "vertical: 6400 x 2160 horizontal: 6400 x 1440",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-s20/specifications/"
+        },
+        {
+          "label": "Still Image",
+          "value": "Standard Output AUTO1 AUTO2 AUTO3 ISO160~12800 (1/3 step) Extended Output ISO80 ISO100 ISO125 ISO25600 ISO51200",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-s20/specifications/"
+        },
+        {
+          "label": "Mode",
+          "value": "Single AF Continuous AF MF",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-s20/specifications/"
+        },
+        {
+          "label": "类型",
+          "value": "Intelligent Hybrid AF (TTL contrast AF / TTL phase detection AF)",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-s20/specifications/"
+        },
+        {
+          "label": "Low-light Performance",
+          "value": "Contrast -4.0EV XF50mmF1.0 attached Phase Detection -7.0EV XF50mmF1.0 attached",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-s20/specifications/"
+        },
+        {
+          "label": "AF Frame Selection",
+          "value": "Single Point AF 13×9 / 25×17 (Changeable size of AF frame) Zone AF 3×3 / 5×5 / 7×7 from 117 areas on 13×9 grid Wide/Tracking AF Yes (AF-S: Wide / AF-C: Tracking) All Yes",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-s20/specifications/"
+        },
+        {
+          "label": "Face/eye Detection",
+          "value": "Yes",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-s20/specifications/"
+        },
+        {
+          "label": "Subject Detection",
+          "value": "Yes (Animal/Bird/Automobile/Motorcycle&Bike/Airplane/Train)",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-s20/specifications/"
+        },
+        {
+          "label": "Hot Shoe",
+          "value": "Yes (Dedicated TTL Flash compatible)",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-s20/specifications/"
+        },
+        {
+          "label": "EVF",
+          "value": "0.39 inch OLED Color Viewfinder Approx. 2.36 million dots Coverage Of Viewing Area Vs. Capturing Area Approx. 100% Eyepoint Approx. 17.5mm (from the Rear End of the Camera’s Eyepiece) Diopter Adjustment -4~+2m-1 Magnification 0.62x with 50mm Lens (35mm Equivalent) at infinity and Diopter set to -1.0m-1 Diagonal Angle Of View approx. 31° (Horizontal angle of view: approx. 26° ) Built-In Eye Sensor",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-s20/specifications/"
+        },
+        {
+          "label": "Aspect Ratio",
+          "value": "3:2",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-s20/specifications/"
+        },
+        {
+          "label": "Dots",
+          "value": "Approx. 1.84 million dots",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-s20/specifications/"
+        },
+        {
+          "label": "6.2K(3:2)",
+          "value": "File Size 6240 x 4160 Frame Rate 29.97p 25p 24p 23.98p Bitrate 360Mbps 200Mbps 100Mbps 50Mbps",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-s20/specifications/"
+        },
+        {
+          "label": "DCI4K(17:9)",
+          "value": "File Size 4096 x 2160 Frame Rate 59.94p 50p 29.97p 25p 24p 23.98p Bitrate 360Mbps 200Mbps 100Mbps 50Mbps",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-s20/specifications/"
+        },
+        {
+          "label": "4K(16:9)",
+          "value": "File Size 3840 x 2160 Frame Rate 59.94p 50p 29.97p 25p 24p 23.98p Bitrate 360Mbps 200Mbps 100Mbps 50Mbps",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-s20/specifications/"
+        },
+        {
+          "label": "Full HD(17:9)",
+          "value": "File Size 2048 x 1080 Frame Rate 59.94p 50p 29.97p 25p 24p 23.98p Bitrate 360Mbps 200Mbps 100Mbps 50Mbps",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-s20/specifications/"
+        },
+        {
+          "label": "Full HD(16:9)",
+          "value": "File Size 1920 x 1080 Frame Rate 59.94p 50p 29.97p 25p 24p 23.98p Bitrate 360Mbps 200Mbps 100Mbps 50Mbps",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-s20/specifications/"
+        },
+        {
+          "label": "Full HD LP(17:9)",
+          "value": "File Size 2048 x 1080 (1.29x Crop) Frame Rate 59.94p 50p Bitrate 360Mbps 200Mbps 100Mbps 50Mbps",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-s20/specifications/"
+        },
+        {
+          "label": "Full HDLP(16:9)",
+          "value": "File Size 1920 x 1080 (1.29x Crop) Frame Rate 59.94p 50p Bitrate 360Mbps 200Mbps 100Mbps 50Mbps",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-s20/specifications/"
+        },
+        {
+          "label": "Full HD(17:9) High Speed Rec.",
+          "value": "File Size 2048 x 1080 Frame Rate 240p 200p 120p 100p Bitrate 360Mbps (recording) 200Mbps (recording)",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-s20/specifications/"
+        },
+        {
+          "label": "Full HD(16:9) High Speed Rec.",
+          "value": "File Size 1920 x 1080 Frame Rate 240p 200p 120p 100p Bitrate 360Mbps (recording) 200Mbps (recording)",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-s20/specifications/"
+        },
+        {
+          "label": "Notes",
+          "value": "*For recording movies, use a SD memory card with UHS Speed Class 3 or higher. *For recording movies in 360Mbps, use a SD memory card with Video Speed Class 60 or higher. *Selectable bitrate will be changed depends on the setting. *Recording time can become short depending on the temperature and/or shooting conditions",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-s20/specifications/"
+        },
+        {
+          "label": "AUTO Mode Setting",
+          "value": "AUTO Portrait Portrait Enhancer Landscape Sport Night Night (Tripod) Fireworks Sunset Snow Beach Underwater Party Flower Text",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-s20/specifications/"
+        },
+        {
+          "label": "Still",
+          "value": "AUTO / 100％ / 200％ / 400％ ISO Restriction DR100%: No limit、DR200%: ISO320 or more、DR400%: ISO640 or more",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-s20/specifications/"
+        },
+        {
+          "label": "Auto",
+          "value": "White Priority Auto Ambience Priority",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-s20/specifications/"
+        },
+        {
+          "label": "Custom",
+          "value": "Custom1 – 3",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-s20/specifications/"
+        },
+        {
+          "label": "Preset",
+          "value": "Daylight Shade Fluorescent Light-1 Fluorescent Light-2 Fluorescent Light-3 Incandescent Light Underwater",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-s20/specifications/"
+        },
+        {
+          "label": "Clarity Setting",
+          "value": "±5 steps",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-s20/specifications/"
+        },
+        {
+          "label": "Width",
+          "value": "127.7mm",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-s20/specifications/"
+        },
+        {
+          "label": "Height",
+          "value": "85.1mm",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-s20/specifications/"
+        },
+        {
+          "label": "Depth",
+          "value": "65.4mm",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-s20/specifications/"
+        },
+        {
+          "label": "(Minimum Depth)",
+          "value": "(32.9mm)",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-s20/specifications/"
+        },
+        {
+          "label": "Starting up period",
+          "value": "Approx. 0.5sec.",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-s20/specifications/"
+        }
+      ]
+    },
+    {
+      "id": "g4",
+      "title": "照片与存储",
+      "rows": [
+        {
+          "label": "存储介质",
+          "value": "SD Card (-2GB) SDHC Card (-32GB) SDXC Card (-2TB) UHS-I UHS-II Video Speed Class V90 *Please see the Fujifilm website (https://fujifilm-x.com/support/compatibility/cameras/) to check memory card compatibility.",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-s20/specifications/"
+        },
+        {
+          "label": "文件格式",
+          "value": "MOV HEVC/H.265, Linear PCM (Stereo sound 24bit / 48KHz sampling) MPEG-4 AVC/H.264, Linear PCM (Stereo sound 24bit / 48KHz sampling) MP4 MPEG-4 AVC/H.264, AAC",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-s20/specifications/"
+        }
+      ]
+    },
+    {
+      "id": "g5",
+      "title": "曝光与色彩",
+      "rows": [
+        {
+          "label": "Still Image Standard Output AUTO1 AUTO2 AUTO3 ISO160~12800 (1/3 step) Extended Output ISO80 ISO100 ISO125 ISO25600 ISO51200",
+          "value": "Movie Standard Output AUTO ISO160~12800 (1/3 step) Extended Output ISO25600",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-s20/specifications/"
+        },
+        {
+          "label": "Exposure Control",
+          "value": "TTL 256-zone metering Multi Spot Average Center Weighted",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-s20/specifications/"
+        },
+        {
+          "label": "Exposure Mode",
+          "value": "P (Program AE) A (Aperture Priority AE) S (Shutter Speed Priority AE) M (Manual Exposure)",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-s20/specifications/"
+        },
+        {
+          "label": "Film Simulation Mode",
+          "value": "19 modes PROVIA/Standard Velvia/Vivid ASTIA/Soft Classic Chrome PRO Neg.Hi PRO Neg.Std Classic Neg. Nostalgic Neg. ETERNA/Cinema ETERNA BLEACH BYPASS ACROS ACROS + Ye Filter ACROS + R Filter ACROS + G Filter Black & White Black & White + Ye Filter Black & White + R Filter Black & White + G Filter Sepia",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-s20/specifications/"
+        },
+        {
+          "label": "Monochromatic Color",
+          "value": "Yes",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-s20/specifications/"
+        },
+        {
+          "label": "Color Chrome Effect",
+          "value": "STRONG, WEAK, OFF",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-s20/specifications/"
+        },
+        {
+          "label": "Color Chrome Blue",
+          "value": "STRONG, WEAK, OFF",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-s20/specifications/"
+        },
+        {
+          "label": "Still AUTO / 100％ / 200％ / 400％ ISO Restriction DR100%: No limit、DR200%: ISO320 or more、DR400%: ISO640 or more",
+          "value": "Movie 100％ / 200％ / 400％ ISO Restriction DR100%: No limit、DR200%: ISO320 or more、DR400%: ISO640 or more",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-s20/specifications/"
+        },
+        {
+          "label": "Color Temperature Selection",
+          "value": "2500K~10000K",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-s20/specifications/"
+        }
+      ]
+    },
+    {
+      "id": "g6",
+      "title": "视频与音频",
+      "rows": [
+        {
+          "label": "Movie",
+          "value": "Standard Output AUTO ISO160~12800 (1/3 step) Extended Output ISO25600",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-s20/specifications/"
+        },
+        {
+          "label": "Movie",
+          "value": "6.2K 1/4000sec. to 1/24 sec. 4K/DCI4K 1/4000sec. to 1/24 sec. FHD 1/4000sec. to 1/24 sec. Notes *Cannot choose slower shutter speed than framerate for some settings.",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-s20/specifications/"
+        },
+        {
+          "label": "Movie Compression",
+          "value": "All Intra Long GOP",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-s20/specifications/"
+        },
+        {
+          "label": "Movie",
+          "value": "100％ / 200％ / 400％ ISO Restriction DR100%: No limit、DR200%: ISO320 or more、DR400%: ISO640 or more",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-s20/specifications/"
+        },
+        {
+          "label": "Actual Battery Life Of Movie Capture",
+          "value": "6.2K Approx. 85min. (29.97p) 4K Approx. 80min. (59.94p) Full HD Approx. 95min. (59.94p), Approx. 95min. (120P) Notes *Face detection is set to OFF",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-s20/specifications/"
+        },
+        {
+          "label": "Continuance Battery Life Of Movie Capture",
+          "value": "6.2K Approx. 120min. (29.97p) 4K Approx. 110min. (59.94p) Full HD Approx. 150min. (59.94p) Notes *Face detection is set to OFF *Approximate number of frames or movie recording time that can be taken with a fully-charged based on CIPA Standard.",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-s20/specifications/"
+        }
+      ]
+    },
+    {
+      "id": "g7",
+      "title": "对焦与拍摄",
+      "rows": [
+        {
+          "label": "Shutter Type",
+          "value": "Focal Plane Shutter",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-s20/specifications/"
+        },
+        {
+          "label": "Mechanical Shutter",
+          "value": "P Mode 30sec. to 1/4000sec. A Mode 30sec. to 1/4000sec. S/M Mode 15min. to 1/4000sec. Bulb up to 60min.",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-s20/specifications/"
+        },
+        {
+          "label": "Electronic Shutter",
+          "value": "P Mode 30sec. to 1/32000sec. A Mode 30sec. to 1/32000sec. S/M Mode 15min. to 1/32000sec. Bulb 1sec. Fixed",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-s20/specifications/"
+        },
+        {
+          "label": "Mechanical + Electronic Shutter",
+          "value": "P Mode 30sec. to 1/32000sec. A Mode 30sec. to 1/32000sec. S/M Mode 15min. to 1/32000sec. Bulb up to 60min. Notes *Mechanical shutter works until 1/4000sec.",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-s20/specifications/"
+        },
+        {
+          "label": "Synchronized Shutter Speed For Flash",
+          "value": "Mechanical Shutter 1/180sec. or slower",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-s20/specifications/"
+        },
+        {
+          "label": "Built-in Flash Manual pop-up flash (Super Intelligent Flash) Guide Number approx. 7 (ISO200・m) / approx. 5 (ISO100・m) Sync. Mode 1st Curtain 2nd Curtain Flash Mode TTL (TTL AUTO / STANDARD / SLOW SYNC. ) MANUAL COMMANDER OFF",
+          "value": "Shoe Mount Flash Sync. Mode 1st Curtain 2nd Curtain AUTO FP (HSS) Flash Mode TTL (TTL AUTO / STANDARD / SLOW SYNC. ) MANUAL MULTI *When EF-X500 is set OFF",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-s20/specifications/"
+        },
+        {
+          "label": "Built-in Flash",
+          "value": "Manual pop-up flash (Super Intelligent Flash) Guide Number approx. 7 (ISO200・m) / approx. 5 (ISO100・m) Sync. Mode 1st Curtain 2nd Curtain Flash Mode TTL (TTL AUTO / STANDARD / SLOW SYNC. ) MANUAL COMMANDER OFF",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-s20/specifications/"
+        },
+        {
+          "label": "Shoe Mount Flash",
+          "value": "Sync. Mode 1st Curtain 2nd Curtain AUTO FP (HSS) Flash Mode TTL (TTL AUTO / STANDARD / SLOW SYNC. ) MANUAL MULTI *When EF-X500 is set OFF",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-s20/specifications/"
+        },
+        {
+          "label": "Interval Timer Shooting",
+          "value": "Yes (Setting : Interval, Number of shots, Starting time, Interval timer shooting exposure smoothing, Interval priority mode)",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-s20/specifications/"
+        }
+      ]
+    },
+    {
+      "id": "g8",
+      "title": "连接与电源",
+      "rows": [
+        {
+          "label": "Battery Life For Still Images",
+          "value": "Economy Mode Approx. 800 frames Normal Mode Approx. 750 frames Notes *When XF35mmF1.4 R is set",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-s20/specifications/"
+        }
+      ]
+    }
+  ]
+}

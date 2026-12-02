@@ -349,5 +349,95 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alpha_900.jpg",
     "width": 926,
     "height": 731
+  },
+  "nikon-lens-f-nikkor-6-mm-f-2-8": {
+    "src": "/lenses/nikon-lens-f-nikkor-6-mm-f-2-8.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fisheye-Nikkor_Auto_6mm_f2.8_lens_2015_Nikon_Museum.jpg",
+    "author": "Morio",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 1000,
+    "height": 1000
+  },
+  "nikon-lens-f-nikkor-7-5-mm-f-5-6": {
+    "src": "/lenses/nikon-lens-f-nikkor-7-5-mm-f-5-6.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nikkormat_FT_SLR_camera_with_Fisheye-NIKKOR_5,6_f%3D7,5mm_and_finder.jpg",
+    "author": "Dnalor 01",
+    "license": "CC BY-SA 3.0 at",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+    "width": 1000,
+    "height": 662
+  },
+  "nikon-lens-f-nikkor-8-mm-f-2-8": {
+    "src": "/lenses/nikon-lens-f-nikkor-8-mm-f-2-8.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fisheye-Nikkor_Auto_8mm_1-2.8.jpg",
+    "author": "Mliu92",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "width": 1000,
+    "height": 999
+  },
+  "nikon-lens-f-nikkor-16-mm-f-2-8": {
+    "src": "/lenses/nikon-lens-f-nikkor-16-mm-f-2-8.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fisheye_Nikkor_16mm.jpg",
+    "author": "Hiyotada",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "width": 600,
+    "height": 546
+  },
+  "nikon-lens-f-nikkor-16-mm-f-3-5": {
+    "src": "/lenses/nikon-lens-f-nikkor-16-mm-f-3-5.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Full_Fish_4301_(2439427999).jpg",
+    "author": "mliu92 from San Mateo",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "width": 750,
+    "height": 1000
+  },
+  "nikon-lens-f-nikkor-13-mm-f-5-6": {
+    "src": "/lenses/nikon-lens-f-nikkor-13-mm-f-5-6.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nikkor13mm_6164.jpg",
+    "author": "w:User:Edgy01 (Dan Lindsay)",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "width": 1000,
+    "height": 750
+  },
+  "nikon-lens-f-nikkor-15-mm-f-5-6": {
+    "src": "/lenses/nikon-lens-f-nikkor-15-mm-f-5-6.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nikkor-QD.C_Auto_1-5.6_f%3D15mm,_up_1.jpg",
+    "author": "Mliu92",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 1000,
+    "height": 753
+  },
+  "nikon-lens-f-nikkor-28-mm-f-2-8": {
+    "src": "/lenses/nikon-lens-f-nikkor-28-mm-f-2-8.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nikon_28mm_f2.8_MF.jpg",
+    "author": "Bubba73 (Jud McCranie)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 1000,
+    "height": 667
+  },
+  "nikon-lens-f-nikkor-50-mm-f-1-4": {
+    "src": "/lenses/nikon-lens-f-nikkor-50-mm-f-1-4.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nikon_50mm_f1.4_MF.JPG",
+    "author": "Bubba73 (Jud McCranie)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 1000,
+    "height": 667
+  },
+  "nikon-lens-f-nikkor-85-mm-f-2-0": {
+    "src": "/lenses/nikon-lens-f-nikkor-85-mm-f-2-0.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nikon_85mm_f2_MF.JPG",
+    "author": "Bubba73 (Jud McCranie)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 1000,
+    "height": 667
   }
 }

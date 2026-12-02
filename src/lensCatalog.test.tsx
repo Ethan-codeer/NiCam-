@@ -4,6 +4,7 @@ import { describe, expect, it } from "vitest";
 import { cameras, equipment, equipmentMatches, equipmentUrl, lenses } from "./data";
 import rawPrices from "./equipment-prices.json";
 import lensPhotos from "./lens-photos.json";
+import lensSourcePhotos from "./lens-source-photos.json";
 import { normalizeCompareIds } from "./compareSelection";
 import { referencePrice, type ReferencePrice } from "./referencePrice";
 import SpecificationSheet from "./SpecificationSheet";
@@ -45,6 +46,15 @@ describe("lens catalog", () => {
     for (const lens of lenses) {
       expect(lens.specGroups?.[0].rows.map(row => row.label), lens.id).toContain("镜头卡口");
       expect(lens.sourceUrl).toMatch(/^https:\/\//);
+    }
+    const imageUrls = new Set<string>();
+    for (const [id, photo] of Object.entries(lensSourcePhotos)) {
+      expect(ids.has(id), id).toBe(true);
+      expect(photo.src, id).toMatch(/^https:\/\//);
+      expect(photo.sourceUrl, id).toMatch(/^https:\/\//);
+      expect(photo.author, id).toBeTruthy();
+      expect(imageUrls.has(photo.src), id).toBe(false);
+      imageUrls.add(photo.src);
     }
     for (const [id, photo] of Object.entries(lensPhotos)) {
       expect(ids.has(id), id).toBe(true);

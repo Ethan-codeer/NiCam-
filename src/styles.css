@@ -2026,21 +2026,6 @@ input[type="range"] {
   border-bottom-color: var(--bronze);
 }
 
-.lens-art {
-  display: grid;
-  place-content: center;
-  justify-items: center;
-  gap: .9rem;
-  min-height: 145px;
-  margin: 0;
-  color: #555d50;
-}
-
-.lens-art.large {
-  min-height: 230px;
-}
-
-.lens-art figcaption,
 .compare-price-basis {
   display: block;
   font-size: .8rem;

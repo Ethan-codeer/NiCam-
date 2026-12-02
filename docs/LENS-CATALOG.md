@@ -10,7 +10,7 @@
 
 镜头记录位于 `src/lenses.json`。每个规格分组的参数保留来源链接。型号和规格来自汇总目录时标为待核验。当前覆盖以这些目录所载型号为准，早期版本和部分专用产品仍需逐项核对。维基百科目录所载数据按页注明来源并整理了字段和标示，相关来源页面采用 CC BY-SA 许可。
 
-镜头照片记录位于 `src/lens-photos.json`，照片保存在 `public/lenses`。照片逐张保留署名、原始页面和许可证，调整尺寸后以 WebP 保存。其余镜头使用标为「镜头示意」的图标。[图片索引及许可](https://github.com/kapsikkum/camera-gear-database/blob/05f34baf69747263e278295179f7687d630cb51d/images/CREDITS.csv)
+镜头照片记录位于 `src/lens-photos.json`，照片保存在 `public/lenses`。照片逐张保留署名、原始页面和许可证，调整尺寸后以 WebP 保存。厂商与 MPB 原站产品图的链接记录在 `src/lens-source-photos.json`，页面附上原始产品页。尚无可核实照片的条目显示待补充状态。[图片索引及许可](https://github.com/kapsikkum/camera-gear-database/blob/05f34baf69747263e278295179f7687d630cb51d/images/CREDITS.csv)
 
 ## 镜头系列与三元昵称
 

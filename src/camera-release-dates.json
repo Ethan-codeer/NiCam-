@@ -1018,5 +1018,55 @@
     "kind": "release",
     "sourceUrl": "https://www.sony.jp/CorporateCruise/Press/201506/15-0626/",
     "region": "日本"
+  },
+  "fujifilm-x-t50": {
+    "date": "2024-05-16",
+    "kind": "announcement",
+    "sourceUrl": "https://www.fujifilm-x.com/global/news/introducing-fujifilm-x-t50/"
+  },
+  "fujifilm-x-s20": {
+    "date": "2023-06-30",
+    "kind": "release",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fujifilm_X-S20"
+  },
+  "fujifilm-x-e4": {
+    "date": "2021-02-25",
+    "kind": "release",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fujifilm_X-E4"
+  },
+  "leica-m11": {
+    "date": "2022-01-13",
+    "kind": "announcement",
+    "sourceUrl": "https://www.dpreview.com/news/6483754471/leica-announces-the-m11-rangefinder-camera-features-60mp-bsi-sensor/"
+  },
+  "pentax-k3iii": {
+    "date": "2021-03-30",
+    "kind": "announcement",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/ricoh-announces-pentax-k-3-mark-iii-digital-slr-camera-301259028.html"
+  },
+  "pentax-k1ii": {
+    "date": "2018-02-21",
+    "kind": "announcement",
+    "sourceUrl": "https://us.ricoh-imaging.com/ricoh-announces-the-pentax-k-1-mark-ii-full-frame-digital-slr-camera/"
+  },
+  "ricoh-gr-iiix": {
+    "date": "2021-09-08",
+    "kind": "announcement",
+    "sourceUrl": "https://news.ricoh-imaging.co.jp/rim_info2/2021/20210908_021207.html"
+  },
+  "olympus-om1ii": {
+    "date": "2024-01",
+    "kind": "announcement",
+    "sourceUrl": "https://explore.omsystem.com/us/en/om-1-mark-ii"
+  },
+  "panasonic-g9ii": {
+    "date": "2023-09",
+    "kind": "announcement",
+    "sourceUrl": "https://www.panasonic.com/uk/consumer/cameras-camcorders/lumix-mirrorless-cameras/lumix-g-cameras/dc-g9m2.html"
+  },
+  "hasselblad-x2d-ii": {
+    "date": "2025-08-26",
+    "kind": "announcement",
+    "sourceUrl": "https://master.hasselblad.com/press/press-releases/2025/hasselblad-introduces-the-x2d-ii-100c-and-xcd-35-100e/"
   }
 }

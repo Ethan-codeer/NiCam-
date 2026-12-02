@@ -72,7 +72,7 @@ describe('editorial data integrity', () => {
 
 
 describe('digital catalog with detailed sourced specifications', () => {
-  it('has at least100 distinct cameras, each with an attributed bundled real photo', () => {
+  it('has at least100 distinct cameras, each with an attributed real photo', () => {
     expect(cameras.length).toBeGreaterThanOrEqual(100);
     for (const camera of cameras) {
       expect(camera.digital, camera.id).toBe(true);
@@ -92,8 +92,15 @@ describe('digital catalog with detailed sourced specifications', () => {
     }
     expect(Object.keys(photos).sort()).toEqual(cameras.map(camera => camera.id).sort());
     for (const camera of cameras) {
-      const photo = (photos as Record<string, {src:string;author:string;license:string;licenseUrl:string;sourceUrl:string;width:number;height:number}>)[camera.id];
+      const photo = (photos as Record<string, {src:string;author:string;license?:string;licenseUrl?:string;sourceUrl:string;width?:number;height?:number}>)[camera.id];
       expect(photo, camera.id).toBeTruthy();
+      expect(photo.author.trim().length).toBeGreaterThan(0);
+      if (photo.src.startsWith("https://")) {
+        expect(new URL(photo.src).hostname, camera.id).toBe("www.mpb.com");
+        expect(new URL(photo.sourceUrl).hostname, camera.id).toBe("www.mpb.com");
+        expect(new URL(photo.sourceUrl).pathname).toMatch(/^\/en-us\/product\//);
+        continue;
+      }
       expect(photo.src).toMatch(/^\/cameras\/.+\.webp$/);
       const file = new URL('../public' + photo.src, import.meta.url);
       expect(existsSync(file), camera.id).toBe(true);
@@ -102,7 +109,7 @@ describe('digital catalog with detailed sourced specifications', () => {
       expect(photo.license).toMatch(/CC BY|CC0|Public domain|FAL|Free Art/);
       expect(photo.licenseUrl).toMatch(/^https?:\/\//);
       expect(photo.sourceUrl).toMatch(/^https:\/\/commons.wikimedia.org\/wiki\/File:/);
-      expect(Math.max(photo.width,photo.height),camera.id).toBeGreaterThanOrEqual(600);
+      expect(Math.max(photo.width ?? 0, photo.height ?? 0),camera.id).toBeGreaterThanOrEqual(600);
     }
   });
 });

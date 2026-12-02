@@ -1,0 +1,255 @@
+{
+  "id": "hasselblad-x2d-ii",
+  "name": "Hasselblad X2D II 100C",
+  "brand": "hasselblad",
+  "year": null,
+  "format": "中画幅",
+  "type": "无反相机",
+  "megapixels": 100,
+  "width": 148.5,
+  "height": 106,
+  "depth": 75,
+  "description": "搭载 100 MP 中画幅传感器，支持 HDR 静态影像。",
+  "sourceUrl": "https://cdn.hasselblad.com/f/77891/84af8a3484/x2d_ii_100c_datasheet_multi_202610.pdf",
+  "verification": "verified",
+  "digital": true,
+  "specGroups": [
+    {
+      "id": "g1",
+      "title": "机身与镜头",
+      "rows": [
+        {
+          "label": "相机类型",
+          "value": "中画幅无反数码相机",
+          "sourceUrl": "https://cdn.hasselblad.com/f/77891/84af8a3484/x2d_ii_100c_datasheet_multi_202610.pdf"
+        },
+        {
+          "label": "机身材质",
+          "value": "机加工铝合金",
+          "sourceUrl": "https://cdn.hasselblad.com/f/77891/84af8a3484/x2d_ii_100c_datasheet_multi_202610.pdf"
+        },
+        {
+          "label": "镜头兼容性",
+          "value": "原生 XCD 镜头，其他哈苏系统镜头需对应适配器",
+          "sourceUrl": "https://cdn.hasselblad.com/f/77891/84af8a3484/x2d_ii_100c_datasheet_multi_202610.pdf"
+        },
+        {
+          "label": "等效焦距系数",
+          "value": "0.78×",
+          "sourceUrl": "https://cdn.hasselblad.com/f/77891/84af8a3484/x2d_ii_100c_datasheet_multi_202610.pdf"
+        },
+        {
+          "label": "尺寸",
+          "value": "148.5 × 106 × 75 mm",
+          "sourceUrl": "https://cdn.hasselblad.com/f/77891/84af8a3484/x2d_ii_100c_datasheet_multi_202610.pdf"
+        },
+        {
+          "label": "重量",
+          "value": "730 g 裸机，含电池 840 g",
+          "sourceUrl": "https://cdn.hasselblad.com/f/77891/84af8a3484/x2d_ii_100c_datasheet_multi_202610.pdf"
+        },
+        {
+          "label": "工作温度",
+          "value": "−10 至 45 °C",
+          "sourceUrl": "https://cdn.hasselblad.com/f/77891/84af8a3484/x2d_ii_100c_datasheet_multi_202610.pdf"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "title": "传感器与防抖",
+      "rows": [
+        {
+          "label": "图像传感器",
+          "value": "背照式 CMOS",
+          "sourceUrl": "https://cdn.hasselblad.com/f/77891/84af8a3484/x2d_ii_100c_datasheet_multi_202610.pdf"
+        },
+        {
+          "label": "传感器尺寸",
+          "value": "43.8 × 32.9 mm",
+          "sourceUrl": "https://cdn.hasselblad.com/f/77891/84af8a3484/x2d_ii_100c_datasheet_multi_202610.pdf"
+        },
+        {
+          "label": "有效像素",
+          "value": "100 MP（11656 × 8742）",
+          "sourceUrl": "https://cdn.hasselblad.com/f/77891/84af8a3484/x2d_ii_100c_datasheet_multi_202610.pdf"
+        },
+        {
+          "label": "像素间距",
+          "value": "3.76 μm",
+          "sourceUrl": "https://cdn.hasselblad.com/f/77891/84af8a3484/x2d_ii_100c_datasheet_multi_202610.pdf"
+        },
+        {
+          "label": "机身防抖",
+          "value": "五轴，最高 10 档（按厂商标注测试条件）",
+          "sourceUrl": "https://cdn.hasselblad.com/f/77891/84af8a3484/x2d_ii_100c_datasheet_multi_202610.pdf"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "title": "照片与存储",
+      "rows": [
+        {
+          "label": "照片文件格式",
+          "value": "3FR RAW、JPEG、HEIF",
+          "sourceUrl": "https://cdn.hasselblad.com/f/77891/84af8a3484/x2d_ii_100c_datasheet_multi_202610.pdf"
+        },
+        {
+          "label": "RAW 色深",
+          "value": "可选 14 或 16 bit",
+          "sourceUrl": "https://cdn.hasselblad.com/f/77891/84af8a3484/x2d_ii_100c_datasheet_multi_202610.pdf"
+        },
+        {
+          "label": "HEIF 色深",
+          "value": "10 bit",
+          "sourceUrl": "https://cdn.hasselblad.com/f/77891/84af8a3484/x2d_ii_100c_datasheet_multi_202610.pdf"
+        },
+        {
+          "label": "动态范围",
+          "value": "最高 15.3 档",
+          "sourceUrl": "https://cdn.hasselblad.com/f/77891/84af8a3484/x2d_ii_100c_datasheet_multi_202610.pdf"
+        },
+        {
+          "label": "内部存储",
+          "value": "1 TB SSD",
+          "sourceUrl": "https://cdn.hasselblad.com/f/77891/84af8a3484/x2d_ii_100c_datasheet_multi_202610.pdf"
+        },
+        {
+          "label": "外置存储",
+          "value": "CFexpress Type B，支持最高 512 GB",
+          "sourceUrl": "https://cdn.hasselblad.com/f/77891/84af8a3484/x2d_ii_100c_datasheet_multi_202610.pdf"
+        }
+      ]
+    },
+    {
+      "id": "g4",
+      "title": "快门与曝光",
+      "rows": [
+        {
+          "label": "快门模式",
+          "value": "机械快门、电子快门",
+          "sourceUrl": "https://cdn.hasselblad.com/f/77891/84af8a3484/x2d_ii_100c_datasheet_multi_202610.pdf"
+        },
+        {
+          "label": "机械快门类型",
+          "value": "电子控制镜间快门",
+          "sourceUrl": "https://cdn.hasselblad.com/f/77891/84af8a3484/x2d_ii_100c_datasheet_multi_202610.pdf"
+        },
+        {
+          "label": "机械快门速度",
+          "value": "使用 XCD 镜头最高 1/4000 秒，长达 68 分钟",
+          "sourceUrl": "https://cdn.hasselblad.com/f/77891/84af8a3484/x2d_ii_100c_datasheet_multi_202610.pdf"
+        },
+        {
+          "label": "电子快门速度",
+          "value": "68 分钟至 1/6000 秒",
+          "sourceUrl": "https://cdn.hasselblad.com/f/77891/84af8a3484/x2d_ii_100c_datasheet_multi_202610.pdf"
+        },
+        {
+          "label": "感光度",
+          "value": "ISO Auto 或 ISO 50–25600",
+          "sourceUrl": "https://cdn.hasselblad.com/f/77891/84af8a3484/x2d_ii_100c_datasheet_multi_202610.pdf"
+        },
+        {
+          "label": "曝光模式",
+          "value": "P/A/S/M/Auto",
+          "sourceUrl": "https://cdn.hasselblad.com/f/77891/84af8a3484/x2d_ii_100c_datasheet_multi_202610.pdf"
+        },
+        {
+          "label": "曝光补偿",
+          "value": "±5 EV",
+          "sourceUrl": "https://cdn.hasselblad.com/f/77891/84af8a3484/x2d_ii_100c_datasheet_multi_202610.pdf"
+        }
+      ]
+    },
+    {
+      "id": "g5",
+      "title": "对焦与驱动",
+      "rows": [
+        {
+          "label": "自动对焦类型",
+          "value": "相位检测、反差检测与 LiDAR",
+          "sourceUrl": "https://cdn.hasselblad.com/f/77891/84af8a3484/x2d_ii_100c_datasheet_multi_202610.pdf"
+        },
+        {
+          "label": "相位检测区域",
+          "value": "425 区",
+          "sourceUrl": "https://cdn.hasselblad.com/f/77891/84af8a3484/x2d_ii_100c_datasheet_multi_202610.pdf"
+        },
+        {
+          "label": "自动对焦模式",
+          "value": "AF-S、AF-C",
+          "sourceUrl": "https://cdn.hasselblad.com/f/77891/84af8a3484/x2d_ii_100c_datasheet_multi_202610.pdf"
+        },
+        {
+          "label": "主体检测",
+          "value": "人物、猫狗和车辆",
+          "sourceUrl": "https://cdn.hasselblad.com/f/77891/84af8a3484/x2d_ii_100c_datasheet_multi_202610.pdf"
+        },
+        {
+          "label": "手动对焦辅助",
+          "value": "合焦指示、放大和峰值",
+          "sourceUrl": "https://cdn.hasselblad.com/f/77891/84af8a3484/x2d_ii_100c_datasheet_multi_202610.pdf"
+        },
+        {
+          "label": "连拍",
+          "value": "AF-C 条件下最高 3 张/秒",
+          "sourceUrl": "https://cdn.hasselblad.com/f/77891/84af8a3484/x2d_ii_100c_datasheet_multi_202610.pdf"
+        }
+      ]
+    },
+    {
+      "id": "g6",
+      "title": "取景与显示",
+      "rows": [
+        {
+          "label": "后屏",
+          "value": "3.6 英寸 OLED 触屏，约 236 万点",
+          "sourceUrl": "https://cdn.hasselblad.com/f/77891/84af8a3484/x2d_ii_100c_datasheet_multi_202610.pdf"
+        },
+        {
+          "label": "后屏倾斜",
+          "value": "最多向上 90°、向下 42.7°",
+          "sourceUrl": "https://cdn.hasselblad.com/f/77891/84af8a3484/x2d_ii_100c_datasheet_multi_202610.pdf"
+        },
+        {
+          "label": "电子取景器",
+          "value": "Micro-OLED，约 576 万点，覆盖率 100%",
+          "sourceUrl": "https://cdn.hasselblad.com/f/77891/84af8a3484/x2d_ii_100c_datasheet_multi_202610.pdf"
+        },
+        {
+          "label": "肩屏",
+          "value": "1.08 英寸 TFT，158400 点",
+          "sourceUrl": "https://cdn.hasselblad.com/f/77891/84af8a3484/x2d_ii_100c_datasheet_multi_202610.pdf"
+        }
+      ]
+    },
+    {
+      "id": "g7",
+      "title": "接口与电源",
+      "rows": [
+        {
+          "label": "数据接口",
+          "value": "USB 3.1 Gen 2 Type-C",
+          "sourceUrl": "https://cdn.hasselblad.com/f/77891/84af8a3484/x2d_ii_100c_datasheet_multi_202610.pdf"
+        },
+        {
+          "label": "扩展接口",
+          "value": "热靴、快门线接口",
+          "sourceUrl": "https://cdn.hasselblad.com/f/77891/84af8a3484/x2d_ii_100c_datasheet_multi_202610.pdf"
+        },
+        {
+          "label": "电池",
+          "value": "可充电锂电池，7.27 V / 3400 mAh",
+          "sourceUrl": "https://cdn.hasselblad.com/f/77891/84af8a3484/x2d_ii_100c_datasheet_multi_202610.pdf"
+        },
+        {
+          "label": "充电方式",
+          "value": "支持 USB-C 外部电源充电",
+          "sourceUrl": "https://cdn.hasselblad.com/f/77891/84af8a3484/x2d_ii_100c_datasheet_multi_202610.pdf"
+        }
+      ]
+    }
+  ]
+}

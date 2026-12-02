@@ -1,0 +1,236 @@
+{
+  "id": "fujifilm-x-e4",
+  "name": "Fujifilm X-E4",
+  "brand": "fujifilm",
+  "year": null,
+  "format": "APS-C",
+  "type": "无反相机",
+  "megapixels": 26.1,
+  "width": 121.3,
+  "height": 72.9,
+  "depth": 32.7,
+  "description": "旁轴风格机身，采用富士 X 卡口和 26.1 MP 传感器。",
+  "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-e4/specifications/",
+  "verification": "verified",
+  "digital": true,
+  "specGroups": [
+    {
+      "id": "g1",
+      "title": "镜头与机身",
+      "rows": [
+        {
+          "label": "型号",
+          "value": "FUJIFILM X-E4",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-e4/specifications/"
+        },
+        {
+          "label": "镜头卡口",
+          "value": "FUJIFILM X mount",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-e4/specifications/"
+        },
+        {
+          "label": "重量",
+          "value": "Approx. 364g (including battery and SD memory card) Approx. 315g (excluding battery and SD memory card)",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-e4/specifications/"
+        },
+        {
+          "label": "机身尺寸",
+          "value": "121.3 × 72.9 × 32.7 mm（宽 × 高 × 深）",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-e4/specifications/"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "title": "传感器与防抖",
+      "rows": [
+        {
+          "label": "有效像素",
+          "value": "26.1 millions pixels",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-e4/specifications/"
+        },
+        {
+          "label": "图像传感器",
+          "value": "23.5mm x 15.6mm (APS-C) X-Trans CMOS 4 with primary color filter",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-e4/specifications/"
+        },
+        {
+          "label": "Sensor Cleaning System",
+          "value": "Ultra Sonic Vibration",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-e4/specifications/"
+        },
+        {
+          "label": "Number of recorded pixels",
+          "value": "[L]<3:2> 6240 × 4160 <16:9> 6240 × 3512 <1:1> 4160 × 4160",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-e4/specifications/"
+        },
+        {
+          "label": "Advanced filter",
+          "value": "Toy camera, Miniature, Pop color, High-key, Low-key, Dynamic tone, Soft focus, Partial color (Red / Orange / Yellow / Green / Blue / Purple)",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-e4/specifications/"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "title": "照片与存储",
+      "rows": [
+        {
+          "label": "存储介质",
+          "value": "SD Card (~2GB) / SDHC Card (~32GB) / SDXC Card (~2TB)",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-e4/specifications/"
+        },
+        {
+          "label": "照片文件格式",
+          "value": "Compliant with Design rule for Camera File system (DCF2.0) JPEG: Exif Ver.2.32 *2 RAW: 14bit RAW (RAF original format)",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-e4/specifications/"
+        }
+      ]
+    },
+    {
+      "id": "g4",
+      "title": "其他规格",
+      "rows": [
+        {
+          "label": "Panorama",
+          "value": "[L] 9600 x 2160　[L] 9600 x 1440",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-e4/specifications/"
+        },
+        {
+          "label": "图像处理器",
+          "value": "X-Processor 4",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-e4/specifications/"
+        },
+        {
+          "label": "Auto bracketing",
+          "value": "AE Bracketing (Frames: 2, 3, 5, 7, 9 Step: by 1/3EV step, up to ±3EV steps)",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-e4/specifications/"
+        },
+        {
+          "label": "Hot shoe",
+          "value": "Yes (Dedicated TTL Flash compatible)",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-e4/specifications/"
+        },
+        {
+          "label": "Clarity setting",
+          "value": "±5 steps",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-e4/specifications/"
+        },
+        {
+          "label": "HDR mode",
+          "value": "AUTO, 200%, 400%, 800%, 800% +",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-e4/specifications/"
+        },
+        {
+          "label": "Grain Effect",
+          "value": "Roughness: STRONG, WEAK, OFF Size: LARGE, SMALL",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-e4/specifications/"
+        },
+        {
+          "label": "Starting up period",
+          "value": "Approx. 0.4sec.",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-e4/specifications/"
+        }
+      ]
+    },
+    {
+      "id": "g5",
+      "title": "曝光与色彩",
+      "rows": [
+        {
+          "label": "Exposure control",
+          "value": "TTL 256-zone metering, Multi / Spot / Average / Center Weighted",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-e4/specifications/"
+        },
+        {
+          "label": "Exposure mode",
+          "value": "P (Program AE) / A (Aperture Priority AE) / S (Shutter Speed Priority AE) / M (Manual Exposure)",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-e4/specifications/"
+        },
+        {
+          "label": "曝光补偿",
+          "value": "-5.0EV - +5.0EV 1/3EV step (Movie: -2.0EV - +2.0EV)",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-e4/specifications/"
+        },
+        {
+          "label": "Multiple Exposure",
+          "value": "Yes (Max. 9 frames) Additive, Average, Bright, Dark",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-e4/specifications/"
+        },
+        {
+          "label": "白平衡",
+          "value": "Auto (WHITE PRIORITY, AUTO, AMBIENCE PRIORITY), / Custom1 - 3 / Color temperature selection (2500K - 10000K) / Preset: Fine, Shade, Fluorescent light (Daylight), Fluorescent light (Warm White), Fluorescent light (Cool White), Incandescent light, Underwater",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-e4/specifications/"
+        },
+        {
+          "label": "Film simulation mode",
+          "value": "18 modes (PROVIA/Standard, Velvia/Vivid, ASTIA/Soft, Classic Chrome, PRO Neg.Hi, PRO Neg.Std, Black & White, Black & White+Ye Filter, Black & White+R Filter, Black & White+G Filter, Sepia, ACROS, ACROS+Ye Filter, ACROS+R Filter, ACROS+G Filter, ETERNA/Cinema, Classic Neg, Classic Neg., ETERNA BLEACH BYPASS)Monochromatic Color",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-e4/specifications/"
+        },
+        {
+          "label": "Color chrome effect",
+          "value": "STRONG, WEAK, OFF",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-e4/specifications/"
+        },
+        {
+          "label": "Color chrome Blue",
+          "value": "STRONG, WEAK, OFF",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-e4/specifications/"
+        }
+      ]
+    },
+    {
+      "id": "g6",
+      "title": "对焦与拍摄",
+      "rows": [
+        {
+          "label": "Shutter type",
+          "value": "Focal Plane Shutter",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-e4/specifications/"
+        },
+        {
+          "label": "连拍速度",
+          "value": "Approx. 30fps  [Only electronic shutter, 1.25 x Crop ](JPEG： 29 frames Lossless compressed RAW: 17 frames Compressed RAW: 17 frames Uncompressed RAW： 17 frames)",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-e4/specifications/"
+        },
+        {
+          "label": "Self-timer",
+          "value": "10sec. / 2sec.",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-e4/specifications/"
+        },
+        {
+          "label": "Interval timer shooting",
+          "value": "Yes (Setting : Interval, Number of shots, Starting time, Interval timer shooting exposure smoothing)",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-e4/specifications/"
+        }
+      ]
+    },
+    {
+      "id": "g7",
+      "title": "取景与显示",
+      "rows": [
+        {
+          "label": "取景器",
+          "value": "0.39 inch approx. 2.36 millions dots OLED Color Viewfinder Coverage of viewing area vs. capturing area: approx. 100% Eyepoint: approx. 17.5mm (from the eyepiece lens) Diopter adjustment: -4 - +2m-1 (lockable) Magnification: 0.62x with 50mm lens (35mm equivalent) at infinity and diopter set to -1m-1 Diagonal angle of view: approx. 31° (Horizontal angle of view: approx. 26° ) Built-in eye sensor",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-e4/specifications/"
+        },
+        {
+          "label": "显示屏",
+          "value": "3.0 inch, aspect ratio 3:2, approx. 1.62 millions dots touch screen color LCD monitor(approx. 100% coverage)",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-e4/specifications/"
+        }
+      ]
+    },
+    {
+      "id": "g8",
+      "title": "连接与电源",
+      "rows": [
+        {
+          "label": "Power supply",
+          "value": "NP-W126S Li-ion battery (included)",
+          "sourceUrl": "https://www.fujifilm-x.com/global/products/cameras/x-e4/specifications/"
+        }
+      ]
+    }
+  ]
+}

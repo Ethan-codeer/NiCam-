@@ -1,0 +1,611 @@
+{
+  "id": "pentax-k3iii",
+  "name": "Pentax K-3 Mark III",
+  "brand": "pentax",
+  "year": null,
+  "format": "APS-C",
+  "type": "数码单反",
+  "megapixels": 25.73,
+  "width": 134.5,
+  "height": 103.5,
+  "depth": 73.5,
+  "description": "APS-C 数码单反，配备五棱镜取景器和机身防抖。",
+  "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/",
+  "verification": "verified",
+  "digital": true,
+  "specGroups": [
+    {
+      "id": "g1",
+      "title": "其他规格",
+      "rows": [
+        {
+          "label": "类型",
+          "value": "TTL autofocus, auto-exposure SLR digital-still camera",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "Quality Level",
+          "value": "RAW (14bit): PEF, DNG JPEG: ★★★ (Best), ★★ (Better), ★ (Good), RAW + JPEG simultaneous capturing available",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "类型",
+          "value": "Pentaprism Finder",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "类型",
+          "value": "TTL method using image sensor",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "Functions",
+          "value": "Focus Peaking, Face detection, Touch AF",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "类型",
+          "value": "Wide viewing angle TFT color LCD, Air-gapless glass",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "Size",
+          "value": "3.2 inch (aspect ratio 3:2)",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "Dots",
+          "value": "Approx. 1620K dots",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "Touch Screen",
+          "value": "Capacitive sensing method",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "Adjustment",
+          "value": "Brightness,  Saturation and Colors adjustable",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "Outdoor View Setting",
+          "value": "Adjustable ±2 step",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "类型",
+          "value": "Method using a combination of the image sensor and the RGBIr sensor",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "Fine Adjustment",
+          "value": "Adjustable ±14 steps on A-B axis or G-M axis",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "类型",
+          "value": "TTL: Phase-matching autofocus",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "Brightness Range",
+          "value": "EV-4 to 18 (ISO 100 / at normal temperature) *-4 EV is only available for AF points that support F2.8 light flux when an F2.8-light-flux compatible lens is attached.",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "AF mode",
+          "value": "Single AF (AF.S), Continuous AF (AF.C)",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "AF Point Selection",
+          "value": "Auto Area, Zone Select, Select, Expanded Area(S, M, L), Select(S), Spot",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "AF Assist Light",
+          "value": "Dedicated LED AF assist light",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "类型",
+          "value": "TTL open aperture metering using 307K pixel RGBIr sensor, Multi-segment, Center-weighted, Spot and Highlight-weighted",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "EV Compensation",
+          "value": "±5EV (1/2EV steps or 1/3EV steps can be selected)",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "AE Lock",
+          "value": "Button type (timer type: two times the meter operating time set in Custom Setting); Continuous as long as the shutter button is halfway pressed",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "类型",
+          "value": "Electronically controlled vertical-run focal plane shutter *Electronic shutter when using Pixel Shift Resolution",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "Mode Selection",
+          "value": "Single Frame, Continuous (H, M, L), Bracketing (2, 3 or 5 frames), Depth of Field Bracketing, Motion Bracketing, Mirror-up, Multi-Exposure(Average/Additive/Bright), Interval Shooting, Interval Composite",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "Remote Control",
+          "value": "0s, 3s",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "Sync Speed",
+          "value": "1/200sec.",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "Custom Image",
+          "value": "Auto Select, Bright, Natural, Portrait, Landscape, Vibrant, Radiant, Muted, Flat, Bleach Bypass, Reversal Film, Monochrome, Cross Processing",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "Cross Process",
+          "value": "Random, Preset 1-3, Favorite 1-3",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "Clarity",
+          "value": "Adjustable ±4 step",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "Skin Tone",
+          "value": "Type1/Type2",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "HDR",
+          "value": "Auto, HDR1, HDR2, HDR3, Advanced HDR, Exposure bracket value adjustable, Automatic composition correction function",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "D-Range Correction",
+          "value": "Highlight Correction, Shadow Correction",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "Noise Reduction",
+          "value": "Slow Shutter Speed NR, High-ISO Noise Reduction",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "Horizon Correction",
+          "value": "SR On: correction up to 1 degrees, SR Off: correction up to 2 degrees",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "Composition Adjustment",
+          "value": "Adjustment range of ±1.5mm up, down, left or right (±1mm when rotated); Rotating range of ±1 degree",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "Electronic Level",
+          "value": "Displayed in viewfinder (Horizontal and vertical); Displayed on LCD monitor (Horizontal and vertical)",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "Program Line",
+          "value": "AUTO, Normal, Hi-speed Priority, DOF Priority (Deep), DOF Priority (Shallow), MTF Priority",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "Sound",
+          "value": "Built-in stereo microphone, external microphone (stereo recording compatible) Recording sound level adjustable, Wind Noise Reduction",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "Recording Time",
+          "value": "Up to 25 minutes or 4GB ; automatically stops recording if the internal temperature of the camera becomes high.",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "Custom Images",
+          "value": "Auto Select, Bright, Natural, Portrait, Landscape, Vibrant, Radiant, Muted, Flat, Bleach Bypass, Reversal Film, Monochrome, Cross Processing",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "Cross Processing",
+          "value": "Random, Preset 1-3, Favorite 1-3.",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "Playback View",
+          "value": "Single frame,  Multi-image display (20, 48, 70 segmentation), Display magnification (up to 16, 100% display, quick zoom and Focus Magnification available), Grid display (4x4 Grid, Golden Section, Scale, Square(L), Square(S), Grid Color: Black/Gray/White), Rotating, Histogram (Y histogram, RGB histogram), Bright area warning, Auto Image Rotation, Detailed information, Copyright information (Photographer, Copyright holder), GPS information (latitude, longitude, altitude, Coordinated Universal Time) , Orientation,  Folder Display, Calendar Filmstrip Display",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "Delete",
+          "value": "Single image, All images, Selected images, Folder, Images on the selected shooting date, Instant review image",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "Edit",
+          "value": "Protect, Image Rotation,  Image Copy, File Transfer, Save RAW Data in buffer memory, Resize, Cropping (Aspect ratio and Slant adjustment available), Levels Adjustment, WB Adjustment, Color Moiré Correction, Movie Edit (Divide or delete selected frames), Capturing a JPEG still picture from a movie",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "Settings",
+          "value": "USER Mode, Fx Button, AF/AE Lock Settings, Preview Dial, E-Dial Programming, Smart Function, Monitor Touch Operation, Eye Sensor, Viewfinder Display, LCD Panel, Monitor Display, Instant Review, Zoom Review, Warning Display, Control Panel, Memory, EV Steps, ISO Sensitivity Steps, Color Temperature Steps, Input MF Lens Focal Length, Save Rotation Information, Aperture Information Record, AF Fine Adjustment, Copyright Information",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "Language",
+          "value": "English, French, Germany, Spanish, Portuguese, Italian, Dutch, Danish, Swedish, Finnish, Polish, Czech, Hungarian, Turkish, Greek, Russian, Thai, Korean, Traditional Chinese, Simplified Chinese, Japanese",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "AC Adapter",
+          "value": "AC Adapter Kit K-AC166(Optional)",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "Standards",
+          "value": "IEEE 802.11b/g/n",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "Frequency (Center Frequency)",
+          "value": "2412MHz～2462MHz (1ch～11ch)",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "Security",
+          "value": "Authentication:  WPA2, Encryption:  AES",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "Standards",
+          "value": "Bluetooth ® v4.2 (Bluetooth Low Energy）",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "Frequency (Center Frequency)",
+          "value": "2402MHz～2480MHz(CH0～CH39)",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "Temperature",
+          "value": "-10°C～40°C (14°F～104°F)",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "Humidity",
+          "value": "85% or less (no condensation)",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "OS",
+          "value": "Windows 11, Windows 10 (32bit/64bit)",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "CPU",
+          "value": "Intel Core i5 or higher",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "RAM",
+          "value": "8GB or more",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "Free Disk Space",
+          "value": "Program installation and start-up: 100 MB or more of available space Image file saving: Approximately 15 MB per file (JPEG) / approximately 50MB (RAW)",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "OS",
+          "value": "macOS12 Monterey, mac OS 11 Big Sur, macOS 10.15 Catalina",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "title": "镜头与机身",
+      "rows": [
+        {
+          "label": "镜头卡口",
+          "value": "PENTAX KAF2 bayonet mount (AF coupler, lens information contacts, K-mount with power contacts)",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "Compatible Lens",
+          "value": "KAF4, KAF3, KAF2 (power zoom compatible), KAF, KA mount lens",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "Lens Correction",
+          "value": "Distortion Correction, Peripheral Illumin. Correction, Lateral Chromatic Aberration Correction, Diffraction Correction",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "尺寸",
+          "value": "Approx. 134.5mm (W) x103.5mm (H) x 73.5mm (D) (excluding protrusions)",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "重量",
+          "value": "Approx. 820g (Including dedicated battery and SD Memory Card), Approx. 735g (body only)",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "title": "传感器与防抖",
+      "rows": [
+        {
+          "label": "图像传感器",
+          "value": "Primary color filter, CMOS.  Size: 23.3 x 15.5 (mm)",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "有效像素",
+          "value": "Approx. 25.73 megapixels",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "Total Pixels",
+          "value": "Approx. 26.78 megapixels",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "Dust Removal",
+          "value": "Image sensor cleaning using ultrasonic vibrations \"DR II\"",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "机身防抖",
+          "value": "Sensor-shift shake reduction \"SR II\"(5-axis), Auto/Panning/Off",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "AA Filter Simulator",
+          "value": "Moiré reduction using SR unit.  OFF/Low/High/Bracketing(2 images)/Bracketing (3 images)",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "Recorded Pixels",
+          "value": "JPEG:L(26M:6192x4128)、M(15M:4752x3168)、S(9M:3648x2432)、XS(2M:1920x1280) RAW:(26M:6192x4128)",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "Focus Sensor",
+          "value": "SAFOX 13, 101 point (25 cross type focus points)",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "Digital Filter",
+          "value": "Extract Color, Replace Color, Toy Camera, Retro, High Contrast, Shading, Invert Color, Unicolor Bold, Tone Expansion, Bold Monochrome, Grainy Monochrome",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "Pixel Shift Resolution",
+          "value": "Available, Motion Correction On/Off",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "Recorded Pixels",
+          "value": "4K(3840x2160, 30p/24p) Full HD(1920x1080, 60p/30p/24p)",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "Digital Filter",
+          "value": "Extract Color, Replace Color, Retro, High Contrast, Invert Color, Unicolor Bold, Bold Monochrome",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "Digital Filter",
+          "value": "Base Parameter Adj, Extract Color, Replace Color, Toy Camera, Retro, High Contrast, Shading, Invert Color, Unicolor Bold, Tone Expansion, Bold Monochrome, Grainy Monochrome, Miniature,  Soft, Fish-eye, Slim, Monochrome, Frame Composite",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "Recorded Pixels",
+          "value": "8GB",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        }
+      ]
+    },
+    {
+      "id": "g4",
+      "title": "曝光与色彩",
+      "rows": [
+        {
+          "label": "Sensitivity (Standard output)",
+          "value": "ISO AUTO/100 to 1600000 (EV steps can be set to 1EV, 1/2EV or 1/3EV)",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "白平衡",
+          "value": "AUTO WB, Multi Auto WB, Daylight, Shade, Cloudy, Fluorescent Light (D:Daylight Color, N:Daylight White, W:Cool White, L:Warm White), Tungsten Light, CTE, Manual WB (up to 3 settings), Color Temperature Configuration (up to 3 settings), Copying the white balance setting of a captured image",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "Metering Range",
+          "value": "EV-3 to 20 (ISO100 at 50mm F1.4)",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "Exposure Mode",
+          "value": "Scene Analyze Auto, Program, Sensitivity Priority, Shutter Priority, Aperture Priority, Shutter & Aperture Priority, Manual, Bulb, Flash X-sync Speed, USER1, USER2, USER3, USER4, USER5",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "白平衡",
+          "value": "AUTO WB, Daylight, Shade, Cloudy, Fluorescent Light (D:Daylight Color, N:Daylight White, W:Cool White, L:Warm White), Tungsten Light, CTE, Manual WB (up to 3 settings), Color Temperature Configuration (up to 3 settings), Copying the white balance setting of a captured image",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        }
+      ]
+    },
+    {
+      "id": "g5",
+      "title": "照片与存储",
+      "rows": [
+        {
+          "label": "文件格式",
+          "value": "RAW (PEF/DNG), JPEG (Exif 2.3), DCF2.0 compliant",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "Color Space",
+          "value": "sRGB、AdobeRGB",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "存储介质",
+          "value": "SD, SDHC and SDXC Memory Cards UHS-1/UHS-II compatible (UHS-II is only available for the memory card inserted in the SD1 slot.)",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "Dual SD Slot",
+          "value": "Sequential Use, Save to Both, Separate RAW/JPG, Image copy between slots possible",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "Storage Folder",
+          "value": "Folder Name: Date (100_1018,101_1019...) or  User assigned folder name (Default \"PENTX\")",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "Recording File",
+          "value": "File Name: \"\"IMGP****\"\" or User assigned file name File name numbering: Sequential, Reset",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "文件格式",
+          "value": "MPEG-4 AVC/H.264(MOV)",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "RAW Development",
+          "value": "RAW file select: Select Single Image, Select Multiple Images, Select a folder, Select a shooting date RAW Development Parameter: White Balance, Custom Image,  Sensitivity, Digital filter, Clarity, Skin Tone, HDR, Pixel Shift Resolution, Distortion Correction, Peripheral Illumin. Corr., Lateral Chromatic Aberration Correction, Diffraction Correction, Color Fringe Correction, High-ISO Noise Reduction, Shadow Correction, File Format (JPEG/TIFF), JPEG Recorded Pixels, JPEG Quality, Aspect Ratio, Color Space",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        }
+      ]
+    },
+    {
+      "id": "g6",
+      "title": "取景与显示",
+      "rows": [
+        {
+          "label": "Coverage (FOV)",
+          "value": "Approx. 100%",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "Magnification",
+          "value": "Approx. 1.05x (FA 50mmF1.4 at infinity)",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "Eye-Relief Length",
+          "value": "Approx. 20.5mm (from the view window), Approx. 22.0mm (from the center of lens)",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "Diopter adjustment",
+          "value": "Approx. -4.0m to + 1.0m -1",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "Viewfinder Overlay",
+          "value": "AF Points, Grid Display, Electronic Level, AF Frame, Spot Metering Frame, Crop, Smart Function, Operation Control Lock",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "Display",
+          "value": "Field of View approx. 100%, Magnified view (up to 16x), Grid Display (4x4 Grid, Golden Section, Scale, Square(L), Square(S), Grid Color: Black/Gray/White ), Histogram, Bright area warning, Composition Adjustment",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "Night Vision LCD Display",
+          "value": "ON/OFF",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "Monitor",
+          "value": "1280 x 1024 dots, 24 bit full-color or more",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        }
+      ]
+    },
+    {
+      "id": "g7",
+      "title": "对焦与拍摄",
+      "rows": [
+        {
+          "label": "Focusing Screen",
+          "value": "Natural-Bright-Matte III focusing screen",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "Focusing Mechanism",
+          "value": "Contrast detection (Auto Area, Zone Select, Tracking, Select(L/M/S),  Spot)",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "快门速度",
+          "value": "Auto:1/8000 to 30 sec., Manual:1/8000 to 30 sec. (1/3EV steps or 1/2EV steps), Bulb (Timed exposure setting possible from 1 sec. to 20min.)",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "Self-timer",
+          "value": "12s, 2s",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "连拍速度",
+          "value": "Max. approx. 12 fps, JPEG ( L: ★★★ at Continuous H): up to approx. 37 frames, RAW: up to approx. 32 frames, RAW+: up to approx. 30 frames Max. approx. 7.0 fps, JPEG ( L: ★★★ at Continuous M): up to approx. 60 frames, RAW: up to approx. 37 frames, RAW+: up to approx. 33 frames Max. approx. 2.5 fps, JPEG ( L: ★★★ at Continuous L): up to approx. 90 frames, RAW: up to approx. 39 frames, RAW+: up to approx. 37 frames * The number of images captured in the continuous shooting mode is an approximate figure, tested at a sensitivity of ISO 100. The number may vary depending on the type of memory card used and/or the photographic conditions. * The continuous shooting speed may decrease depending on the type of lens used and/or the aperture, shutter speed and sensitivity selected by the user. * A certain amount of time is required for the playback of images captured in the continuous shooting mode. The time required may vary depending on the number of captured images and/or the recording format.",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "Flash Modes",
+          "value": "Auto Flash Discharge, Auto Flash + Red-eye Reduction, Flash On, Flash On + Red-eye Reduction, Slow-speed Sync, Slow-speed Sync + Red-eye, P-TTL, Contrast-control-sync, High-speed sync, Wireless sync *Contrast-control-sync and High-speed sync requires 2 or more dedicated external flash",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "Flash Exposure Compensation",
+          "value": "-2.0 to +1.0EV",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        }
+      ]
+    },
+    {
+      "id": "g8",
+      "title": "连接与电源",
+      "rows": [
+        {
+          "label": "Battery Type",
+          "value": "Rechargeable Lithium-ion Battery D-LI90",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "Battery Life",
+          "value": "Number of recordable images: Approx. 800 images Playback time: Approx. 250 minutes *With a fully-recharged Rechargeable Lithium-ion Battery. Tested in compliance with CIPA standard. Actual results may vary depending on the shooting condition.",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "Connection Port",
+          "value": "USB Terminal(USB Type-C), External cable switch terminal(2.5mm diameter), X-sync socket, HDMI output terminal (Type D) , Stereo microphone input terminal, Headphone terminal",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        },
+        {
+          "label": "USB Connection",
+          "value": "USB 3.2 Gen1, Data Transfer: MTP/CD-ROM, Battery Recharge/Power Supply (Optional AC Adapter required)",
+          "sourceUrl": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/spec/"
+        }
+      ]
+    }
+  ]
+}

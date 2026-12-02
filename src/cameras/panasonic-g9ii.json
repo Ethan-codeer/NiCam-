@@ -1,0 +1,897 @@
+{
+  "id": "panasonic-g9ii",
+  "name": "Panasonic Lumix DC-G9 II",
+  "brand": "panasonic",
+  "year": null,
+  "format": "M4/3",
+  "type": "无反相机",
+  "megapixels": 25.2,
+  "width": 134.3,
+  "height": 102.3,
+  "depth": 90.1,
+  "description": "M4/3 无反相机，采用 25.2 MP 传感器及相位检测自动对焦。",
+  "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/",
+  "verification": "verified",
+  "digital": true,
+  "specGroups": [
+    {
+      "id": "g1",
+      "title": "其他规格",
+      "rows": [
+        {
+          "label": "类型",
+          "value": "Digital Single Lens Mirrorless camera",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "类型",
+          "value": "Live MOS sensor (17.3 x 13.0 mm)",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "AR (Anti Reflection) coating",
+          "value": "Yes",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "LATITUDE",
+          "value": "13+ stops (V-Log) (Sensor output is 60fps or less) 12+ stops (V-Log) (Sensor output is 61fps or higher)",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "Aspect ratio",
+          "value": "4:3 / 3:2 / 16:9 / 1:1",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "4:3",
+          "value": "5776x4336(L) / 4096x3072(M) / 2944x2208(S) / 11552x8672(XL)* / 8192x6144(LL)* *High Resolution Mode",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "3:2",
+          "value": "5776x3848(L) / 4096x2728(M) / 2944x1960(S) / 11552x7696(XL)* / 8192x5464(LL)* *High Resolution Mode",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "16:9",
+          "value": "5776x3248(L) / 4096x2304(M) / 2944x1656(S) / 11552x6496(XL)* / 8192x4608(LL)* *High Resolution Mode",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "1:1",
+          "value": "4336x4336(L) / 3072x3072(M) / 2208x2208(S) / 8672x8672(XL)* / 6144x6144(LL)* *High Resolution Mode",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "Image quality",
+          "value": "RAW / RAW+Fine / RAW+Standard / Fine / Standard (High Resolution mode: Combined / RAW / RAW+Fine / Fine)",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "System frequency",
+          "value": "59.94Hz / 50.00Hz / 24.00Hz",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "59.94Hz [5.8K] 5760x4320 (4:3)",
+          "value": "29.97p, 200Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)* 23.98p, 200Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)* *Image Area of Video is set to FULL during this recording mode.",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "59.94Hz [5.7K] 5728x3024 (17:9)",
+          "value": "59.94p, 300Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)* 47.95p, 300Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)* 29.97p, 200Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)* 23.98p, 200Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)* *Image Area of Video is set to FULL during this recording mode.",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "59.94Hz [4.4K] 4352x3264 (4:3)",
+          "value": "59.94p, 300Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)* 47.95p, 300Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)* *Image Area of Video is set to PIXEL/PIXEL during this recording mode.",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "59.94Hz [C4K] 4096x2160",
+          "value": "119.88p, 300Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)* 59.94p, 800Mbps (4:2:2 10-bit ALL-Intra) (H.264/MPEG-4 AVC, LPCM)** 59.94p, 600Mbps (4:2:2 10-bit ALL-Intra) (H.264/MPEG-4 AVC, LPCM) 59.94p, 200Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM) 59.94p, 200Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM) 47.95p, 800Mbps (4:2:2 10-bit ALL-Intra) (H.264/MPEG-4 AVC, LPCM)** 47.95p, 600Mbps (4:2:2 10-bit ALL-Intra) (H.264/MPEG-4 AVC, LPCM) 47.95p, 200Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM) 47.95p, 200Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM) 29.97p, 400Mbps (4:2:2 10-bit ALL-Intra) (H.264/MPEG-4 AVC, LPCM) 29.97p, 150Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM) 29.97p, 150Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM) 23.98p, 400Mbps (4:2:2 10-bit ALL-Intra) (H.264/MPEG-4 AVC, LPCM) 23.98p, 150Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM) 23.98p, 150Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM) *An AC Adaptor DMW-AC10 (optional) and DC Coupler DMW-DCC17 (optional) are required on a USB-SSD. **External USB-SSD recording.",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "59.94Hz [4K] 3840x2160",
+          "value": "119.88p, 300Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)* 59.94p, 800Mbps (4:2:2 10-bit ALL-Intra) (H.264/MPEG-4 AVC, LPCM)** 59.94p, 600Mbps (4:2:2 10-bit ALL-Intra) (H.264/MPEG-4 AVC, LPCM) 59.94p, 200Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM) 59.94p, 200Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM) 47.95p, 800Mbps (4:2:2 10-bit ALL-Intra) (H.264/MPEG-4 AVC, LPCM)** 47.95p, 600Mbps (4:2:2 10-bit ALL-Intra) (H.264/MPEG-4 AVC, LPCM) 47.95p, 200Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM) 47.95p, 200Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM) 29.97p, 400Mbps (4:2:2 10-bit ALL-Intra) (H.264/MPEG-4 AVC, LPCM) 29.97p, 150Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM) 29.97p, 150Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM) 23.98p, 400Mbps (4:2:2 10-bit ALL-Intra) (H.264/MPEG-4 AVC, LPCM) 23.98p, 150Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM) 23.98p, 150Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM) *An AC Adaptor DMW-AC10 (optional) and DC Coupler DMW-DCC17 (optional) are required on a USB-SSD. **External USB-SSD recording.",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "59.94Hz [FHD] 1920x1080",
+          "value": "239.76p, 800Mbps (4:2:2 10-bit ALL-Intra) (H.264/MPEG-4 AVC, LPCM)*/** 239.76p, 200Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM)*/*** 239.76p, 200Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)*/*** 119.88p, 400Mbps (4:2:2 10-bit ALL-Intra) (H.264/MPEG-4 AVC, LPCM)*** 119.88p, 150Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM)*** 119.88p, 150Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)*** 59.94p, 200Mbps (4:2:2 10-bit ALL-Intra) (H.264/MPEG-4 AVC, LPCM) 59.94p, 100Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM) 59.94p, 100Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM) 47.95p, 200Mbps (4:2:2 10-bit ALL-Intra) (H.264/MPEG-4 AVC, LPCM) 47.95p, 100Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM) 47.95p, 100Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM) 29.97p, 200Mbps (4:2:2 10-bit ALL-Intra) (H.264/MPEG-4 AVC, LPCM) 29.97p, 100Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM) 29.97p, 100Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM) 23.98p, 200Mbps (4:2:2 10-bit ALL-Intra) (H.264/MPEG-4 AVC, LPCM) 23.98p, 100Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM) 23.98p, 100Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM) *Image Area of Video is set to FULL during this recording mode. **External USB-SSD recording. An AC Adaptor DMW-AC10 (optional) and DC Coupler DMW-DCC17 (optional) are required. ***An AC Adaptor DMW-AC10 (optional) and DC Coupler DMW-DCC17 (optional) are required on a USB-SSD.",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "50.00Hz [5.8K] 5760x4320 (4:3)",
+          "value": "25.00p, 200Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)* *Image Area of Video is set to FULL during this recording mode.",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "50.00Hz [5.7K] 5728x3024 (17:9)",
+          "value": "50.00p, 300Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)* 25.00p, 200Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)* *Image Area of Video is set to FULL during this recording mode.",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "50.00Hz [4.4K] 4352x3264 (4:3)",
+          "value": "50.00p, 300Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)* *Image Area of Video is set to PIXEL/PIXEL during this recording mode.",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "50.00Hz [C4K] 4096x2160",
+          "value": "100.00p, 300Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)* 50.00p, 800Mbps (4:2:2 10-bit ALL-Intra) (H.264/MPEG-4 AVC, LPCM)** 50.00p, 600Mbps (4:2:2 10-bit ALL-Intra) (H.264/MPEG-4 AVC, LPCM) 50.00p, 200Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM) 50.00p, 200Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM) 25.00p, 400Mbps (4:2:2 10-bit ALL-Intra) (H.264/MPEG-4 AVC, LPCM) 25.00p, 150Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM) 25.00p, 150Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM) *An AC Adaptor DMW-AC10 (optional) and DC Coupler DMW-DCC17 (optional) are required on a USB-SSD. **External USB-SSD recording.",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "50.00Hz [4K] 3840x2160",
+          "value": "100.00p, 300Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)* 50.00p, 800Mbps (4:2:2 10-bit ALL-Intra) (H.264/MPEG-4 AVC, LPCM)** 50.00p, 600Mbps (4:2:2 10-bit ALL-Intra) (H.264/MPEG-4 AVC, LPCM) 50.00p, 200Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM) 50.00p, 200Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM) 25.00p, 400Mbps (4:2:2 10-bit ALL-Intra) (H.264/MPEG-4 AVC, LPCM) 25.00p, 150Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM) 25.00p, 150Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM) *An AC Adaptor DMW-AC10 (optional) and DC Coupler DMW-DCC17 (optional) are required on a USB-SSD. **External USB-SSD recording.",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "50.00Hz [FHD] 1920x1080",
+          "value": "200.00p, 800Mbps (4:2:2 10-bit ALL-Intra) (H.264/MPEG-4 AVC, LPCM)*/** 200.00p, 200Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM)*/*** 200.00p, 200Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)*/*** 100.00p, 400Mbps (4:2:2 10-bit ALL-Intra) (H.264/MPEG-4 AVC, LPCM)*** 100.00p, 150Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM)*** 100.00p, 150Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)*** 50.00p, 200Mbps (4:2:2 10-bit ALL-Intra) (H.264/MPEG-4 AVC, LPCM) 50.00p, 100Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM) 50.00p, 100Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM) 25.00p, 200Mbps (4:2:2 10-bit ALL-Intra) (H.264/MPEG-4 AVC, LPCM) 25.00p, 100Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM) 25.00p, 100Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM) *Image Area of Video is set to FULL during this recording mode. **External USB-SSD recording. An AC Adaptor DMW-AC10 (optional) and DC Coupler DMW-DCC17 (optional) are required. ***An AC Adaptor DMW-AC10 (optional) and DC Coupler DMW-DCC17 (optional) are required on a USB-SSD.",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "24.00Hz [5.8K] 5760x4320 (4:3)",
+          "value": "24.00p, 200Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)* *Image Area of Video is set to FULL during this recording mode",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "24.00Hz [5.7K] 5728x3024 (17:9)",
+          "value": "48.00p, 300Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)* 24.00p, 200Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)* *Image Area of Video is set to FULL during this recording mode.",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "24.00Hz [4.4K] 4352x3264 (4:3)",
+          "value": "48.00p, 300Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)* *Image Area of Video is set to PIXEL/PIXEL during this recording mode.",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "24.00Hz [C4K] 4096x2160",
+          "value": "120.00p, 300Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)* 24.00p, 400Mbps (4:2:2 10-bit ALL-Intra) (H.264/MPEG-4 AVC, LPCM) 24.00p, 150Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM) 24.00p, 150Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM) *An AC Adaptor DMW-AC10 (optional) and DC Coupler DMW-DCC17 (optional) are required on a USB-SSD.",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "24.00Hz [4K] 3840x2160",
+          "value": "120.00p, 300Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)* 24.00p, 400Mbps (4:2:2 10-bit ALL-Intra) (H.264/MPEG-4 AVC, LPCM) 24.00p, 150Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM) 24.00p, 150Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM) *An AC Adaptor DMW-AC10 (optional) and DC Coupler DMW-DCC17 (optional) are required on a USB-SSD.",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "24.00Hz [FHD] 1920x1080",
+          "value": "120.00p, 400Mbps (4:2:2 10-bit ALL-Intra) (H.264/MPEG-4 AVC, LPCM)* 120.00p, 150Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM)* 120.00p, 150Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)* 24.00p, 200Mbps (4:2:2 10-bit ALL-Intra) (H.264/MPEG-4 AVC, LPCM) 24.00p, 100Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM) 24.00p, 100Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM) *An AC Adaptor DMW-AC10 (optional) and DC Coupler DMW-DCC17 (optional) are required on a USB-SSD.",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "59.94Hz [4K] 3840x2160",
+          "value": "59.94p, 100Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, AAC)* 29.97p, 72Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, AAC)* 23.98p, 72Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, AAC)* 29.97p, 100Mbps (4:2:0 8-bit LongGOP) (H.264/MPEG-4 AVC, AAC) 23.98p, 100Mbps (4:2:0 8-bit LongGOP) (H.264/MPEG-4 AVC, AAC) *HLG is selectable.",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "59.94Hz [FHD] 1920x1080",
+          "value": "59.94p, 28Mbps (4:2:0 8-bit LongGOP) (H.264/MPEG-4 AVC, AAC) 29.97p, 20Mbps (4:2:0 8-bit LongGOP) (H.264/MPEG-4 AVC, AAC) 23.98p, 24Mbps (4:2:0 8-bit LongGOP) (H.264/MPEG-4 AVC, AAC)",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "50.00Hz [4K] 3840x2160",
+          "value": "50.00p, 100Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, AAC)* 25.00p, 72Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, AAC)* 25.00p, 100Mbps (4:2:0 8-bit LongGOP) (H.264/MPEG-4 AVC, AAC) *HLG is selectable.",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "50.00Hz [FHD] 1920x1080",
+          "value": "50.00p, 28Mbps (4:2:0 8-bit LongGOP) (H.264/MPEG-4 AVC, AAC) 25.00p, 20Mbps (4:2:0 8-bit LongGOP) (H.264/MPEG-4 AVC, AAC)",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "59.94Hz [5.7K] 5728x3024 (17:9)",
+          "value": "29.97p, 1.9Gbps (ProRes 422 HQ) / 1.3Gbps (ProRes 422) (H.264/MPEG-4 AVC, LPCM)* 23.98p, 1.5Gbps (ProRes 422 HQ) / 1.0Gbps (ProRes 422) (H.264/MPEG-4 AVC, LPCM)* *External USB-SSD recording. Image Area of Video is set to FULL during this recording mode",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "59.94Hz [C4K] 4096x2160",
+          "value": "59.94p, 1.9Gbps (ProRes 422 HQ) / 1.3Gbps (ProRes 422) (H.264/MPEG-4 AVC, LPCM)* 29.97p, 972Mbps (ProRes 422 HQ) / 648Mbps (ProRes 422) (H.264/MPEG-4 AVC, LPCM)* 23.98p, 778Mbps (ProRes 422 HQ) / 519Mbps (ProRes 422) (H.264/MPEG-4 AVC, LPCM)* *External USB-SSD recording",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "59.94Hz [FHD] 1920x1080",
+          "value": "59.94p, 454Mbps (ProRes 422 HQ) / 302Mbps (ProRes 422) (H.264/MPEG-4 AVC, LPCM) 29.97p, 227Mbps (ProRes 422 HQ) / 151Mbps (ProRes 422) (H.264/MPEG-4 AVC, LPCM) 23.98p, 181Mbps (ProRes 422 HQ) / 121Mbps (ProRes 422) (H.264/MPEG-4 AVC, LPCM)",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "50.00Hz [5.7K] 5728x3024 (17:9)",
+          "value": "25.00p, 1.6Gbps (ProRes 422 HQ) / 1.1Gbps (ProRes 422) (H.264/MPEG-4 AVC, LPCM)* *External USB-SSD recording. Image Area of Video is set to FULL during this recording mode.",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "50.00Hz [C4K] 4096x2160",
+          "value": "50.00p, 1.6Gbps (ProRes 422 HQ) / 1.1Gbps (ProRes 422) (H.264/MPEG-4 AVC, LPCM)* 25.00p, 811Mbps (ProRes 422 HQ) / 541Mbps (ProRes 422) (H.264/MPEG-4 AVC, LPCM)* *External USB-SSD recording.",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "50.00Hz [FHD] 1920x1080",
+          "value": "50.00p, 378Mbps (ProRes 422 HQ) / 252Mbps (ProRes 422) (H.264/MPEG-4 AVC, LPCM) 25.00p, 189Mbps (ProRes 422 HQ) / 126Mbps (ProRes 422) (H.264/MPEG-4 AVC, LPCM)",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "24.00Hz [5.7K] 5728x3024 (17:9)",
+          "value": "24.00p, 1.5Gbps (ProRes 422 HQ) / 1.0Gbps (ProRes 422) (H.264/MPEG-4 AVC, LPCM)* *External USB-SSD recording. Image Area of Video is set to FULL during this recording mode.",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "24.00Hz [C4K] 4096x2160",
+          "value": "24.00p, 779Mbps (ProRes 422 HQ) / 519Mbps (ProRes 422) (H.264/MPEG-4 AVC, LPCM)* *External USB-SSD recording.",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "24.00Hz [FHD] 1920x1080",
+          "value": "24.00p, 182Mbps (ProRes 422 HQ) / 121Mbps (ProRes 422) (H.264/MPEG-4 AVC, LPCM)",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "59.94Hz [C4K] 4096x2160",
+          "value": "59.94p (Maximum output of sensor is 120fps), 200Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)* 29.97p (Maximum output of sensor is 120fps), 150Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)* 29.97p (Maximum output of sensor is 60fps), 400Mbps (4:2:2 10-bit ALL-Intra) (H.264/MPEG-4 AVC, LPCM)** 23.98p (Maximum output of sensor is 120fps), 150Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)* 23.98p (Maximum output of sensor is 60fps), 400Mbps (4:2:2 10-bit ALL-Intra) (H.264/MPEG-4 AVC, LPCM)** *An AC Adaptor DMW-AC10 (optional) and DC Coupler DMW-DCC17 (optional) are required to record video of 61fps or higher on a USB-SSD. **External USB-SSD recording.",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "59.94Hz [4K] 3840x2160",
+          "value": "59.94p (Maximum output of sensor is 120fps), 200Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)* 29.97p (Maximum output of sensor is 120fps), 150Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)* 29.97p (Maximum output of sensor is 60fps), 400Mbps (4:2:2 10-bit ALL-Intra) (H.264/MPEG-4 AVC, LPCM)** 23.98p (Maximum output of sensor is 120fps), 150Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)* 23.98p (Maximum output of sensor is 60fps), 400Mbps (4:2:2 10-bit ALL-Intra) (H.264/MPEG-4 AVC, LPCM)** *An AC Adaptor DMW-AC10 (optional) and DC Coupler DMW-DCC17 (optional) are required to record video of 61fps or higher on a USB-SSD. **External USB-SSD recording.",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "59.94Hz [FHD] 1920x1080",
+          "value": "59.94p (Maximum output of sensor is 300fps), 100Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)*/** 59.94p (Maximum output of sensor is 240fps), 200Mbps (4:2:2 10-bit ALL-Intra) (H.264/MPEG-4 AVC, LPCM)*/*** 29.97p (Maximum output of sensor is 300fps), 100Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)*/** 29.97p (Maximum output of sensor is 240fps), 200Mbps (4:2:2 10-bit ALL-Intra) (H.264/MPEG-4 AVC, LPCM)*/*** 23.98p (Maximum output of sensor is 300fps), 100Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)*/** 23.98p (Maximum output of sensor is 240fps), 200Mbps (4:2:2 10-bit ALL-Intra) (H.264/MPEG-4 AVC, LPCM)*/*** *Maximum output of sensor is 120fps when Image Area of Video is set to PIXEL/PIXEL. **An AC Adaptor DMW-AC10 (optional) and DC Coupler DMW-DCC17 (optional) are required to record video of 61fps or higher on a USB-SSD. ***External USB-SSD recording. An AC Adaptor DMW-AC10 (optional) and DC Coupler DMW-DCC17 (optional) are required to record video of 61fps or higher.",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "50.00Hz [C4K] 4096x2160",
+          "value": "50.00p (Maximum output of sensor is 120fps), 200Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)* 25.00p (Maximum output of sensor is 120fps), 150Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)* 25.00p (Maximum output of sensor is 60fps), 400Mbps (4:2:2 10-bit ALL-Intra) (H.264/MPEG-4 AVC, LPCM)** *An AC Adaptor DMW-AC10 (optional) and DC Coupler DMW-DCC17 (optional) are required to record video of 61fps or higher on a USB-SSD. **External USB-SSD recording.",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "50.00Hz [4K] 3840x2160",
+          "value": "50.00p (Maximum output of sensor is 120fps), 200Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)* 25.00p (Maximum output of sensor is 120fps), 150Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)* 25.00p (Maximum output of sensor is 60fps), 400Mbps (4:2:2 10-bit ALL-Intra) (H.264/MPEG-4 AVC, LPCM)** *An AC Adaptor DMW-AC10 (optional) and DC Coupler DMW-DCC17 (optional) are required to record video of 61fps or higher on a USB-SSD. **External USB-SSD recording.",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "50.00Hz [FHD] 1920x1080",
+          "value": "50.00p (Maximum output of sensor is 300fps), 100Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)*/** 50.00p (Maximum output of sensor is 240fps), 200Mbps (4:2:2 10-bit ALL-Intra) (H.264/MPEG-4 AVC, LPCM)*/*** 25.00p (Maximum output of sensor is 300fps), 100Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)*/** 25.00p (Maximum output of sensor is 240fps), 200Mbps (4:2:2 10-bit ALL-Intra) (H.264/MPEG-4 AVC, LPCM)*/*** *Maximum output of sensor is 120fps when Image Area of Video is set to PIXEL/PIXEL. **An AC Adaptor DMW-AC10 (optional) and DC Coupler DMW-DCC17 (optional) are required to record video of 61fps or higher on a USB-SSD. ***External USB-SSD recording. An AC Adaptor DMW-AC10 (optional) and DC Coupler DMW-DCC17 (optional) are required to record video of 61fps or higher.",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "24.00Hz [C4K] 4096x2160",
+          "value": "24.00p (Maximum output of sensor is 120fps), 150Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)* 24.00p (Maximum output of sensor is 60fps), 400Mbps (4:2:2 10-bit ALL-Intra) (H.264/MPEG-4 AVC, LPCM)** *An AC Adaptor DMW-AC10 (optional) and DC Coupler DMW-DCC17 (optional) are required to record video of 61fps or higher on a USB-SSD. **External USB-SSD recording.",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "24.00Hz [4K] 3840x2160",
+          "value": "24.00p (Maximum output of sensor is 120fps), 150Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)* 24.00p (Maximum output of sensor is 60fps), 400Mbps (4:2:2 10-bit ALL-Intra) (H.264/MPEG-4 AVC, LPCM)** *An AC Adaptor DMW-AC10 (optional) and DC Coupler DMW-DCC17 (optional) are required to record video of 61fps or higher on a USB-SSD. **External USB-SSD recording.",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "24.00Hz [FHD] 1920x1080",
+          "value": "24.00p (Maximum output of sensor is 300fps), 100Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)*/** 24.00p (Maximum output of sensor is 240fps), 200Mbps (4:2:2 10-bit ALL-Intra) (H.264/MPEG-4 AVC, LPCM)*/*** *Maximum output of sensor is 120fps when Image Area of Video is set to PIXEL/PIXEL. **An AC Adaptor DMW-AC10 (optional) and DC Coupler DMW-DCC17 (optional) are required to record video of 61fps or higher on a USB-SSD. ***External USB-SSD recording. An AC Adaptor DMW-AC10 (optional) and DC Coupler DMW-DCC17 (optional) are required to record video of 61fps or higher.",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "类型",
+          "value": "OLED Live View Finder",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "类型",
+          "value": "TFT LCD monitor with static touch control",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "Field of view",
+          "value": "Approx. 100%",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "类型",
+          "value": "Phase Detection AF system / Contrast AF system",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "DFD technology",
+          "value": "Yes",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "AF mode",
+          "value": "Tracking / Full Area AF / Zone (Horizontal/Vertical) / Zone / 1-Area+ / 1-Area / Pinpoint *Automatic Detection can be turned ON to switch between Human / Animal / Car / Motorcycle. Except when Pinpoint is set.",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "AF detective range",
+          "value": "EV -4 - 18 (F2.0, ISO100 equivalent, AFS)",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "AF custom setting",
+          "value": "AF Sensitivity, AF Area Switching Sensitivity, Moving Object Prediction",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "AF assist light",
+          "value": "Yes",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "AF lock",
+          "value": "Set the Fn button in custom menu to AF lock",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "Others",
+          "value": "AF-ON, AF-ON: Near Shift, AF-ON: Far Shift, Focus Limiter, Focus Peaking, 1-Area AF Moving Speed, AF Micro Adjustment, Continuous AF (during motion picture recording), Focus/Shutter Priority, Focus Switching for Vert/Hor, AF/AE Lock Hold, AF+MF, MF Assist, MF Guide, Focus Ring Lock, Show/Hide AF Mode, AF-Point Scope, Shutter AF, Half Press Shutter, Quick AF, Eye Sensor AF, Loop Focus Frame, Enlarged Live Display (Video), Touch Shutter, Touch AF/AE Function, Touch Pad AF, Lens Focus Resume",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "Mode dial",
+          "value": "Program AE (P) / Aperture Priority AE (A) / Shutter Priority AE (S) / Manual Exposure (M) / Creative Video (P/A/S/M)* / Slow&Quick / Custom 1, 2, 3 / Intelligent Auto *The same exposure operations as P/A/S/M mode is available.",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "Still image",
+          "value": "[ Normal ] Auto / 50 (Extended ISO) / 100-25600 [ V-Log ] Auto / 125 (Extended ISO) / 500-12800 *Switchable between 1/3 or 1 EV step",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "Motion picture",
+          "value": "[ Normal ] Sensor output is 60fps or less (Base ISO 100): Auto / 50 (Extended ISO) / 100-12800 Sensor output is 61fps or higher (Base ISO 100): Auto / 50 (Extended ISO) / 100-3200 / 4000-12800 (Extended ISO) [ V-Log ] Sensor output is 60fps or less (Base ISO 500): Auto / 125-400 (Extended ISO) / 500-12800 Sensor output is 61fps or higher (Base ISO 250): Auto / 125-200 (Extended ISO) / 250-3200 / 4000-12800 (Extended ISO) [ Hybrid Log Gamma ] Sensor output is 60fps or less (Base ISO 250): Auto / 250-12800 Sensor output is 61fps or higher (Base ISO 250): Auto / 250-3200 / 4000-12800 (Extended ISO) *Switchable between 1/3 or 1 EV step",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "Still image",
+          "value": "[ Normal ] Minimum: 100-12800 Max: Auto / 200-25600 [ V-Log ] Minimum: 500-6400 Max: Auto / 800-12800",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "Motion picture",
+          "value": "[ Normal ] Minimum: Sensor output is 60fps or less: 100-6400 Sensor output is 61fps or higher: 100-1600 Max: Sensor output is 60fps or less: Auto / 200-12800 Sensor output is 61fps or higher: Auto / 200-3200 [ V-Log ] Minimum: Sensor output is 60fps or less: 500-6400 Sensor output is 61fps or higher: 250-1600 Max: Sensor output is 60fps or less: Auto / 800-12800 Sensor output is 61fps or higher: Auto / 400-3200 [ Hybrid Log Gamma ] Minimum: Sensor output is 60fps or less: 250-6400 Sensor output is 61fps or higher: 250-1600 Max: Sensor output is 60fps or less: Auto / 400-12800 Sensor output is 61fps or higher: Auto / 400-3200",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "AE lock",
+          "value": "Set the Fn button in custom menu to AE lock",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "类型",
+          "value": "Focal-plane shutter",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "Remote control",
+          "value": "Remote control by DMW-RS2 (sold separately)",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "AE bracket",
+          "value": "3, 5, 7 images in 1/3, 2/3 or 1 EV step, max. ±3 EV, single/burst",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "Aperture bracket",
+          "value": "3, 5 or all positions",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "Number of recordable images",
+          "value": "H/M/L * RAW+JPEG: More than 160 images RAW: More than 170 images JPEG: More than 200 images SH RAW / RAW+JPEG / JPEG: 200 images *Until the burst shooting speed slows. When recording is performed under the test conditions specified by Panasonic. *When using a card with SD Speed Class with \"UHS-II UHS Speed Class 3 (U3)\".",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "Synchronization speed",
+          "value": "Less than 1/250 second",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "Picture adjustment",
+          "value": "Contrast / Highlight / Shadow / Saturation / Colour Tone / Hue / Filter Effect / Grain Effect / Colour Noise / Sharpness / Noise Reduction / ISO / WB / LUT *Adjustable settings vary depending on the Photo Style mode.",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "LUT Library",
+          "value": "Vlog_709 / Set 1-10 *REAL TIME LUT in Photo Style, Apply LUT in Fn button, Apply LUT in RAW Processing, LUT View Assist in V-Log View Assist, LUT can be applied from these settings.",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "Time lapse shot",
+          "value": "Yes",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "Stop motion animation",
+          "value": "Yes",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "SS/Gain operation",
+          "value": "Shutter Duration/ISO / Angle/ISO / Shutter Duration/dB",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "Luminance level",
+          "value": "8-bit : 0-255 / 16-235 / 16-255 10-bit : 0‒1023 / 64‒940 / 64‒1023",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "Synchro scan",
+          "value": "Yes",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "Master pedestal level",
+          "value": "31 steps",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "LUT view assist",
+          "value": "Supported file types: .vlt, .cube Monitor / HDMI",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "HLG view assist",
+          "value": "Monitor (MODE1 / MODE2 / OFF) / HDMI (AUTO / MODE1 / MODE2 / OFF)",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "Knee control",
+          "value": "Yes (in Like709 mode)",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "Red REC frame indicator",
+          "value": "ON / OFF",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "VERTICAL POSITION INFORMATION",
+          "value": "Still image / Motion picture (ON/OFF)",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "LEVEL GAUGE",
+          "value": "Yes",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "REC",
+          "value": "Exposure Comp. / Sensitivity / White Balance / Photo Style / Apply LUT / Metering Mode / Aspect Ratio / Picture Quality / Picture Size / 1 Shot Spot Metering / Long Exposure NR / Min. Shutter Speed / 1 Shot RAW+JPG / i.Dynamic Range / Filter Effect / One Push AE / Touch AE / AWB Lock / Exposure Mode / Synchro Scan / AF Mode / AF Detection Setting / Detecting Subject / AF Custom Setting(Photo) / AF Custom Setting(Video) / Focus Limiter / Focus Limiter Range Set / Focus Peaking / Focus Peaking Sensitivity / Focus Frame Moving Speed / Focus Ring Lock / AE LOCK / AF LOCK / AF/AE LOCK / AF-ON / AF-ON: Near Shift / AF-ON: Far Shift / AF-Point Scope / Focus Area Set / Enlarged Live Display (Video) / Flash Mode / Flash Adjust. / Wireless Flash Setup / Drive Mode Setting / Bracketing / Silent Mode / Image Stabiliser / Shutter Type / Ex. Tele Conv. / Live View Composite / Rec. File Format / Rec Quality / Rec Quality (My List) / Slow & Quick Setting / Time Code Display / Audio Information / Sound Rec Level Disp. / Mute Sound Input / Sound Rec Level Adj. / Sound Rec Quality / Sound Rec Level Limiter / 4ch Mic Input / XLR Mic Adaptor Setting / Sound Monitoring Channel / Image Stabiliser / E-Stabilization (Video) / Boost I.S. (Video) / Image Area of Video / Focus Transition / Q.MENU / Rec/Playback Switch / Video Record / Video Record (Creative Video) / LVF/Monitor Switch / Operation Lock / Dial Operation Switch / Preview / Preview Aperture Effect / Constant Preview / Level Gauge / Histogram / Luminance Spot Meter / Frame Marker / Photo Grid Line / Live View Boost / Monochrome Live View / Night Mode / LVF/Monitor Disp. Set / Video-Priority Display / Zebra Pattern / LUT View Assist (Monitor) / LUT View Assist (HDMI) / LUT Select / HLG View Assist(Monitor) / HLG View Assist (HDMI) / Sheer Overlay / I.S. Status Scope / WFM/Vector Scope / Anamorphic Desqueeze Display / Colour Bars / Focus Ring Control / AF Micro Adjustment / Zoom Control / Step Zoom / Zoom Speed / Lens Information / Destination Card Slot / Wi-Fi / Save to Custom Mode / No Setting / Off (Disable Press and Hold) / Restore to Default",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "PLAY",
+          "value": "Magnify from AF Point / LUT View Assist (Monitor) / HLG View Assist (Monitor) / Anamorphic Desqueeze Display / RAW Processing / Delete Single / Protect / Rating 1, 2, 3, 4, 5 / Copy / Rec/Playback Switch / LVF/Monitor Switch / Video Record / Video Record (Creative Video) / Night Mode / Card Slot Change / Sound Monitoring Channel(Play) / Wi-Fi / Send Image (Smartphone) / LUT View Assist (HDMI) / HLG View Assist (HDMI) / No Setting / Off (Disable Press and Hold) / Restore to Default",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "Playback",
+          "value": "59.94Hz : C4K/60p / C4K/30p / 4K/60p / 4K/30p / 1080/120p / 1080p / 1080i / 720p* / 480p* 50.00Hz : C4K/50p / C4K/25p / 4K/50p / 4K/25p / 1080/100p / 1080p / 1080i / 720p* / 576p* 24.00Hz : C4K/24p / 4K/24p / 1080p *Only for playback.",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "Remote input",
+          "value": "φ2.5mm",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "4ch mic input",
+          "value": "Yes with DMW-XLR1 (sold separately)",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "Speaker",
+          "value": "Monaural",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "Headphone output",
+          "value": "φ3.5mm",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "Card slot",
+          "value": "Slot 1, Slot 2 SD Memory Card / SDHC Memory Card* / SDXC Memory Card* *Compatible with UHS-I/UHS-II UHS Speed Class 3 standard SDHC/SDXC Memory Cards and UHS-II Video Speed Class 90 standard SDXC Memory Cards.",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "Count up",
+          "value": "Rec Run / Free Run",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "Time code mode",
+          "value": "Drop Frame / Non-Drop Frame (When system frequency [59.94Hz] is selected.)",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "Wi-Fi",
+          "value": "2.4GHz (STA/AP) (IEEE802.11b/g/n) 5GHz (STA) (IEEE 802.11a/n/ac) Security: WPA/WPA2/WPA3",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "When using SD memory card",
+          "value": "Approx. 370 images, 1300 images (Power Save LVF mode*) with H-ES12060 / DMW-BLK22 Approx. 390 images, 1350 images (Power Save LVF mode*) with H-FS12060 / DMW-BLK22 *Using a Panasonic SDXC memory card. Under the test conditions specified by Panasonic based on CIPA standard. When the time to get in the sleep mode is set to 1 sec.",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "When using SD memory card",
+          "value": "MP4 [4K/60p]: Approx. 90 min *When using H-ES12060 / H-FS12060. When the battery is fully charged.",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "When using SD memory card",
+          "value": "MP4 [4K/60p]: Approx. 45 min *When using H-ES12060 / H-FS12060. When the battery is fully charged.",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "Operating temperature",
+          "value": "-10℃ to 40℃ (14˚F to 104˚F)",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "Operating humidity",
+          "value": "10%RH to 80％RH",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "Playback / Editing",
+          "value": "The software to process RAW file on computer is not bundled with this camera. To do this, SILKYPIX Developer Studio is available for download at Ichikawa Soft Laboratory's website using computer connected to the Internet. Click here to download the software (For Windows / Mac)",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "NOTE",
+          "value": "(*1) About motion picture recording The cards that can be used for recording vary depending on the motion pictures bit rate and format type. Motion pictures with 72Mbps or less: External USB-SSD, SD memory card with SD Speed Class with Class 10 or Video Speed Class 10 or higher Motion pictures with 200Mbps or less: External USB-SSD, SD memory card with UHS-I / UHS-II UHS Speed Class 3 (U3) or Video Speed Class 30 or higher Motion pictures with 400Mbps or less: External USB-SSD, SD memory card with Video Speed Class 60 or higher Motion pictures with 600Mbps or less: External USB-SSD, SD memory card with Video Speed Class 90 Motion pictures with 800Mbps or more, Slow&Quick with ALL-Intra, or ProRes in 5.7K / C4K: External USB-SSD A new file will be created to continue recording if the continuous recording time exceeds the following conditions. Motion pictures with less than 72Mbps: 30 minutes Motion pictures with 72Mbps or more: 3 hours 4 minutes A new file will be created to continue recording if the file size exceeds the following conditions. [MP4] in [FHD] : 4GB [MP4] in [4K] : 96GB [MOV] in 600Mbps or less : 192GB [MOV] in 800Mbps : 640GB [ProRes] in [5.7K] : 640GB The camera may stop the recording to protect itself when the camera temperature rises. Wait until the camera cools down. The camera may stop the recording when used in a temperature that is lower or higher than the recommended operating temperature (-10 to 40 degrees). (*2) High-res audio is selectable only when attaching Φ3.5mm microphone or DMW-XLR1 (sold separately). (*3) About AF Automatic Detection is not available for High Frame Rate video shooting above 60p. Tracking and Automatic Detection are not available when using HDMI cable or USB connection cable for High Frame Rate video shooting above 60p. (*4) To output motion pictures with 4K or higher, use a Premium High Speed HDMI cable (Type A - Type A plug).",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "title": "镜头与机身",
+      "rows": [
+        {
+          "label": "镜头卡口",
+          "value": "Micro Four Thirds mount",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "Dimensions (W x H x D)",
+          "value": "Approx. 134.3 x 102.3 x 90.1 mm / 5.29 x 4.03 x 3.55 inch (Body only, excluding protrusions) Approx. 134.3 x 102.3 x 140.7 mm / 5.29 x 4.03 x 5.54 inch (with H-FS12060, excluding protrusions) Approx. 134.3 x 102.3 x 153.8 mm / 5.29 x 4.03 x 6.06 inch (with H-ES12060, excluding protrusions)",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "重量",
+          "value": "Approx. 658g / 1.45 lb (Body, Hot Shoe Cover, Battery, SD Memory Card x 1) (excluding body cap) Approx. 575g / 1.27 lb (Body, Hot Shoe Cover) (excluding body cap)",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "title": "传感器与防抖",
+      "rows": [
+        {
+          "label": "Camera effective pixels / Total pixels",
+          "value": "25.21 megapixels / 26.52 megapixels",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "Aspect ratio / Colour filter",
+          "value": "4:3 / Primary colour filter",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "Dust reduction system",
+          "value": "Image sensor shift type",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "Pixels",
+          "value": "Approx. 3.68 million dots",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "Eye sensor",
+          "value": "Yes",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "Pixels",
+          "value": "Approx. 1.84 million dots",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "IMAGE STABILIZATION SYSTEM",
+          "value": "B.I.S. (5-axis / 8.0-stop*) *Based on the CIPA standard [Yaw/Pitch direction: focusing distance f=60mm (35mm camera equivalent f=120mm) when H-ES12060 is used.] Dual I.S. 2 (7.5-stop**) **Based on the CIPA standard [Yaw/Pitch direction: focusing distance f=140mm (35mm camera equivalent f=280mm) when H-FSA14140 is used.]",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "Filter",
+          "value": "Expressive / Retro / Old Days / High Key / Low Key / Sepia / Cross Process / Bleach Bypass",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "DUST AND SPLASH RESISTANT*",
+          "value": "Yes. *Dust and Splash Resistant does not guarantee that damage will not occur if this camera is subjected to direct contact with dust and water.",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        }
+      ]
+    },
+    {
+      "id": "g4",
+      "title": "照片与存储",
+      "rows": [
+        {
+          "label": "Recording file format",
+          "value": "JPEG (DCF, Exif 2.31), RAW",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "Recording file format",
+          "value": "MOV: H.264/MPEG-4 AVC, H.265/HEVC, Apple ProRes MP4: H.264/MPEG-4 AVC, H.265/HEVC",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        }
+      ]
+    },
+    {
+      "id": "g5",
+      "title": "曝光与色彩",
+      "rows": [
+        {
+          "label": "Colour space",
+          "value": "sRGB, AdobeRGB",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "Light metering system",
+          "value": "1,728-zone multi-pattern sensing system",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "Light metering mode",
+          "value": "Multiple / Center Weighted / Spot / Highlight Weighted",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "Metering range",
+          "value": "EV0-18 (F2.0 lens, ISO100 equivalent)",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "曝光补偿",
+          "value": "1/3 EV step ±5EV (±3EV for motion picture)",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "白平衡",
+          "value": "AWB / AWBc / AWBw / Daylight / Cloudy / Shade / Incandescent / Flash / White Set 1, 2, 3, 4 / Colour temperature setting 1, 2, 3, 4",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "White balance adjustment",
+          "value": "Blue/Amber bias, Magenta/Green bias",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "Colour temperature setting",
+          "value": "2500-10000K in 100K",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "White balance bracket",
+          "value": "3 images in blue/amber axis or in magenta/green axis, colour temperature setting",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "Colour bars / Test tone",
+          "value": "Yes (SMPTE / EBU / ARIB) / Yes",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        }
+      ]
+    },
+    {
+      "id": "g6",
+      "title": "视频与音频",
+      "rows": [
+        {
+          "label": "Audio format",
+          "value": "MOV: LPCM (2ch 48kHz/24-bit, 96kHz/24-bit*) (4ch 48kHz/24-bit**, 96kHz/24-bit**) MP4: AAC (2ch 48kHz/16-bit) *When attaching Φ3.5mm microphone or DMW-XLR1 (sold separately). **When attaching DMW-XLR1 (sold separately).",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "Image area of video",
+          "value": "FULL / PIXEL/PIXEL",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "HDMI",
+          "value": "HDMI TypeA Audio: ON / OFF, MP4: 2ch, MOV: 2ch (When [4ch Mic Input] is set to OFF.), 4ch (When [4ch Mic Input] is set to ON.)",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "Build-in microphone",
+          "value": "Stereo Wind Noise Canceller: OFF / Standard / High",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "External microphone / External audio device input",
+          "value": "φ3.5mm for external microphone / external audio device MIC (Plug-in Power) / MIC / LINE Wind Cut: OFF / Low / Standard / High *When attaching Φ3.5mm microphone. Special Mic: Stereo / Shotgun *When attaching DMW-MS2 (sold separately).",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "XLR microphone",
+          "value": "Yes with DMW-XLR1 (sold separately)",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "HDMI time code output",
+          "value": "ON / OFF",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        }
+      ]
+    },
+    {
+      "id": "g7",
+      "title": "连接与电源",
+      "rows": [
+        {
+          "label": "EXTERNAL USB-SSD RECORDING",
+          "value": "Yes (ON / OFF)",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "Wireless control",
+          "value": "Yes (When using DMW-FL200L / FL360L / FL580L (sold separately)), Wireless Channel: 1ch/2ch/3ch/4ch",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "USB",
+          "value": "USB Type-C (SuperSpeed USB 10Gbps (USB 3.2 Gen2))",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "Bluetooth",
+          "value": "Bluetooth® v5.0 (Bluetooth Low Energy (BLE))",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "Battery",
+          "value": "Li-ion Battery Pack (7.2V, 2200mAh, 16Wh) (bundled) USB power supply, USB power charging, USB power delivery",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "When using external USB-SSD (*⁶)",
+          "value": "Approx. 310 images with H-ES12060 / DMW-BLK22 Approx. 320 images with H-FS12060 / DMW-BLK22 *Using a Samsung external SSD (T7 Shield 2TB1TB). Under the test conditions specified by Panasonic based on CIPA standard.",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "When using external USB-SSD",
+          "value": "MP4 [4K/60p]: Approx. 80 min *When using H-ES12060 / H-FS12060. When the battery is fully charged.",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "When using external USB-SSD",
+          "value": "MP4 [4K/60p]: Approx. 40 min *When using H-ES12060 / H-FS12060. When the battery is fully charged.",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "Battery grip",
+          "value": "DMW-BG1 (sold separately)",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        }
+      ]
+    },
+    {
+      "id": "g8",
+      "title": "取景与显示",
+      "rows": [
+        {
+          "label": "Field of view / Magnification",
+          "value": "Approx. 100% / Approx. 1.6x / 0.8x (35mm camera equivalent) with 50 mm lens at infinity; -1.0 m-1, when the aspect ratio is set to 4:3",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "Eye point / Diopter adjustment",
+          "value": "Approx. 21 mm at infinity; -1.0 m-1 / -4.0 - +2.0 (dpt)",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "Display speed",
+          "value": "120fps / 60fps",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "Monitor size",
+          "value": "Free-angle, 3.0-inch (7.6cm), 3:2 aspect",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "Anamorphic desqueeze display",
+          "value": "2.0x / 1.8x / 1.5x / 1.33x / 1.30x / OFF",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "Wave form monitor / Vectorscope",
+          "value": "Selectable",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "Monitor-through",
+          "value": "4:2:2 10bit (When [Rec Quality] is set to [4:2:2 10bit] or [4:2:0 10bit] or [4:2:0 8bit].)",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        }
+      ]
+    },
+    {
+      "id": "g9",
+      "title": "对焦与拍摄",
+      "rows": [
+        {
+          "label": "Focus mode",
+          "value": "AFS (Single) / AFC (Continuous) / MF",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "Focus ring control",
+          "value": "Nonlinear / Linear* (90°/ 120°/ 150°/ 180°/ 210°/ 240°/ 270°/ 300°/ 330°/ 360°/ 720°/ 1080°/ Maximum) *When a compatible lens is attached",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "快门速度",
+          "value": "Still image : Bulb (Max. 30 minutes), 1/8,000 - 60 Electronic front curtain shutter : Bulb (Max. 30 minutes), 1/2,000 - 60 Electronic shutter : Bulb (Max. 60 sec), 1/32,000 - 60 Motion picture : 1/25,000 - 1/25 Creative Video M mode / MF mode : 1/25,000 - 1/8",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "Self timer",
+          "value": "10sec, 3 images / 2sec / 10sec / Custom Time",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "Silent mode / Shutter type",
+          "value": "Yes / Yes (Auto / Mechanical / Electronic front curtain / Electronic / Electronic+NR)",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "Focus bracket",
+          "value": "1 to 999 images, focus steps can be set in 10 levels",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "Electronic front curtain shutter",
+          "value": "H: 14 frames/sec (AFS/MF), 9 frames/sec (AFC) (with Live View) M: 6 frames/sec (AFS/AFC/MF) (with Live View) L: 2 frames/sec (AFS/AFC/MF) (with Live View)",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "Electronic shutter",
+          "value": "SH75: 75 frames/sec (AFS/MF) SH60: 60 frames/sec (AFS/AFC/MF) SH20: 20 frames/sec (AFS/AFC/MF) SH75 PRE: 75 frames/sec (AFS/MF) SH60 PRE: 60 frames/sec (AFS/AFC/MF) SH20 PRE: 20 frames/sec (AFS/AFC/MF) H: 14 frames/sec (AFS/MF), 9 frames/sec (AFC) (with Live View) M: 6 frames/sec (AFS/AFC/MF) (with Live View) L: 2 frames/sec (AFS/AFC/MF) (with Live View)",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "Flash type",
+          "value": "TTL External Flash (sold separately)",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "Flash mode",
+          "value": "Auto* / Auto/Red-eye Reduction* / Forced On / Forced On/Red-eye Reduction / Slow Sync. / Slow Sync./Red-eye Reduction / Forced Off *For iA only",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "Flash synchronization",
+          "value": "1st Curtain Sync, 2nd Curtain Sync",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        },
+        {
+          "label": "Flash output adjustment",
+          "value": "1/3EV step ±3EV",
+          "sourceUrl": "https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-g9m2/"
+        }
+      ]
+    }
+  ]
+}
